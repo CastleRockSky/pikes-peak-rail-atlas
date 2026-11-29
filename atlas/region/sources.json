@@ -730,5 +730,13 @@
   "url": "https://www.alltrails.com/trail/us/colorado/saint-peters-dome-trail",
   "date": "2017-2026",
   "accessed": "2026-11-28"
+ },
+ {
+  "id": "source:short-line-trestle-photographs-2",
+  "kind": "photographs",
+  "title": "Photographs of Short Line trestles found in collections not searched before, and worked out against the lidar for the atlas: W. E. Hook's 'Point Sublime looking west' and his view from North Cheyenne Creek (1904; Colorado Springs Pioneers Museum 79-94-7 and 79-94-3, the second also Colorado College, Hook lantern slide A05); L. C. McClure's Point Sublime from North Cheyenne Canon (Pioneers Museum A74-83-13); the Detroit Photographic Company's panorama 'From Point Sublime' (about 1901; Library of Congress PAN US GEOG - Colorado no. 62); A. J. Harlan's 'Looking Towards The Devil's Slide' (about 1902; Pikes Peak Library District 402-99); W. H. Jackson's 'Towards Duffield's from St. Peter's' (about 1900; Library of Congress LC-D4-13790). Notes in research/structures/sl5a-new-pictures.md, sl5b-catalogue-search.md and sl5c-photo-match.md",
+  "holder": "the libraries and museums named",
+  "date": "1900-1904",
+  "accessed": "2026-11-28"
  }
 ]

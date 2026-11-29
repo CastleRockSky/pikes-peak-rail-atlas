@@ -10321,5 +10321,152 @@
     }
    ]
   }
+ },
+ {
+  "id": "photo:region:loc-2008679711",
+  "name": "From Point Sublime, Colorado (the right-hand half of the panorama)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-28",
+  "notes": "Seen: A colour print looking up North Cheyenne Canyon over red crags to a bare mountain. At lower right a railway track on a timber deck with guard rails runs away from the camera to the foot of a rock knob. Marks on the copy: The publisher's own small copyright line at the bottom edge; nothing else over the image. This is the right-hand half of a colour panorama about twice as wide; the left half looks out over the plains.",
+  "holder": "Library of Congress, Prints & Photographs Division",
+  "call_number": "PAN US GEOG - Colorado no. 62 (E size)",
+  "url": "https://www.loc.gov/item/2008679711/",
+  "photographer": "Detroit Photographic Co.",
+  "date": "c1901",
+  "date_basis": "holder's date (the copyright date on the print)",
+  "rights": "public-domain",
+  "rights_note": "Made before 1931, and the Library of Congress states no known restrictions on publication.",
+  "credit": "Library of Congress, Prints & Photographs Division, PAN US GEOG - Colorado no. 62 (E size)",
+  "image": "img/collection/loc-2008679711.jpg",
+  "thumb": "img/collection/t/loc-2008679711.jpg",
+  "w": 2200,
+  "h": 867,
+  "shows": [
+   "place:sl-point-sublime-low-trestle"
+  ],
+  "topics": [
+   "Short Line",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Short Line",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "sl5",
+   "source_file": "research/photos/referenced/loc/loc-2008679711-from-point-sublime-panorama-right-part-fullres.jpg",
+   "places": [
+    {
+     "place": "place:sl-point-sublime-low-trestle",
+     "name": "Point Sublime: the low trestle beside the rock knob (Short Line)",
+     "how": "probable",
+     "note": "The timber deck at lower right. The camera was worked out against the lidar on the nose just to the north; very probably this trestle, but the deck could not be carried to the ground."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:loc-2016800324",
+  "name": "Towards Duffield's from St. Peter's, Colorado, C.S. & C.C. Short Line",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-28",
+  "notes": "Seen: From a hillside above a siding with a tent and stacked timber, looking across a wooded valley to the line on a higher level: a long pale fill runs from a tunnel mouth to a straight timber trestle of two storeys. Marks on the copy: The publisher's own lettering along the bottom of the negative (number, title, 'Detroit Photographic Co.') and its small stamp at lower left.",
+  "holder": "Library of Congress, Prints & Photographs Division",
+  "call_number": "LC-D4-13790",
+  "url": "https://www.loc.gov/item/2016800324/",
+  "photographer": "William Henry Jackson (Detroit Publishing Co.)",
+  "date": "ca. 1900",
+  "date_basis": "holder's date",
+  "rights": "public-domain",
+  "rights_note": "Made before 1931, and the Library of Congress states no known restrictions on publication.",
+  "credit": "Library of Congress, Prints & Photographs Division, LC-D4-13790",
+  "image": "img/collection/loc-2016800324.jpg",
+  "thumb": "img/collection/t/loc-2016800324.jpg",
+  "w": 2200,
+  "h": 1754,
+  "shows": [
+   "place:sl-trestle-near-tunnel-6"
+  ],
+  "topics": [
+   "Short Line",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Short Line",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "sl5",
+   "source_file": "research/photos/referenced/loc/loc-2016800324-towards-duffields-from-st-peters.jpg",
+   "places": [
+    {
+     "place": "place:sl-trestle-near-tunnel-6",
+     "name": "Trestle above St. Peter's siding, west of Tunnel 6 (Short Line)",
+     "how": "probable",
+     "note": "The trestle at the end of the long fill, right of centre. By the camera worked out against the lidar, its east end falls 37 ft from the end given for this pin."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:ppld-402-99",
+  "name": "Looking Towards The Devil's Slide",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-28",
+  "notes": "Seen: From beside the track on a fill: the line curves away onto a tall timber trestle, seen nearly end-on, below a hill with two rock tops. A wagon road climbs the slope at the left and a man sits by the track at the right. Marks on the copy: The photographer's own title lettered along the bottom of the print; nothing else. The copy is the library's 1,000-pixel viewing image.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "402-99",
+  "url": "https://digitalcollections.ppld.org/nodes/view/73607",
+  "photographer": "A. J. Harlan",
+  "date": "ca. 1902",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: In Copyright - Educational Use (PPLD site statement: free for private study, research and education; other use including publication to be requested through Regional History & Genealogy).",
+  "credit": "Pikes Peak Library District, Special Collections, 402-99",
+  "image": "img/collection/ppld-402-99.jpg",
+  "thumb": "img/collection/t/ppld-402-99.jpg",
+  "w": 1000,
+  "h": 721,
+  "shows": [
+   "place:sl-double-horseshoe-trestle"
+  ],
+  "topics": [
+   "Short Line",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Short Line",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "sl5",
+   "source_file": "research/photos/referenced/ppld/ppld-402-99-looking-towards-the-devils-slide.jpg",
+   "places": [
+    {
+     "place": "place:sl-double-horseshoe-trestle",
+     "name": "Double Horseshoe trestle, Little Fountain Creek (Short Line; one of two)",
+     "how": "probable",
+     "note": "Taken from the west end of this crossing by a fair fit of the view to the lidar; no camera fits at the creek's second crossing. The trestle's ends could not be read from it."
+    }
+   ]
+  }
  }
 ]
