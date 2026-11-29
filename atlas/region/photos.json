@@ -11291,5 +11291,52 @@
     }
    ]
   }
+ },
+ {
+  "id": "photo:region:dpl-p-1731",
+  "name": "Rosemont station",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A three-car passenger train, its engine smoking hard, comes round a curve on a fill. Beside the track stand a board-and-batten building with a porch and a sign ending '...s Mountain Home.', a log building joined to it, a rustic rail fence and a man holding a horse. A steep timbered mountain with two bare granite patches near its top fills the background. Marks on the copy: None seen.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "P-1731",
+  "url": "https://digital.denverlibrary.org/nodes/view/1022051",
+  "photographer": "H. S. Poley",
+  "date": "1900-1904",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, P-1731",
+  "image": "img/collection/dpl-p-1731.jpg",
+  "thumb": "img/collection/t/dpl-p-1731.jpg",
+  "w": 1999,
+  "h": 1602,
+  "shows": [
+   "place:rosemont"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st2",
+   "source_file": "research/photos/referenced/dpl/dpl-p-1731-rosemont-station.jpg",
+   "places": [
+    {
+     "place": "place:rosemont",
+     "name": "Rosemont",
+     "how": "named",
+     "note": "Titled 'Rosemont station' by the library, which also records the back of the print as reading Clyde. A camera fit against the lidar on 29 November 2026 puts the camera on the curve at Rosemont, looking north-east: the skyline and both granite patches match there, and no spot at Clyde can show this mountain. So it is Rosemont: inferred. The building is a lodging house, by its sign, and stood beside the line a few hundred feet from the camera; the picture does not show a station building, and the pin's place does not come from it."
+    }
+   ]
+  }
  }
 ]
