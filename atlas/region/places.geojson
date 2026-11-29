@@ -5506,6 +5506,46 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.161252,
+     38.750512
+    ]
+   },
+   "properties": {
+    "id": "place:sl-poverty-gulch-trestle",
+    "name": "Poverty Gulch trestle, Cripple Creek (Short Line): approximate site",
+    "grade": "conjecture",
+    "error_ft": 330,
+    "kind": "trestle",
+    "basis": "Engineering News of 1 May 1902 calls the trestle across Poverty Gulch, 'in the northeast part' of Cripple Creek, the largest on the line, 400 ft long and 70 ft high, and says the line crosses the gulch again further up on a horseshoe loop. A. J. Harlan's photograph of about 1901, lettered 'Poverty Gulch Bridge. C.S.&C.C.Ry.' (Pikes Peak Library District 402-100; looked at by the atlas's editor on the library's page), shows a tall timber deck trestle on a strong curve across a bare gulch, with an electric line under trolley poles passing below its near end. A helper counted 17 to 19 bents on it, which at spans of 20 ft agrees with 400 ft. The place is from maps only. On the USGS district map surveyed in 1894 and revised in 1902-1903 (Professional Paper 54, plate 1) the line lettered for the railway runs up the south-east side of the gulch, turns north and goes round a horseshoe; the stream drawn on the USGS sheets of 1951 crosses that line here. The point given is the middle of 400 ft laid along the map's line and centred on that stream: conjecture, good to about 330 ft (100 m). The trestle very probably stood within a box of about 590 by 750 ft round it (latitude 38.74958 to 38.75165, longitude -105.16227 to -105.16019), which is inferred. It could not be placed from the photograph. The 1 m lidar shows flat fill at 2,983 to 2,990 m along the map's line where the photograph shows a gulch some 70 ft deep, and an open pit 300 to 1,000 ft to the south-east; the ground the trestle stood on is buried. A helper tried cameras at 625 standpoints: the best matched the skyline closely, but the view rendered from it shows a slope and the modern pit wall, not the gulch, and every fit was rejected (pictures looked at by the atlas's editor; not run a second time). No deck ends, curve or height are given for that reason. One disagreement is not resolved: beyond the far end of the trestle the line in the photograph bends left, while the map's line bends right for a camera looking up the gulch. A second view (History Colorado 2022.57.13494, T. J. Hileman, 1909, lettered 'Short Line Trestle') has been seen only as a thumbnail. The second crossing further up the gulch is not pinned.",
+    "sources": [
+     "source:poverty-gulch-trestle-study",
+     "source:engineering-news-1902-short-line",
+     "source:usgs-pp54-plate1",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     }
+    ],
+    "summary": "The largest trestle on the Short Line: a tall timber trestle on a strong curve across Poverty Gulch, at the north-east corner of Cripple Creek. Engineering News (1902, a printed source of the time) gives it as 400 ft long and 70 ft high. The gulch has since been filled by mining and the site is buried; the place marked is approximate, good to about 330 ft, and the trestle's ends are not known.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "length_ft": 400,
+     "height_ft": 70
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.834603,
      38.828288
     ]
