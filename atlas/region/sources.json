@@ -762,5 +762,21 @@
   "holder": "the atlas's own notes; the maps as named",
   "date": "1895-1948",
   "accessed": "2026-11-29"
+ },
+ {
+  "id": "source:sanborn-gillett-1896",
+  "kind": "map",
+  "title": "Sanborn-Perris insurance map of Gillett, November 1896, as read for the atlas's record of Gillett (atlas/places/gillett/)",
+  "holder": "Library of Congress (Sanborn maps)",
+  "date": "1896",
+  "accessed": "2026-11-29"
+ },
+ {
+  "id": "source:sanborn-cripple-creek-1900-1908",
+  "kind": "map",
+  "title": "Sanborn insurance maps of Cripple Creek, 1900 (sheet 12) and 1908 (sheet 19), as read for the atlas's record of Cripple Creek (atlas/places/cripple-creek/)",
+  "holder": "Library of Congress (Sanborn maps)",
+  "date": "1900-1908",
+  "accessed": "2026-11-29"
  }
 ]

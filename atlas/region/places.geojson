@@ -101,12 +101,12 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-11-29",
     "kind": "town",
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": null
+      "milepost": 56.9
      },
      {
       "line": "line:florence-and-cripple-creek",
@@ -176,16 +176,16 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-11-29",
     "kind": "town",
     "on_lines": [
      {
       "line": "line:colorado-midland",
-      "milepost": null
+      "milepost": 27.8
      },
      {
       "line": "line:midland-terminal",
-      "milepost": null
+      "milepost": 26.9
      }
     ],
     "summary": "Divide is the town at the top of Ute Pass, where the Colorado Midland Railway crossed its summit on the way west from Colorado Springs and where the Midland Terminal Railway branched off south to the Cripple Creek district. Poor's Manual of 1887 says the Colorado Midland was finished 100 miles west from Colorado Springs by 1 July 1887, which takes in Divide, and Divide is a station in the Colorado Midland's public timetable of October 1888, 27.8 miles from Colorado Springs. The June 1895 timetable names it as the change for the Midland Terminal to Grassy and Cripple Creek, and the Midland Terminal's own tables count their miles from Divide (1895, 1909) and later from Colorado Springs, Divide being mile 26.9 (1920 to 1948, altitude printed 9,198 ft). Secondary sources say the station was first called Hayden's Divide, that the Midland Terminal was begun here in December 1893, that it took over the Colorado Midland's track east of Divide when that railway was given up in 1921 (a Gazette headline of 30 December 1921 reports the purchase), and that the last trains ran in 1949. The post office opened on 26 June 1889 (Wikipedia). The depot still stands south of US 24, about 0.4 mile east of the Highway 67 crossroads and next to the old junction; a 2025 newspaper article says it was built in 1886, burned a year later and was rebuilt in 1903, dates not yet checked against a primary record, and it is being restored. The 1894 and 1901 government maps draw the Colorado Midland climbing to the summit by a loop north of the wagon road, and the 1901 map draws a wye where the Midland Terminal leaves it. On the 1 m lidar the loop survives as a bench now used by Grandview Drive, the summit cut west of the crossroads is about 30 ft deep, and south of the junction the Midland Terminal's bank runs past the reservoir dam east of town and on along the creek. A straight cut beside the loop that the old maps do not show is unexplained. The junction and the wye are built over. The Denver Public Library holds a photograph of the earlier depot of about 1896 and Otto Perry's photographs of Midland Terminal trains near Divide in 1935 and 1949; a 1949 view by Ralph Hallock belongs to the Colorado Railroad Museum.",
@@ -240,13 +240,13 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-23",
+    "updated": "2026-11-29",
     "kind": "town",
     "elevation_ft": 9960,
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": null
+      "milepost": 41.3
      }
     ],
     "local_frame": {
@@ -350,12 +350,12 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-11-29",
     "kind": "stop",
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": null
+      "milepost": 33.1
      }
     ],
     "summary": "A small settlement in the valley between Divide and Gillett, and a station on the Midland Terminal Railway. It is in the public timetables from June 1895 (as a Midland Terminal station in the Colorado Midland's table) to March 1948, the last one read, at 6.2 miles from Divide in the tables of 1920 and after. Secondary sources say the first section of the railway was finished to Midland on 9 December 1893. The 1894 government map shows the name and a few buildings beside a road but no railway; the 1901 edition shows the railway passing east of the buildings and then swinging through a wide horseshoe curve to the south-east. The grade is still plain on the ground: a broad bench that bends at Midland and runs off along the hillside. The railway ran until 1949. People still live at Midland. No photograph of the place in railway days has been found yet.",
@@ -1345,7 +1345,7 @@
     "name": "Green Mountain Falls",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "An OpenStreetMap village of this name lies 330 ft from the colorado midland grade. Whether the railway had a stop here, and where, has not been checked. Named 'Green Mt. Falls' in every Colorado Midland timetable read, 15.0 miles from Colorado Springs in that of October 1888.",
+    "basis": "An OpenStreetMap village of this name lies 330 ft from the colorado midland grade. Whether the railway had a stop here, and where, has not been checked. Named 'Green Mt. Falls' in every Colorado Midland timetable read, 15.0 miles from Colorado Springs in that of October 1888. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:osm-railways",
      "source:official-guide-timetables"
@@ -1358,6 +1358,10 @@
      {
       "line": "line:colorado-midland",
       "milepost": 15.0
+     },
+     {
+      "line": "line:midland-terminal",
+      "milepost": 14.9
      }
     ],
     "summary": "A settlement beside the railway. Entered as a pin from the map; nothing here has been worked up yet."
@@ -1441,7 +1445,7 @@
     "name": "Cascade",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "An OpenStreetMap hamlet of this name lies 210 ft from the colorado midland grade. Whether the railway had a stop here, and where, has not been checked. Named 'Cascade Canon' in the Colorado Midland timetables (11.9 miles from Colorado Springs in October 1888) and 'Cascade' in the Midland Terminal's from 1920 (11.5 miles).",
+    "basis": "An OpenStreetMap hamlet of this name lies 210 ft from the colorado midland grade. Whether the railway had a stop here, and where, has not been checked. Named 'Cascade Canon' in the Colorado Midland timetables (11.9 miles from Colorado Springs in October 1888) and 'Cascade' in the Midland Terminal's from 1920 (11.5 miles). Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:osm-railways",
      "source:official-guide-timetables"
@@ -1454,6 +1458,10 @@
      {
       "line": "line:colorado-midland",
       "milepost": 11.9
+     },
+     {
+      "line": "line:midland-terminal",
+      "milepost": 11.5
      }
     ],
     "summary": "A settlement beside the railway. Entered as a pin from the map; nothing here has been worked up yet."
@@ -1506,7 +1514,7 @@
     "name": "Manitou (depot site as marked on a supplied map)",
     "grade": "inferred",
     "error_ft": 300,
-    "basis": "An OpenStreetMap town of this name lies 700 ft from the colorado midland grade. Whether the railway had a stop here, and where, has not been checked. Named 'Manitou' in every Colorado Midland timetable read, 6.5 miles from Colorado Springs in that of October 1888. Named 'Manitou' in every Colorado Midland timetable read, 6.5 miles from Colorado Springs in that of October 1888. The pin is now at the point a Google Earth file supplied by the owner marks as 'Manitou Depot', which lies 16 ft from the checked route; it was at the modern town centre, a quarter of a mile away. Who marked the depot, and whether a building stands there, is not recorded.",
+    "basis": "An OpenStreetMap town of this name lies 700 ft from the colorado midland grade. Whether the railway had a stop here, and where, has not been checked. Named 'Manitou' in every Colorado Midland timetable read, 6.5 miles from Colorado Springs in that of October 1888. Named 'Manitou' in every Colorado Midland timetable read, 6.5 miles from Colorado Springs in that of October 1888. The pin is now at the point a Google Earth file supplied by the owner marks as 'Manitou Depot', which lies 16 ft from the checked route; it was at the modern town centre, a quarter of a mile away. Who marked the depot, and whether a building stands there, is not recorded. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:osm-railways",
      "source:official-guide-timetables",
@@ -1520,6 +1528,10 @@
      {
       "line": "line:colorado-midland",
       "milepost": 6.5
+     },
+     {
+      "line": "line:midland-terminal",
+      "milepost": 6.1
      }
     ],
     "summary": "A settlement beside the railway. Entered as a pin from the map; nothing here has been worked up yet."
@@ -4767,7 +4779,12 @@
     "status": "draft",
     "contributor": "project",
     "updated": "2026-11-27",
-    "on_lines": [],
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     }
+    ],
     "summary": "Where Short Line trains stopped to be looked over and to take water in North Cheyenne Canon. The tank's concrete foundation was still there in the 1980s."
    }
   },
@@ -4794,7 +4811,12 @@
     "status": "draft",
     "contributor": "project",
     "updated": "2026-11-27",
-    "on_lines": [],
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     }
+    ],
     "summary": "A Short Line stopping place and water tank in South Cheyenne Canon, a little north of Tunnel 4, by a guide of 1988."
    }
   },
@@ -4848,7 +4870,12 @@
     "status": "draft",
     "contributor": "project",
     "updated": "2026-11-27",
-    "on_lines": [],
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     }
+    ],
     "summary": "Where the High Drive met the Short Line, a stopping place for Bruin Inn in North Cheyenne Canon, by a guide of 1988."
    }
   },
@@ -4875,7 +4902,12 @@
     "status": "draft",
     "contributor": "project",
     "updated": "2026-11-27",
-    "on_lines": [],
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     }
+    ],
     "summary": "A named point on the Short Line between Rosemont and Saderlind, by a guide of 1988."
    }
   },
@@ -5663,6 +5695,108 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.122761,
+     38.781626
+    ]
+   },
+   "properties": {
+    "id": "place:gillett-midland-terminal-depot",
+    "name": "Gillett depot (Midland Terminal)",
+    "grade": "measured",
+    "error_ft": 10,
+    "kind": "stop",
+    "basis": "The depot's footprint is drawn on the insurance sheet of November 1896, at 50 ft to the inch. It stands about 200 ft from the point the atlas gives for the town. The position is the one in the atlas's own record of the place (atlas/places/gillett/, structure:gillett:depot), graded there measured and good to about 10 ft; this pin repeats it so that the station has its own point on the regional map. The first year given is that of the earliest map that draws the building, not of its opening.",
+    "sources": [
+     "source:sanborn-gillett-1896",
+     "source:station-register-2026-11-29"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": 41.3
+     }
+    ],
+    "summary": "The Midland Terminal's passenger station at Gillett, on the west side of the town. See the worked place, Gillett, for the building itself.",
+    "valid_from": 1896,
+    "valid_to": 1949
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.140517,
+     38.712661
+    ]
+   },
+   "properties": {
+    "id": "place:victor-midland-terminal-depot",
+    "name": "Victor depot (Midland Terminal)",
+    "grade": "measured",
+    "error_ft": 15,
+    "kind": "stop",
+    "basis": "The Sanborn sheets of August 1900 and December 1908 draw it at the south-east corner of 4th Street and Granite Avenue, lettered 'M. T. Ry Depot' in 1900 and 'Passenger Station' in 1908. It stands about 1,000 ft from the point the atlas gives for the town. The Florence and Cripple Creek had a separate depot at Victor, which has its own record there. The position is the one in the atlas's own record of the place (atlas/places/victor/, structure:victor:mt-depot), graded there measured and good to about 15 ft; this pin repeats it so that the station has its own point on the regional map. The first year given is that of the earliest map that draws the building, not of its opening.",
+    "sources": [
+     "source:sanborn-victor",
+     "source:station-register-2026-11-29"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": 51.6
+     }
+    ],
+    "summary": "The Midland Terminal's brick depot at Victor, at the south-east corner of 4th Street and Granite Avenue. See the worked place, Victor, for the building itself.",
+    "valid_from": 1900,
+    "valid_to": 1949
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.172159,
+     38.74685
+    ]
+   },
+   "properties": {
+    "id": "place:cripple-creek-midland-terminal-depot",
+    "name": "Cripple Creek depot (Midland Terminal)",
+    "grade": "inferred",
+    "error_ft": 30,
+    "kind": "stop",
+    "basis": "The Sanborn sheets of 1900 (sheet 12, 'M. T. R. R. Depot') and 1908 (sheet 19, 'Depot') draw it at the east end of Bennett Avenue, just west of the tracks. It stands about 1,750 ft from the point the atlas gives for the town. No Short Line depot is drawn on the sheets read; a caption of 1971 by Tivis Wilkins in the Colorado Railroad Museum's collection, a later and secondary witness, calls this building the former union depot of the Midland Terminal and the Short Line, which is not confirmed here. The position is the one in the atlas's own record of the place (atlas/places/cripple-creek/, structure:cripple-creek:mt-depot), graded there inferred and good to about 30 ft; this pin repeats it so that the station has its own point on the regional map. The first year given is that of the earliest map that draws the building, not of its opening.",
+    "sources": [
+     "source:sanborn-cripple-creek-1900-1908",
+     "source:station-register-2026-11-29"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": 56.9
+     }
+    ],
+    "summary": "The Midland Terminal's brick depot at the east end of Bennett Avenue in Cripple Creek. See the worked place, Cripple Creek, for the building itself.",
+    "valid_from": 1900,
+    "valid_to": 1949
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.834603,
      38.828288
     ]
@@ -5672,7 +5806,7 @@
     "name": "Hulbert",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 1.0 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1929 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 1.0 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1929 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5683,6 +5817,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": null
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 1.0
      }
     ],
@@ -5703,7 +5841,7 @@
     "name": "Colorado City",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 3.0 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1888 to 1948), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 3.0 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1888 to 1948), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5714,6 +5852,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": 3.3
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 3.0
      }
     ],
@@ -5734,7 +5876,7 @@
     "name": "Manitou Iron Springs",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 6.8 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1888 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 6.8 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1888 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5745,6 +5887,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": 7.3
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 6.8
      }
     ],
@@ -5765,7 +5911,7 @@
     "name": "Lime Rock",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 7.5 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1937 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 7.5 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1937 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5776,6 +5922,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": null
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 7.5
      }
     ],
@@ -5796,7 +5946,7 @@
     "name": "Crags",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 9.5 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1920 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 9.5 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1920 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5807,6 +5957,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": null
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 9.5
      }
     ],
@@ -5827,7 +5981,7 @@
     "name": "Culver",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 12.7 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1888 to 1920), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 12.7 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1888 to 1920), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5838,6 +5992,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": 13.0
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 12.7
      }
     ],
@@ -5858,7 +6016,7 @@
     "name": "Bison",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 17.6 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1920 to 1920), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 17.6 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1920 to 1920), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5869,6 +6027,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": null
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 17.6
      }
     ],
@@ -5889,7 +6051,7 @@
     "name": "Woodland",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 20.0 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1890 to 1948), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Printed 'Woodland' by the Midland Terminal and 'Woodland Park' by the Colorado Midland.",
+    "basis": "Placed by its printed mileage: 20.0 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1890 to 1948), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Printed 'Woodland' by the Midland Terminal and 'Woodland Park' by the Colorado Midland. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5900,6 +6062,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": 20.4
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 20.0
      }
     ],
@@ -5920,7 +6086,7 @@
     "name": "Edlowe",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 23.3 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1920 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 23.3 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1920 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5931,6 +6097,10 @@
     "on_lines": [
      {
       "line": "line:colorado-midland",
+      "milepost": 23.8
+     },
+     {
+      "line": "line:midland-terminal",
       "milepost": 23.3
      }
     ],
@@ -5951,7 +6121,7 @@
     "name": "Waters",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 37.2 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1920 to 1932), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 37.2 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1920 to 1932), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5962,7 +6132,7 @@
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": 10.3
+      "milepost": 37.2
      }
     ],
     "summary": "A station in the railway's public timetables, 1920 to 1932. Pinned from its printed mileage; not worked up yet."
@@ -5982,7 +6152,7 @@
     "name": "Bull Hill",
     "grade": "inferred",
     "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 48.3 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1909 to 1948), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. ",
+    "basis": "Placed by its printed mileage: 48.3 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1909 to 1948), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -5993,7 +6163,7 @@
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": 21.4
+      "milepost": 48.3
      }
     ],
     "summary": "A station in the railway's public timetables, 1909 to 1948. Pinned from its printed mileage; not worked up yet."
@@ -7673,7 +7843,7 @@
     "name": "Anaconda",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 55.0 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 1.9 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined.",
+    "basis": "Placed by its printed mileage: 55.0 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 1.9 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -7684,7 +7854,7 @@
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": 28.1
+      "milepost": 55.0
      }
     ],
     "summary": "A station in the Midland Terminal's public timetables (1920; also 1909 to 1948). Pinned from its printed mileage; not worked up yet."
@@ -7704,7 +7874,7 @@
     "name": "Beacon Hill",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 54.3 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 2.6 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined.",
+    "basis": "Placed by its printed mileage: 54.3 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 2.6 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -7715,7 +7885,7 @@
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": 27.4
+      "milepost": 54.3
      }
     ],
     "summary": "A station in the Midland Terminal's public timetables (1920; 1920 only). Pinned from its printed mileage; not worked up yet."
@@ -7735,7 +7905,7 @@
     "name": "Elkton",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 53.4 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 3.5 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined.",
+    "basis": "Placed by its printed mileage: 53.4 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 3.5 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -7746,7 +7916,7 @@
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": 26.5
+      "milepost": 53.4
      }
     ],
     "summary": "A station in the Midland Terminal's public timetables (1920; also 1909 to 1948). Pinned from its printed mileage; not worked up yet."
@@ -7766,7 +7936,7 @@
     "name": "Eclipse",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 53.1 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 3.8 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined.",
+    "basis": "Placed by its printed mileage: 53.1 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 3.8 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -7777,7 +7947,7 @@
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": 26.2
+      "milepost": 53.1
      }
     ],
     "summary": "A station in the Midland Terminal's public timetables (1920; 1920 to 1945). Pinned from its printed mileage; not worked up yet."
@@ -7797,7 +7967,7 @@
     "name": "Victor Junction",
     "grade": "inferred",
     "error_ft": 100,
-    "basis": "Placed where two railway benches meet on the 1 m lidar at the foot of Squaw Mountain west of Victor (routes/midland-terminal-victor-junction.json), not by mileage: the Midland Terminal's main track and the leg to the Victor depot. The timetable of 1920 prints Victor Junction 0.6 mile from Victor; the junction found is 0.56 mile from the depot. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined.",
+    "basis": "Placed where two railway benches meet on the 1 m lidar at the foot of Squaw Mountain west of Victor (routes/midland-terminal-victor-junction.json), not by mileage: the Midland Terminal's main track and the leg to the Victor depot. The timetable of 1920 prints Victor Junction 0.6 mile from Victor; the junction found is 0.56 mile from the depot. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -7808,7 +7978,7 @@
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": 25.3
+      "milepost": 52.2
      }
     ],
     "summary": "A station in the Midland Terminal's public timetables (1920 to 1945). Pinned from its printed mileage; not worked up yet."
@@ -7828,7 +7998,7 @@
     "name": "Independence",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 49.1 miles from Colorado Springs in the Midland Terminal's timetables of 1920 to 1945, that is 22.2 miles from Divide, measured along the atlas's route from Divide, stretched by 0.5 per cent so that the Gillett depot falls at its printed mile. Beyond Cameron the route is in mine-disturbed ground and its last part is a corridor from the 1903 map, so the pin is good to about a quarter of a mile along the line and 300 ft across. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined.",
+    "basis": "Placed by its printed mileage: 49.1 miles from Colorado Springs in the Midland Terminal's timetables of 1920 to 1945, that is 22.2 miles from Divide, measured along the atlas's route from Divide, stretched by 0.5 per cent so that the Gillett depot falls at its printed mile. Beyond Cameron the route is in mine-disturbed ground and its last part is a corridor from the 1903 map, so the pin is good to about a quarter of a mile along the line and 300 ft across. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
@@ -7839,7 +8009,7 @@
     "on_lines": [
      {
       "line": "line:midland-terminal",
-      "milepost": 22.2
+      "milepost": 49.1
      }
     ],
     "summary": "A station in the Midland Terminal's public timetables (1895 to 1945). Pinned from its printed mileage; not worked up yet."

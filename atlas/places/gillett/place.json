@@ -11,7 +11,7 @@
  ],
  "status": "reviewed",
  "contributor": "project",
- "updated": "2026-11-23",
+ "updated": "2026-11-29",
  "kind": "town",
  "geometry": {
   "type": "Point",
@@ -24,7 +24,7 @@
  "on_lines": [
   {
    "line": "line:midland-terminal",
-   "milepost": null
+   "milepost": 41.3
   }
  ],
  "local_frame": {

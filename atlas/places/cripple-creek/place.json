@@ -16,12 +16,12 @@
  ],
  "status": "reviewed",
  "contributor": "project",
- "updated": "2026-11-24",
+ "updated": "2026-11-29",
  "kind": "town",
  "on_lines": [
   {
    "line": "line:midland-terminal",
-   "milepost": null
+   "milepost": 56.9
   },
   {
    "line": "line:florence-and-cripple-creek",
