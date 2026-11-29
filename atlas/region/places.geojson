@@ -5797,6 +5797,47 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -104.94987,
+     38.73026
+    ]
+   },
+   "properties": {
+    "id": "place:summit-short-line",
+    "name": "Summit",
+    "grade": "inferred",
+    "error_ft": 200,
+    "kind": "stop",
+    "basis": "A photograph of 1911 (Denver Public Library Z-5336) shows engine 8 with a train at Summit, three tracks, and three small frame buildings to the right of the engine's track. The skyline of the 1 m lidar was matched to the photograph's skyline from 578 positions along the line, looking both ways: only one short stretch fits, to about a seventh of a degree over 23 points, and the next best is nearly four times worse. That puts the camera at 38.72969, -104.94917, looking west-north-west, good to about 100 ft. The buildings stand about 125, 285 and 460 ft ahead of the camera, distances judged from the assumed sizes of men, doors and gable ends. The point given is the nearer gabled building. Which of the three was the depot the photograph does not show, and no name board is seen; the picture is named as Summit by the title on the back of the print. So the point is inferred and good to about 200 ft. The lidar shows the level bench but no building platform; a modern road runs over the ground. The two rocky tops are lettered Mount Big Chief on the USGS sheet of 1948. The Short Line's public timetable of 26 September 1909 prints Summit at 21.4 miles from Colorado Springs Yard; that mileage, measured along the atlas's route, falls about 970 ft east-south-east of this point, within the quarter of a mile the mileage method is good to. Wolfe's guide of 1988, a secondary source not used in the fit, puts the station about 60 ft from this point. The fit was made by a helper; the atlas's editor looked at its overlay and plan and did not re-run the numbers.",
+    "sources": [
+     "source:summit-camera-fit-2026-11-29",
+     "source:lidar-3dep",
+     "source:official-guide-timetables"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 21.4
+     }
+    ],
+    "summary": "The Short Line's station at the top of its climb, on a level bench with three tracks below the two rocky tops of Mount Big Chief. Placed from a photograph of 1911.",
+    "local": {
+     "camera": [
+      -104.94917,
+      38.72969
+     ],
+     "camera_bearing": 301,
+     "camera_photo": "photo:region:dpl-z-5336"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.834603,
      38.828288
     ]
@@ -6258,37 +6299,6 @@
      {
       "line": "line:cs-and-cc-district",
       "milepost": 14.9
-     }
-    ],
-    "summary": "A station in the Short Line's public timetable of 1909. Pinned from its printed mileage; not worked up yet."
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.946624,
-     38.729456
-    ]
-   },
-   "properties": {
-    "id": "place:summit-short-line",
-    "name": "Summit",
-    "grade": "inferred",
-    "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 21.4 miles from Colorado Springs Yard in the Short Line's public timetable of 26 September 1909, measured along the atlas's checked route. The route begins about 2.9 miles out from the yard; that offset comes from three places located independently, which agree to a tenth of a mile. The point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground.",
-    "sources": [
-     "source:official-guide-timetables"
-    ],
-    "status": "draft",
-    "contributor": "project",
-    "updated": "2026-11-29",
-    "kind": "stop",
-    "on_lines": [
-     {
-      "line": "line:cs-and-cc-district",
-      "milepost": 21.4
      }
     ],
     "summary": "A station in the Short Line's public timetable of 1909. Pinned from its printed mileage; not worked up yet."

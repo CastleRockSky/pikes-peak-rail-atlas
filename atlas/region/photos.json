@@ -10836,7 +10836,7 @@
   "shows": [
    "place:manitou-iron-springs",
    "place:cm-iron-springs-bridge",
-   "place:cm-tunnel-2"
+   "place:cm-tunnel-1"
   ],
   "topics": [
    "photograph"
@@ -10852,19 +10852,19 @@
      "place": "place:manitou-iron-springs",
      "name": "Manitou Iron Springs",
      "how": "named",
-     "note": "Lettered by the publisher as the view east from Iron Springs station. The picture is taken from the station's neighbourhood and does not single out a station building."
+     "note": "Lettered by the publisher as the view east from Iron Springs station. A camera fit against the lidar (29 November 2026) puts the camera on the open hillside about 320 ft from the track, not at a building; the picture does not show which building, if any, was the station."
     },
     {
      "place": "place:cm-iron-springs-bridge",
      "name": "Iron Springs bridge over Ruxton Creek (Colorado Midland)",
      "how": "named",
-     "note": "The curved trestle at right, by the title and its place beside the station."
+     "note": "The curved trestle at right. A camera fit against the lidar (29 November 2026) lays the atlas's line of the bridge along the photographed deck."
     },
     {
-     "place": "place:cm-tunnel-2",
-     "name": "Colorado Midland Tunnel 2 (as numbered on a supplied map)",
+     "place": "place:cm-tunnel-1",
+     "name": "Colorado Midland Tunnel 1 (as numbered on a supplied map)",
      "how": "probable",
-     "note": "The tunnel mouth in the middle of the picture. That it is Tunnel 2 is inferred from its place next to the bridge; no camera fit has been made."
+     "note": "The tunnel mouth in the middle of the picture is the west portal of Tunnel 1, by a camera fit against the lidar made on 29 November 2026: inferred. Until that day the atlas tied it to Tunnel 2, which lies nearer the bridge and whose portal cannot be made out in the picture."
     }
    ]
   }
@@ -11146,7 +11146,7 @@
      "place": "place:summit-short-line",
      "name": "Summit",
      "how": "named",
-     "note": "Named by the title, which the library takes from the back of the print. No name board is seen in the picture, and the pin's place does not come from this photograph."
+     "note": "Named by the title, which the library takes from the back of the print. No name board is seen in the picture. The pin's place comes from this photograph: its camera was fitted against the lidar on 29 November 2026, and the pin is on the nearer of the buildings at right."
     }
    ]
   }
