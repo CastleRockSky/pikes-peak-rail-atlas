@@ -5839,6 +5839,43 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -104.927943,
+     38.857943
+    ]
+   },
+   "properties": {
+    "id": "place:manitou-iron-springs",
+    "name": "Manitou Iron Springs",
+    "grade": "inferred",
+    "error_ft": 200,
+    "kind": "stop",
+    "basis": "The pin marks station ground, not a building. A photograph lettered by its publisher 'East from Iron Springs Sta. Col. Midland R.R.' (Denver Public Library WHJ-843) was fitted against the 1 m lidar: the atlas's line of the Iron Springs bridge lies along the photographed trestle and the portal of Tunnel 1 falls on the tunnel mouth, which puts the camera on the open hillside about 320 ft from the track, looking down on a level terrace at the bridge's west end. On the lidar that terrace is a strip at track level, 70 to 135 ft wide and about 345 ft long, almost all on the east side of the line, and it is the only level ground beside the line between the descent from Tunnel 3 and the bridge. That the station stood on it is inferred from the photograph's title and from there being nowhere else for it; the point given is on the terrace beside the track, good to about 200 ft along the line and 60 ft across. No building in the photograph can be shown to be a depot, and no platform edge shows on the lidar. No map read draws the station: the Sanborn maps of Manitou of 1886 to 1900 show the Iron Springs Hotel and the cog road's depot but not the Midland's line here, and the USGS sheets of 1893 to 1948 mark no station. The Midland Terminal's public timetables print the stop at 6.8 miles from Colorado Springs; that mileage, measured along the atlas's route, falls about 310 ft from this point, on the bridge, within the quarter of a mile the mileage method is good to. Whether there was ever a station building, and at which end of the terrace, is not known. The fit and the map reading were made by helpers; the atlas's editor looked at their pictures and did not re-run the numbers. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
+    "sources": [
+     "source:iron-springs-station-study-2026-11-29",
+     "source:lidar-3dep",
+     "source:official-guide-timetables"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:colorado-midland",
+      "milepost": 7.3
+     },
+     {
+      "line": "line:midland-terminal",
+      "milepost": 6.8
+     }
+    ],
+    "summary": "The Colorado Midland's stop for the Iron Springs and the Pikes Peak cog road, in the railway's public timetables from 1888 to 1945. The pin marks the level ground beside the line at the west end of the Iron Springs bridge; no station building has been found."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.834603,
      38.828288
     ]
@@ -5902,41 +5939,6 @@
      }
     ],
     "summary": "A station in the railway's public timetables, 1888 to 1948. Pinned from its printed mileage; not worked up yet."
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.927481,
-     38.857162
-    ]
-   },
-   "properties": {
-    "id": "place:manitou-iron-springs",
-    "name": "Manitou Iron Springs",
-    "grade": "inferred",
-    "error_ft": 1300,
-    "basis": "Placed by its printed mileage: 6.8 miles from Colorado Springs in the Midland Terminal's public timetables (printed 1888 to 1945), measured along the atlas's checked route from Divide. The timetable rounds to a tenth of a mile and the route's length is uncertain by 0.1 to 0.2 mile, so the point is good to about a quarter of a mile along the track. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
-    "sources": [
-     "source:official-guide-timetables"
-    ],
-    "status": "draft",
-    "contributor": "project",
-    "updated": "2026-11-29",
-    "kind": "stop",
-    "on_lines": [
-     {
-      "line": "line:colorado-midland",
-      "milepost": 7.3
-     },
-     {
-      "line": "line:midland-terminal",
-      "milepost": 6.8
-     }
-    ],
-    "summary": "A station in the railway's public timetables, 1888 to 1945. Pinned from its printed mileage; not worked up yet."
    }
   },
   {
