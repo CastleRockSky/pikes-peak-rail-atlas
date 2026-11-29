@@ -11244,5 +11244,52 @@
     }
    ]
   }
+ },
+ {
+  "id": "photo:region:dpl-whj-966",
+  "name": "Santa Fe-Midland Depot. Colorado Springs",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A rock-faced stone depot with a hipped roof, a raised clerestory, a tall chimney and a 'Colorado Springs' board under its eaves stands right of three tracks behind a wide plank platform. Coaches stand on the left-hand track. Beyond the depot are a water tank and a taller stone building. Mountains fill the background, a long flat-topped one at the left. Marks on the copy: The publisher's own number and title lettered along the bottom ('3382 - Santa Fe-Midland Depot. Colorado Springs.'). A small red paper label, handwritten 'Extra', is stuck on the lower left corner of the print.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "WHJ-966",
+  "url": "https://digital.denverlibrary.org/nodes/view/1074591",
+  "photographer": "William Henry Jackson (attributed by the library)",
+  "date": "1882-1900",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, WHJ-966",
+  "image": "img/collection/dpl-whj-966.jpg",
+  "thumb": "img/collection/t/dpl-whj-966.jpg",
+  "w": 1999,
+  "h": 1453,
+  "shows": [
+   "place:colorado-springs-union-depot"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st2",
+   "source_file": "research/photos/referenced/dpl/dpl-whj-966-santa-fe-midland-depot-colorado-springs.jpg",
+   "places": [
+    {
+     "place": "place:colorado-springs-union-depot",
+     "name": "Colorado Springs Union Depot (Santa Fe; used by the Colorado Midland and the Short Line)",
+     "how": "named",
+     "note": "Lettered by the publisher as the Santa Fe-Midland depot at Colorado Springs. This is the stone union depot that stood on the station block before the brick station of 1917; the pin's point is on the later building, about 120 ft away. That the depot of the photograph is the stone building the maps of 1890 and 1907 draw on this block is inferred."
+    }
+   ]
+  }
  }
 ]

@@ -5663,8 +5663,9 @@
     "grade": "inferred",
     "error_ft": 300,
     "kind": "stop",
-    "basis": "The Sanborn map of Colorado Springs of 1907, sheet 57 (looked at by the atlas's editor), draws a station beside the Santa Fe tracks and letters it 'Union Depot for A.T.&S.F. R.R., C.&S. R.R., Col. Mid. & Cripple Creek Short Line'. The sheet could not be fitted to the ground by street corners, the street data held stopping short of that block, so the position is that of the station building which the USGS sheet of 1948 draws on the same spot. The building of 1948 may be a later one than that of 1907 on the same ground, so the point is inferred and good to about 300 ft. The Official Guide's Midland Terminal tables of 1920 and 1932 to 1941 say its trains used the Santa Fe station, taken to be this one: inferred. The years given are those of the sources, not of opening and closing. Neither railway's own yard or freight house is given here.",
+    "basis": "Two buildings in turn stood on this block (block 245), and the point given is on the later one. The Sanborn map of 1907, sheet 57, draws a stone station about 191 ft long on the west side of the Santa Fe tracks and letters it 'Union Depot for A.T.&S.F. R.R., C.&S. R.R., Col. Mid. & Cripple Creek Short Line'; the key sheet of the Sanborn map of August 1890 letters 'Depot' on the same block against the same track. A photograph lettered 'Santa Fe-Midland Depot. Colorado Springs' (Denver Public Library WHJ-966) shows a rock-faced stone depot with the mountains behind; its skyline, fitted roughly, has the camera looking south-south-west along the tracks with Cheyenne Mountain at the left and the depot on the west side, as the maps draw it. That the photograph's depot is the stone building of the maps is inferred. Its north end does not match the restaurant block the 1907 sheet draws there, which was probably built after the photograph: conjecture. The present brick station was built on the same block in 1916 and 1917, by the National Register nomination of 1979, a secondary source; it is the building the USGS sheet of 1948 draws, and the point given is on it. The stone depot's middle works out about 120 ft from the point, known east to west only to about 150 ft, so the point serves for both and is good to about 300 ft. No building date for the stone depot was found. The Official Guide's Midland Terminal tables of 1920 and 1932 to 1941 say its trains used the Santa Fe station, taken to be this ground: inferred. The years given are those of the earliest and latest maps read, not of opening and closing. Neither railway's own yard or freight house is given here. The maps and the skyline were read by a helper; the atlas's editor looked at its comparison sheet and did not re-read them.",
     "sources": [
+     "source:colorado-springs-depot-study-2026-11-29",
      "source:station-register-2026-11-29",
      "source:official-guide-timetables"
     ],
@@ -5685,9 +5686,9 @@
       "milepost": null
      }
     ],
-    "summary": "The passenger station in Colorado Springs that the Colorado Midland and the Short Line shared with the Santa Fe and the Colorado and Southern, at the east end of Pikes Peak Avenue. Midland Terminal trains used the Santa Fe station in later years.",
-    "valid_from": 1907,
-    "valid_to": 1941
+    "summary": "The Santa Fe's passenger station ground in Colorado Springs, south of Pikes Peak Avenue on the west side of the tracks. A stone union depot stood here from at least 1890, shared by the Colorado Midland and, from 1901, the Short Line; a brick station replaced it on the same block in 1917, and Midland Terminal trains used the Santa Fe station in later years.",
+    "valid_from": 1890,
+    "valid_to": 1948
    }
   },
   {
