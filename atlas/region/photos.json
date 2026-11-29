@@ -10664,5 +10664,54 @@
     }
    ]
   }
+ },
+ {
+  "id": "photo:region:ppld-402-100",
+  "name": "Poverty Gulch Bridge",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A tall timber trestle on a strong curve crosses a bare gulch from a rock fill in the foreground. An electric line under trolley poles passes beneath its near end and runs on up the gulch at the right. Mine buildings and dumps stand on the hill behind. Marks on the copy: The photographer's own title and number lettered along the bottom ('Poverty Gulch Bridge. C.S.&C.C.Ry.', 'Harlan Photo. 339'); nothing else.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "402-100",
+  "url": "https://digitalcollections.ppld.org/nodes/view/73591",
+  "photographer": "A. J. Harlan",
+  "date": "about 1901",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: In Copyright - Educational Use (PPLD site statement: free for private study, research and education; other use including publication to be requested through Regional History & Genealogy).",
+  "credit": "Pikes Peak Library District, Special Collections, 402-100",
+  "image": "img/collection/ppld-402-100.jpg",
+  "thumb": "img/collection/t/ppld-402-100.jpg",
+  "w": 2200,
+  "h": 1400,
+  "shows": [
+   "place:sl-poverty-gulch-trestle"
+  ],
+  "topics": [
+   "Short Line",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Short Line",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "pg",
+   "source_file": "research/photos/referenced/ppld/ppld-402-100-poverty-gulch-bridge.jpg",
+   "places": [
+    {
+     "place": "place:sl-poverty-gulch-trestle",
+     "name": "Poverty Gulch trestle, Cripple Creek (Short Line): approximate site",
+     "how": "named",
+     "note": "Named by the photographer's lettering on the print. The pin's place is approximate and comes from maps, not from this photograph: no camera could be fitted to it, the gulch being buried."
+    }
+   ]
+  }
  }
 ]
