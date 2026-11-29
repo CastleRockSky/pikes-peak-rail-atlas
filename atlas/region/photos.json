@@ -2093,7 +2093,7 @@
   "rights_note": "From the public collection named; taken as public domain there. Its date is not printed on the item.",
   "credit": "Library of Congress (LCCN 93505884 in the file name; a number scratched in the black negative border at the rig)",
   "shows": [
-   "place:manitou-springs"
+   "place:mpp-manitou-depot"
   ],
   "topics": [
    "Manitou and Pike's Peak",
@@ -2108,10 +2108,10 @@
    "source_file": "High Res Scans/Cog_Road_Depot,_Manitou_LCCN93505884.jpg",
    "places": [
     {
-     "place": "place:manitou-springs",
-     "name": "Manitou (depot site as marked on a supplied map)",
+     "place": "place:mpp-manitou-depot",
+     "name": "Manitou depot (Pikes Peak cog road)",
      "how": "named",
-     "note": "The cog railway's depot at Manitou, not the Colorado Midland's."
+     "note": "The cog railway's depot at Manitou. It was tied to the Colorado Midland's station pin until 29 November 2026."
     }
    ]
   },

@@ -754,5 +754,13 @@
   "holder": "Pikes Peak Library District, Special Collections",
   "date": "about 1901",
   "accessed": "2026-11-29"
+ },
+ {
+  "id": "source:station-register-2026-11-29",
+  "kind": "notes",
+  "title": "Station register for the Colorado Midland (Colorado Springs to Divide), the Midland Terminal and the Short Line, compiled for the atlas from the timetables and maps it holds, with the held maps read for station positions: the USGS Cripple Creek Special Map surveyed 1894 (Geologic Folio 7, edition of May 1895); the Sanborn map of Colorado Springs of 1907, sheet 57; the USGS Colorado Springs sheet of 1948 (1:24,000); the 1 m lidar. Notes in research/stations/st1a-register.md and st1c-map-placings.md",
+  "holder": "the atlas's own notes; the maps as named",
+  "date": "1895-1948",
+  "accessed": "2026-11-29"
  }
 ]

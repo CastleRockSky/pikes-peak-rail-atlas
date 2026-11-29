@@ -1281,7 +1281,7 @@
     "name": "Fairview (a modern map name near Cripple Creek; not the Short Line's Fairview)",
     "grade": "conjecture",
     "error_ft": 1500,
-    "basis": "An OpenStreetMap hamlet of this name lies 40 ft from the cs and cc district grade. Whether the railway had a stop here, and where, has not been checked. Named in the Short Line's timetable of 26 September 1909 as a telegraph station, 10.7 miles from Colorado Springs Yard. Measured along the checked route this point is more than a mile from the line and 26 miles from where the Short Line's timetable puts its Fairview (10.7 miles from Colorado Springs Yard). It is a different Fairview, and is not shown as a station.",
+    "basis": "An OpenStreetMap hamlet of this name lies 40 ft from the cs and cc district grade. Whether the railway had a stop here, and where, has not been checked. Named in the Short Line's timetable of 26 September 1909 as a telegraph station, 10.7 miles from Colorado Springs Yard. Measured along the checked route this point is more than a mile from the line and 26 miles from where the Short Line's timetable puts its Fairview (10.7 miles from Colorado Springs Yard). It is a different Fairview, and is not shown as a station. Measured along the checked route this point is more than a mile from the line and 26 miles from where the Short Line's timetable puts its Fairview (10.7 miles from Colorado Springs Yard). It is a different Fairview, and is not shown as a station. The Short Line's milepost 10.7 was carried on this pin by mistake until 29 November 2026 and has been taken off.",
     "sources": [
      "source:osm-railways",
      "source:official-guide-timetables"
@@ -1293,7 +1293,7 @@
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
-      "milepost": 10.7
+      "milepost": null
      }
     ],
     "summary": "A name on the modern map beside the district lines. The Short Line's station called Fairview was 10.7 miles from Colorado Springs Yard, some 25 miles east of here, and has its own pin."
@@ -5539,6 +5539,123 @@
      "length_ft": 400,
      "height_ft": 70
     }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.12775,
+     38.74879
+    ]
+   },
+   "properties": {
+    "id": "place:grassy-midland-terminal-1895",
+    "name": "Grassy (the Midland Terminal's railhead of 1895)",
+    "grade": "inferred",
+    "error_ft": 400,
+    "kind": "stop",
+    "basis": "The USGS Cripple Creek Special Map, surveyed in 1894 and printed in May 1895, letters 'Grassy' over a group of buildings beside the Midland Terminal's track where its line from the north-east ends (looked at by the atlas's editor). The point given is among the buildings beside the track under that lettering; which of them was the depot the map does not say, so it is inferred and good to about 400 ft. It lies about 1,800 ft east of the atlas's point for Cameron and about 1,750 ft from the Short Line's Grassy. The Official Guide tables print Grassy for the Midland Terminal in 1895 and Cameron from 1900, which suggests Cameron grew on the old railhead: inferred. The years given are those of the map and the tables, not of opening and closing. Photographs titled as the stage at 'Grassy Depot, Midland Terminal' (Denver Public Library P-671, P-252) are of this place by their titles.",
+    "sources": [
+     "source:station-register-2026-11-29",
+     "source:official-guide-timetables"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": null
+     }
+    ],
+    "summary": "The end of the Midland Terminal's track in 1895, where passengers changed to stages for the camps. It stood where Cameron later grew, and is a different place from the Short Line's station called Grassy, a third of a mile to the south-east.",
+    "valid_from": 1895,
+    "valid_to": 1900
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.94027,
+     38.73662
+    ]
+   },
+   "properties": {
+    "id": "place:sl-mt-rosa-wye",
+    "name": "Mt. Rosa wye (the Summit wye), Short Line",
+    "grade": "inferred",
+    "error_ft": 50,
+    "kind": "other",
+    "basis": "The 1 m lidar shows the whole triangle (looked at by the atlas's editor): the main line on a curve, a leg leaving it at an east switch, a tail running north-west, and a west leg on a raised bench rejoining the main line to the south. The point given is the middle of the triangle; the legs are traced to about 20 ft and the point is good to about 50 ft. The map in Engineering News of 1 May 1902 marks a 'Mt. Rosa Wye' on this part of the line; Wolfe's guide of 1988, a secondary source, calls it the Summit wye. That this triangle is the wye those sources name is inferred from its place on the line.",
+    "sources": [
+     "source:station-register-2026-11-29",
+     "source:lidar-3dep",
+     "source:engineering-news-1902-short-line"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     }
+    ],
+    "summary": "A wye on the Short Line near its summit, where engines were turned. All three legs survive as benches on the ground.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "tail": [
+      -104.940877,
+      38.737081
+     ]
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.81436,
+     38.83283
+    ]
+   },
+   "properties": {
+    "id": "place:colorado-springs-union-depot",
+    "name": "Colorado Springs Union Depot (Santa Fe; used by the Colorado Midland and the Short Line)",
+    "grade": "inferred",
+    "error_ft": 300,
+    "kind": "stop",
+    "basis": "The Sanborn map of Colorado Springs of 1907, sheet 57 (looked at by the atlas's editor), draws a station beside the Santa Fe tracks and letters it 'Union Depot for A.T.&S.F. R.R., C.&S. R.R., Col. Mid. & Cripple Creek Short Line'. The sheet could not be fitted to the ground by street corners, the street data held stopping short of that block, so the position is that of the station building which the USGS sheet of 1948 draws on the same spot. The building of 1948 may be a later one than that of 1907 on the same ground, so the point is inferred and good to about 300 ft. The Official Guide's Midland Terminal tables of 1920 and 1932 to 1941 say its trains used the Santa Fe station, taken to be this one: inferred. The years given are those of the sources, not of opening and closing. Neither railway's own yard or freight house is given here.",
+    "sources": [
+     "source:station-register-2026-11-29",
+     "source:official-guide-timetables"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:colorado-midland",
+      "milepost": null
+     },
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     },
+     {
+      "line": "line:midland-terminal",
+      "milepost": null
+     }
+    ],
+    "summary": "The passenger station in Colorado Springs that the Colorado Midland and the Short Line shared with the Santa Fe and the Colorado and Southern, at the east end of Pikes Peak Avenue. Midland Terminal trains used the Santa Fe station in later years.",
+    "valid_from": 1907,
+    "valid_to": 1941
    }
   },
   {
