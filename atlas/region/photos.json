@@ -10713,5 +10713,536 @@
     }
    ]
   }
+ },
+ {
+  "id": "photo:region:dpl-h-627",
+  "name": "The Colo Midland R. Ry Shops at Colo City",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: Across a field: a stone roundhouse behind bare trees at left, flat cars, a two-storey stone building with a gambrel roof in the middle, and a long shed with two tall stacks at right. Pikes Peak in snow behind. Marks on the copy: The photographers' own number, title and name lettered at lower left; nothing else. The print has two large faded patches.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "H-627",
+  "url": "https://digital.denverlibrary.org/nodes/view/1118412",
+  "photographer": "Rose & Hopkins",
+  "date": "1886-1901",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, H-627",
+  "image": "img/collection/dpl-h-627.jpg",
+  "thumb": "img/collection/t/dpl-h-627.jpg",
+  "w": 1999,
+  "h": 1579,
+  "shows": [
+   "place:colorado-city"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/dpl/dpl-h-627-colorado-midland-shops-colorado-city.jpg",
+   "places": [
+    {
+     "place": "place:colorado-city",
+     "name": "Colorado City",
+     "how": "named",
+     "note": "Lettered by the photographers as the Colorado Midland's shops at Colorado City. The shops are not the passenger station; the pin is the station's."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-x-1505",
+  "name": "Colorado Midland Depot, Manitou",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: From above: a one-storey rock-faced stone depot with a bay toward the track, a hipped roof and two chimneys; a plank platform; an open shed at right; a car lettered 'C.M.R'Y 5182' at left. The town lies below and hills rise behind. Marks on the copy: The title lettered along the bottom, its first words lost with the lower left corner of the negative; nothing else.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "X-1505",
+  "url": "https://digital.denverlibrary.org/nodes/view/1122831",
+  "photographer": "not given by the library",
+  "date": "1887-1910",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, X-1505",
+  "image": "img/collection/dpl-x-1505.jpg",
+  "thumb": "img/collection/t/dpl-x-1505.jpg",
+  "w": 2000,
+  "h": 1140,
+  "shows": [
+   "place:manitou-springs"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/dpl/dpl-x-1505-colorado-midland-depot-manitou.jpg",
+   "places": [
+    {
+     "place": "place:manitou-springs",
+     "name": "Manitou (depot site as marked on a supplied map)",
+     "how": "named",
+     "note": "Lettered on the negative '...Midland Depot, Manitou'; a Colorado Midland car stands beside the building."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-whj-843",
+  "name": "East from Iron Springs Sta. Col. Midland R.R.",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: From a hillside: the railway on a curved timber trestle at right, running on past spoil dumps to a tunnel mouth in the middle. Houses stand below; Manitou and the plains lie beyond. Marks on the copy: The publisher's own number, title and name lettered along the bottom; nothing else.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "WHJ-843",
+  "url": "https://digital.denverlibrary.org/nodes/view/1047002",
+  "photographer": "W. H. Jackson Photo. Co.",
+  "date": "1882-1900",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, WHJ-843",
+  "image": "img/collection/dpl-whj-843.jpg",
+  "thumb": "img/collection/t/dpl-whj-843.jpg",
+  "w": 1999,
+  "h": 1144,
+  "shows": [
+   "place:manitou-iron-springs",
+   "place:cm-iron-springs-bridge",
+   "place:cm-tunnel-2"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/dpl/dpl-whj-843-east-from-iron-springs-station.jpg",
+   "places": [
+    {
+     "place": "place:manitou-iron-springs",
+     "name": "Manitou Iron Springs",
+     "how": "named",
+     "note": "Lettered by the publisher as the view east from Iron Springs station. The picture is taken from the station's neighbourhood and does not single out a station building."
+    },
+    {
+     "place": "place:cm-iron-springs-bridge",
+     "name": "Iron Springs bridge over Ruxton Creek (Colorado Midland)",
+     "how": "named",
+     "note": "The curved trestle at right, by the title and its place beside the station."
+    },
+    {
+     "place": "place:cm-tunnel-2",
+     "name": "Colorado Midland Tunnel 2 (as numbered on a supplied map)",
+     "how": "probable",
+     "note": "The tunnel mouth in the middle of the picture. That it is Tunnel 2 is inferred from its place next to the bridge; no camera fit has been made."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-h-208",
+  "name": "Depot, C. M. Ry",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A one-storey frame depot with a bay, a hipped roof and two chimneys, a board on its gable reading 'Cascade Canon' with a mileage board either side, and express and telegraph signs. A man, four women and a dog stand on the platform. A gabled baggage house is at right and three tracks run in front. Marks on the copy: The photographers' own number and title lettered at lower left; nothing else.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "H-208",
+  "url": "https://digital.denverlibrary.org/nodes/view/1118176",
+  "photographer": "Rose & Hopkins",
+  "date": "1887-1901",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, H-208",
+  "image": "img/collection/dpl-h-208.jpg",
+  "thumb": "img/collection/t/dpl-h-208.jpg",
+  "w": 2000,
+  "h": 1252,
+  "shows": [
+   "place:cascade"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/dpl/dpl-h-208-cascade-canon-depot.jpg",
+   "places": [
+    {
+     "place": "place:cascade",
+     "name": "Cascade",
+     "how": "named",
+     "note": "Named by the 'Cascade Canon' board on the depot."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:ppld-001-7147",
+  "name": "Cascade Canon",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: From a hillside: a large hotel under construction at left, its dome still a bare frame. The railway curves through the valley floor at right with several tracks; a long low building and smaller ones stand beside the tracks in the middle distance; a large house stands by the tracks in the foreground. Marks on the copy: The title 'Cascade Canon C.M.R.R.' lettered at lower left; the card mount shows round the print; nothing else.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "001-7147",
+  "url": "https://digitalcollections.ppld.org/nodes/view/15827",
+  "photographer": "George E. Mellen (Rocky Mountain View Co.), by the library's record",
+  "date": "1888",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Pikes Peak Library District, Special Collections, 001-7147",
+  "image": "img/collection/ppld-001-7147.jpg",
+  "thumb": "img/collection/t/ppld-001-7147.jpg",
+  "w": 2200,
+  "h": 1380,
+  "shows": [
+   "place:cascade"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/ppld/ppld-001-7147-cascade-canon.jpg",
+   "places": [
+    {
+     "place": "place:cascade",
+     "name": "Cascade",
+     "how": "named",
+     "note": "Lettered on the print 'Cascade Canon C.M.R.R.' The library's record says the depot is among the buildings by the tracks; which one it is could not be told at this size."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:ppld-001-4965",
+  "name": "Lake and Depot, Ute Pass Park",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A lake with a tall fountain jet at right. On the far shore stand a small depot with a domed turret and a gabled baggage house; a train is on the line to the left of it. A house stands on the slope above and timbered ridges rise behind. Marks on the copy: The title and number lettered along the bottom ('Lake & Depot, Ute Pass Park. C.M.R.R. No. 1011'); nothing else.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "001-4965",
+  "url": "https://digitalcollections.ppld.org/nodes/view/15261",
+  "photographer": "W. Ira Rudy, by the library's record",
+  "date": "about 1891",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Pikes Peak Library District, Special Collections, 001-4965",
+  "image": "img/collection/ppld-001-4965.jpg",
+  "thumb": "img/collection/t/ppld-001-4965.jpg",
+  "w": 2200,
+  "h": 1411,
+  "shows": [
+   "place:chipita-park"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/ppld/ppld-001-4965-lake-and-depot-ute-pass-park.jpg",
+   "places": [
+    {
+     "place": "place:chipita-park",
+     "name": "Chipita Park",
+     "how": "probable",
+     "note": "Lettered on the print 'Lake & Depot, Ute Pass Park, C.M.R.R.' The library's record says the back of the print identifies the place as Chipeta Park. That Ute Pass Park stood where this pin is rests on that note: inferred."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:ppld-001-8341",
+  "name": "Green Mt Falls Colo.",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: From above: a depot with a hipped roof and a gabled bay carrying a name board, and a gabled baggage house, stand between the track and a lake. A boathouse, a pavilion on an island and a fountain are in the lake. Tents and houses dot the hill beyond, one large building still in scaffolding. Marks on the copy: The title 'Green Mt Falls Colo. C.M.Ry.' lettered along the bottom; nothing else.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "001-8341",
+  "url": "https://digitalcollections.ppld.org/nodes/view/16377",
+  "photographer": "not given by the library",
+  "date": "about 1890",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: not read on the library's page.",
+  "credit": "Pikes Peak Library District, Special Collections, 001-8341",
+  "image": "img/collection/ppld-001-8341.jpg",
+  "thumb": "img/collection/t/ppld-001-8341.jpg",
+  "w": 2200,
+  "h": 1287,
+  "shows": [
+   "place:green-mountain-falls"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/ppld/ppld-001-8341-green-mountain-falls-depot.jpg",
+   "places": [
+    {
+     "place": "place:green-mountain-falls",
+     "name": "Green Mountain Falls",
+     "how": "named",
+     "note": "Lettered on the print 'Green Mt Falls Colo. C.M.Ry.'; the depot stands in the foreground beside the lake."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:ppld-001-603",
+  "name": "Woodland Park Railway Depot",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A one-storey frame depot with a hipped roof and a long open platform shelter, a board reading 'Woodland Park', and a white post numbered 20 at its right-hand end. A woman and a child stand on the platform. A two-storey building lettered 'Hotel' is behind at right; one track runs in front. Marks on the copy: None seen.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "001-603",
+  "url": "https://digitalcollections.ppld.org/nodes/view/15686",
+  "photographer": "not given by the library",
+  "date": "about 1900",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Pikes Peak Library District, Special Collections, 001-603",
+  "image": "img/collection/ppld-001-603.jpg",
+  "thumb": "img/collection/t/ppld-001-603.jpg",
+  "w": 2200,
+  "h": 1501,
+  "shows": [
+   "place:woodland-park"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/ppld/ppld-001-603-woodland-park-depot.jpg",
+   "places": [
+    {
+     "place": "place:woodland-park",
+     "name": "Woodland",
+     "how": "named",
+     "note": "Named by the 'Woodland Park' board on the depot."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-z-5336",
+  "name": "C.S. & C.C.D. 8 at Summit, Colorado",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: Engine 8 stands head-on with a passenger train on the right-hand of three tracks. To the right are small gabled frame buildings with passengers standing between them. Two rocky summits with a saddle between them stand on the skyline over burnt timber. Marks on the copy: None seen.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "Z-5336",
+  "url": "https://digital.denverlibrary.org/nodes/view/1115607",
+  "photographer": "not given by the library",
+  "date": "1911",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, Z-5336",
+  "image": "img/collection/dpl-z-5336.jpg",
+  "thumb": "img/collection/t/dpl-z-5336.jpg",
+  "w": 1999,
+  "h": 1187,
+  "shows": [
+   "place:summit-short-line"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/dpl/dpl-z-5336-summit-short-line.jpg",
+   "places": [
+    {
+     "place": "place:summit-short-line",
+     "name": "Summit",
+     "how": "named",
+     "note": "Named by the title, which the library takes from the back of the print. No name board is seen in the picture, and the pin's place does not come from this photograph."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-p-1721",
+  "name": "Rear Guard at Midland",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A two-storey frame depot with a one-storey wing. In front of it are a crowd of men, some armed, stage coaches and wagons with their teams. Passenger coaches stand on the track at right, the nearer lettered for the Colorado Midland. A thinly timbered hill is behind. Marks on the copy: The title lettered at the bottom; nothing else.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "P-1721",
+  "url": "https://digital.denverlibrary.org/nodes/view/1021560",
+  "photographer": "H. S. Poley",
+  "date": "1894",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, P-1721",
+  "image": "img/collection/dpl-p-1721.jpg",
+  "thumb": "img/collection/t/dpl-p-1721.jpg",
+  "w": 2000,
+  "h": 1166,
+  "shows": [
+   "place:midland"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/dpl/dpl-p-1721-rear-guard-at-midland.jpg",
+   "places": [
+    {
+     "place": "place:midland",
+     "name": "Midland",
+     "how": "named",
+     "note": "Lettered on the print 'Rear Guard at Midland'."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:ppld-001-257",
+  "name": "Independence Railroad Depot",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: Mine buildings stand on high dumps, one lettered 'Vindicator', with a trestle across the slope. At lower right a long low gabled depot has an engine and coaches standing at it, with tracks curving past. At left is a store lettered 'Bowman Bros.' Snow lies on the ground. Marks on the copy: None seen.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "001-257",
+  "url": "https://digitalcollections.ppld.org/nodes/view/14809",
+  "photographer": "not given by the library",
+  "date": "about 1900",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Pikes Peak Library District, Special Collections, 001-257",
+  "image": "img/collection/ppld-001-257.jpg",
+  "thumb": "img/collection/t/ppld-001-257.jpg",
+  "w": 2200,
+  "h": 1366,
+  "shows": [
+   "place:independence"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st1",
+   "source_file": "research/photos/referenced/ppld/ppld-001-257-independence-depot.jpg",
+   "places": [
+    {
+     "place": "place:independence",
+     "name": "Independence",
+     "how": "named",
+     "note": "Named by the library's title; the Vindicator mine is lettered on the building above. Whose depot it is, the Midland Terminal's or the Florence and Cripple Creek's, no lettering in the picture shows."
+    }
+   ]
+  }
  }
 ]
