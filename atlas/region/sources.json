@@ -802,5 +802,21 @@
   "holder": "the atlas's own notes; the photograph and maps as named",
   "date": "1886-1948",
   "accessed": "2026-11-29"
+ },
+ {
+  "id": "source:colorado-springs-drg-depot-study-2026-11-29",
+  "kind": "notes",
+  "title": "Study of the Denver and Rio Grande passenger depot at Colorado Springs, made for the atlas on 29 November 2026 from the Sanborn maps of Colorado Springs of 1890, 1892, 1895, 1900 and 1907 (sheet 77 of 1907; Library of Congress), the USGS Colorado Springs sheet of 1948, the standing building's outline (OpenStreetMap contributors) and USGS imagery, with Engineering News of 1 May 1902 and the Official Guide's tables for the railways' use of the depot. Notes in research/stations/st7a-drg-depot-colorado-springs.md",
+  "holder": "the atlas's own notes; the maps as named",
+  "date": "1890-1948",
+  "accessed": "2026-11-29"
+ },
+ {
+  "id": "source:grassy-depot-camera-fit-2026-11-29",
+  "kind": "notes",
+  "title": "Camera fit of the photograph 'Cripple Creek stage at Grassy, Midland Terminal Railway' (H. S. Poley, about 1895; Denver Public Library, Western History Collection, P-252) against the 1 m lidar, made for the atlas on 29 November 2026. Notes, numbers and pictures in research/stations/st6a-grassy-camera-fit.md",
+  "holder": "the atlas's own notes; the photograph as named",
+  "date": "1895",
+  "accessed": "2026-11-29"
  }
 ]

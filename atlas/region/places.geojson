@@ -5578,18 +5578,20 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.12775,
-     38.74879
+     -105.13462,
+     38.74918
     ]
    },
    "properties": {
     "id": "place:grassy-midland-terminal-1895",
     "name": "Grassy (the Midland Terminal's railhead of 1895)",
     "grade": "inferred",
-    "error_ft": 400,
+    "error_ft": 250,
     "kind": "stop",
-    "basis": "The USGS Cripple Creek Special Map, surveyed in 1894 and printed in May 1895, letters 'Grassy' over a group of buildings beside the Midland Terminal's track where its line from the north-east ends (looked at by the atlas's editor). The point given is among the buildings beside the track under that lettering; which of them was the depot the map does not say, so it is inferred and good to about 400 ft. It lies about 1,800 ft east of the atlas's point for Cameron and about 1,750 ft from the Short Line's Grassy. The Official Guide tables print Grassy for the Midland Terminal in 1895 and Cameron from 1900, which suggests Cameron grew on the old railhead: inferred. The years given are those of the map and the tables, not of opening and closing. Photographs titled as the stage at 'Grassy Depot, Midland Terminal' (Denver Public Library P-671, P-252) are of this place by their titles.",
+    "basis": "A photograph lettered by its maker 'Cripple Creek stage at Grassy, Midland Terminal Railway' (Denver Public Library P-252, about 1895) shows the depot with an engine and car behind a stage coach, a bare hill behind and a timbered one beyond. The skyline of the 1 m lidar was matched to the photograph's from about a thousand positions within half a mile, looking every way: one small group of positions fits, to about one pixel over 30 points, and the direction of the sun in the picture agrees with that group alone. That puts the camera at 38.74907, -105.13533, at the south-west corner of the railway's loop, looking east-north-east, good to about 200 ft; the farther hill is Cow Mountain. The depot stands 160 to 250 ft in front of the camera, a distance judged from the assumed sizes of a window, a coach wheel and a horse, with its long side running about north and south and the track just west of it. The point given is the depot's middle: inferred, good to about 250 ft. A modern pit now covers the track and half the site, and nothing of the depot shows on the lidar. The point lies about 590 ft from the atlas's point for Cameron, inside that point's own error, so the railhead of 1895 stood on Cameron's ground; the Official Guide tables print Grassy for the Midland Terminal in 1895 and Cameron from 1900. Until 29 November 2026 this pin stood about 1,970 ft to the east, on a group of buildings under the word 'Grassy' on the USGS Cripple Creek Special Map (surveyed 1894, printed May 1895); that group was probably the settlement on the stage road and not the depot, which is conjecture, and the map draws no building at the depot's spot, perhaps because its survey is earlier than the depot. The years given are those of the map and the tables, not of opening and closing. A second view of the depot (P-671) could not be fitted. The fit was made by a helper; the atlas's editor looked at its overlay and plan and did not re-run the numbers.",
     "sources": [
+     "source:grassy-depot-camera-fit-2026-11-29",
+     "source:lidar-3dep",
      "source:station-register-2026-11-29",
      "source:official-guide-timetables"
     ],
@@ -5602,9 +5604,17 @@
       "milepost": null
      }
     ],
-    "summary": "The end of the Midland Terminal's track in 1895, where passengers changed to stages for the camps. It stood where Cameron later grew, and is a different place from the Short Line's station called Grassy, a third of a mile to the south-east.",
+    "summary": "The Midland Terminal's depot at the end of its track in 1895, where passengers changed to stages for the camps. It stood at the south-west corner of the loop at the head of Grassy Gulch, on the ground where Cameron grew, and is a different place from the Short Line's later station called Grassy.",
     "valid_from": 1895,
-    "valid_to": 1900
+    "valid_to": 1900,
+    "local": {
+     "camera": [
+      -105.13533,
+      38.74907
+     ],
+     "camera_bearing": 64,
+     "camera_photo": "photo:region:dpl-p-252"
+    }
    }
   },
   {
@@ -5869,6 +5879,115 @@
      }
     ],
     "summary": "The Colorado Midland's stop for the Iron Springs and the Pikes Peak cog road, in the railway's public timetables from 1888 to 1945. The pin marks the level ground beside the line at the west end of the Iron Springs bridge; no station building has been found."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.156705,
+     38.882968
+    ]
+   },
+   "properties": {
+    "id": "place:mt-mile-post-32",
+    "name": "Mile Post 32 (Midland Terminal)",
+    "grade": "inferred",
+    "error_ft": 1300,
+    "kind": "stop",
+    "basis": "Placed by its printed mileage only: 32.0 miles from Colorado Springs in the Official Guide's Midland Terminal table of January 1945, between Murphy (30.4) and Midland (33.1), measured along the atlas's checked route from Divide. The point is good to about a quarter of a mile along the track. The table of June 1940 and that of March 1948 do not print the stop, so the one year given is the year of the only table that does, not of opening and closing. State Highway 67 lies on the old grade here, and the 1 m lidar shows only the road, 30 to 50 ft wide, with nothing that reads as a siding. No map held names anything here. A later overprint on the USGS Divide sheet letters a gravel pit close by; that the stop loaded gravel is a guess and no more. The mileage was measured by a helper; the atlas's editor did not re-measure it.",
+    "sources": [
+     "source:official-guide-timetables",
+     "source:station-register-2026-11-29",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": 32.0
+     }
+    ],
+    "summary": "A stop printed in the Midland Terminal's table of January 1945 only, named for a milepost. What stood there is not known. Pinned from its printed mileage.",
+    "valid_from": 1945,
+    "valid_to": 1945
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.13511,
+     38.82601
+    ]
+   },
+   "properties": {
+    "id": "place:mt-mile-post-38",
+    "name": "Mile Post 38 (Midland Terminal)",
+    "grade": "inferred",
+    "error_ft": 1300,
+    "kind": "stop",
+    "basis": "Placed by its printed mileage only: 37.8 miles from Colorado Springs in the Official Guide's Midland Terminal tables of October 1935, June 1937, March 1939 and June 1940, between Midland (33.1) and Gillett (41.3), measured along the atlas's checked route from Divide. The point is good to about a quarter of a mile along the track. The name says 38 and the tables print 37.8; a post at 38.0 by the tables' count would stand about 1,060 ft further on, inside the error given. The table of September 1932 prints Waters at 37.2 and not this stop, and that of January 1945 prints neither, so the years given are those of the tables that print it, not of opening and closing. State Highway 67 lies on the old grade, and the 1 m lidar shows only the road, with no siding bench; the USGS sheet of 1951 names nothing here. The mileage was measured by a helper; the atlas's editor did not re-measure it.",
+    "sources": [
+     "source:official-guide-timetables",
+     "source:station-register-2026-11-29",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": 37.8
+     }
+    ],
+    "summary": "A stop printed in the Midland Terminal's tables from 1935 to 1940, named for a milepost; it appears as Waters drops out of the tables. What stood there is not known. Pinned from its printed mileage.",
+    "valid_from": 1935,
+    "valid_to": 1940
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.82888,
+     38.8343
+    ]
+   },
+   "properties": {
+    "id": "place:colorado-springs-drg-depot",
+    "name": "Denver and Rio Grande depot, Colorado Springs (the Short Line's first passenger station)",
+    "grade": "inferred",
+    "error_ft": 50,
+    "kind": "stop",
+    "basis": "The Sanborn map of Colorado Springs of 1907, sheet 77, draws a stone depot east of the Denver and Rio Grande's tracks north of West Huerfano Street (now West Colorado Avenue) and letters it 'Denv. & Rio Gr. & Chic. Rock Isl. and Pac. R.R. Depot'. Laid along the tracks from that street line, the sheet's depot falls on the long stone building that stands today at 10 South Sierra Madre Street, the north ends agreeing to about 13 ft; the point given is the middle of the one-and-a-half-storey stone waiting-room block and is good to about 50 ft. That the standing building is the depot of the map is inferred from this fit. The Sanborn sheets of 1890, 1892, 1895 and 1900 draw the same stone block. That it was built in 1887 is from later writers, a secondary source. The years given are those of the earliest and latest maps read, not of opening and closing. This was not a depot of the Short Line's or the Midland Terminal's own. Engineering News of 1 May 1902 says the Short Line 'starts from the Denver & Rio Grande Ry. depot'; the 1907 Sanborn map letters the Santa Fe union depot as the Short Line's, so its trains had moved there by then, at a date not found. The Official Guide's Midland Terminal table of 6 October 1929 has train No. 1 leaving from the Denver and Rio Grande Western and Rock Island station, taken to be this building: inferred; no other table read says so. No source read puts the Colorado Midland's trains here. No mileage is given on this pin: the Short Line's printed miles do not count from this building but from its own yard about six tenths of a mile to the south, which is not yet placed. The maps were read and the fit made by a helper; the atlas's editor looked at its comparison sheet and did not re-measure it.",
+    "sources": [
+     "source:colorado-springs-drg-depot-study-2026-11-29",
+     "source:engineering-news-1902-short-line",
+     "source:official-guide-timetables"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     },
+     {
+      "line": "line:midland-terminal",
+      "milepost": null
+     }
+    ],
+    "summary": "The Denver and Rio Grande's stone passenger depot at Colorado Springs, shared with the Rock Island, on South Sierra Madre Street. The Short Line's passenger trains started from it when the line opened in 1901; by 1907 they used the Santa Fe union depot. The building still stands.",
+    "valid_from": 1890,
+    "valid_to": 1948
    }
   },
   {
