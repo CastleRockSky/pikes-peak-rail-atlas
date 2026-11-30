@@ -10715,6 +10715,194 @@
   }
  },
  {
+  "id": "photo:region:dpl-whj-966",
+  "name": "Santa Fe-Midland Depot. Colorado Springs",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A rock-faced stone depot with a hipped roof, a raised clerestory, a tall chimney and a 'Colorado Springs' board under its eaves stands right of three tracks behind a wide plank platform. Coaches stand on the left-hand track. Beyond the depot are a water tank and a taller stone building. Mountains fill the background, a long flat-topped one at the left. Marks on the copy: The publisher's own number and title lettered along the bottom ('3382 - Santa Fe-Midland Depot. Colorado Springs.'). A small red paper label, handwritten 'Extra', is stuck on the lower left corner of the print.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "WHJ-966",
+  "url": "https://digital.denverlibrary.org/nodes/view/1074591",
+  "photographer": "William Henry Jackson (attributed by the library)",
+  "date": "1882-1900",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, WHJ-966",
+  "image": "img/collection/dpl-whj-966.jpg",
+  "thumb": "img/collection/t/dpl-whj-966.jpg",
+  "w": 1999,
+  "h": 1453,
+  "shows": [
+   "place:colorado-springs-union-depot"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st2",
+   "source_file": "research/photos/referenced/dpl/dpl-whj-966-santa-fe-midland-depot-colorado-springs.jpg",
+   "places": [
+    {
+     "place": "place:colorado-springs-union-depot",
+     "name": "Colorado Springs Union Depot (Santa Fe; used by the Colorado Midland and the Short Line)",
+     "how": "named",
+     "note": "Lettered by the publisher as the Santa Fe-Midland depot at Colorado Springs. This is the stone union depot that stood on the station block before the brick station of 1917; the pin's point is on the later building, about 120 ft away. That the depot of the photograph is the stone building the maps of 1890 and 1907 draw on this block is inferred."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-p-1731",
+  "name": "Rosemont station",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A three-car passenger train, its engine smoking hard, comes round a curve on a fill. Beside the track stand a board-and-batten building with a porch and a sign ending '...s Mountain Home.', a log building joined to it, a rustic rail fence and a man holding a horse. A steep timbered mountain with two bare granite patches near its top fills the background. Marks on the copy: None seen.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "P-1731",
+  "url": "https://digital.denverlibrary.org/nodes/view/1022051",
+  "photographer": "H. S. Poley",
+  "date": "1900-1904",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, P-1731",
+  "image": "img/collection/dpl-p-1731.jpg",
+  "thumb": "img/collection/t/dpl-p-1731.jpg",
+  "w": 1999,
+  "h": 1602,
+  "shows": [
+   "place:rosemont"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st2",
+   "source_file": "research/photos/referenced/dpl/dpl-p-1731-rosemont-station.jpg",
+   "places": [
+    {
+     "place": "place:rosemont",
+     "name": "Rosemont",
+     "how": "named",
+     "note": "Titled 'Rosemont station' by the library, which also records the back of the print as reading Clyde. A camera fit against the lidar on 29 November 2026 puts the camera on the curve at Rosemont, looking north-east: the skyline and both granite patches match there, and no spot at Clyde can show this mountain. So it is Rosemont: inferred. The building is a lodging house, by its sign, and stood beside the line a few hundred feet from the camera; the picture does not show a station building, and the pin's place does not come from it."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-p-252",
+  "name": "Cripple Creek stage at Grassy, Midland Terminal Railway",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, as recorded when the copy was fetched in November 2026; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: A six-horse stage coach with its driver stands in front of a long, low depot with a low roof (it reads as hipped from this side; the camera fit suggests a gable seen end-on), a brick chimney and a cresting along its ridge. An engine in steam and a car stand on the track behind the coach. A shed is at the left and a grey team at the right edge. Behind is a bare grass hill with a few trees on top, and a second timbered hill to the right. Marks on the copy: The photographer's own title lettered on the negative, and the negative's number at the lower right corner; nothing else. The negative is damaged at the upper left and broken away at the upper right corner.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "P-252",
+  "url": "https://digital.denverlibrary.org/nodes/view/1035853",
+  "photographer": "H. S. Poley",
+  "date": "about 1895",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, P-252",
+  "image": "img/collection/dpl-p-252.jpg",
+  "thumb": "img/collection/t/dpl-p-252.jpg",
+  "w": 1999,
+  "h": 1593,
+  "shows": [
+   "place:grassy-midland-terminal-1895"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st3",
+   "source_file": "web/img/places/cameron/dpl-p-252.jpg",
+   "places": [
+    {
+     "place": "place:grassy-midland-terminal-1895",
+     "name": "Grassy (the Midland Terminal's railhead of 1895)",
+     "how": "named",
+     "note": "Lettered by the photographer 'Cripple Creek stage at Grassy, Midland Terminal Railway'. It shows the depot at the railhead where passengers changed to the stage. The pin's place comes from this photograph: its camera was fitted against the lidar on 29 November 2026 (it stood about 200 ft west of the depot, looking east-north-east; the bare hill is the one north-east of the loop and the farther hill is Cow Mountain), and the pin is on the depot."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-p-671",
+  "name": "Six horse stage at Grassy Depot, Midland Terminal",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, as recorded when the copy was fetched in November 2026; the picture itself looked at before use.",
+  "sources": [
+   "source:library-photographs-checked-2026-11-29"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "notes": "Seen: The gable end of a frame depot with a raised timber platform and steps down to a single track across the foreground; barrels stand on the platform. Beyond, a six-horse stage coach with men on top stands on a low bank. A wood of spruce and bare aspen is close behind. Marks on the copy: The negative's number at the lower right corner; nothing else. The emulsion is damaged along the left edge.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "P-671",
+  "url": "https://digital.denverlibrary.org/nodes/view/1037184",
+  "photographer": "H. S. Poley",
+  "date": "1890-1895",
+  "date_basis": "holder's date",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, P-671",
+  "image": "img/collection/dpl-p-671.jpg",
+  "thumb": "img/collection/t/dpl-p-671.jpg",
+  "w": 1999,
+  "h": 1603,
+  "shows": [
+   "place:grassy-midland-terminal-1895"
+  ],
+  "topics": [
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "photograph",
+   "library": true,
+   "library_batch": "st3",
+   "source_file": "web/img/places/cameron/dpl-p-671.jpg",
+   "places": [
+    {
+     "place": "place:grassy-midland-terminal-1895",
+     "name": "Grassy (the Midland Terminal's railhead of 1895)",
+     "how": "named",
+     "note": "Titled by the library 'Six horse stage at Grassy Depot, Midland Terminal'. The library's date range begins before the railway reached here, so the picture is of 1894 or 1895. The depot's gable roof matches the roof worked out for the other view (P-252), so it is probably the same building. This view could not be fitted to the ground: its background is a wood, on ground since buried by mine dumps. It probably looks roughly south: conjecture."
+    }
+   ]
+  }
+ },
+ {
   "id": "photo:region:dpl-h-627",
   "name": "The Colo Midland R. Ry Shops at Colo City",
   "grade": "measured",
@@ -10819,7 +11007,7 @@
   "status": "reviewed",
   "contributor": "project",
   "updated": "2026-11-29",
-  "notes": "Seen: From a hillside: the railway on a curved timber trestle at right, running on past spoil dumps to a tunnel mouth in the middle. Houses stand below; Manitou and the plains lie beyond. Marks on the copy: The publisher's own number, title and name lettered along the bottom; nothing else.",
+  "notes": "Seen: From a hillside: the railway on a curved bridge of girders on tall braced legs at right, running on past spoil dumps to a tunnel mouth in the middle. Houses stand below; Manitou and the plains lie beyond. Marks on the copy: The publisher's own number, title and name lettered along the bottom; nothing else.",
   "holder": "Denver Public Library, Western History Collection",
   "call_number": "WHJ-843",
   "url": "https://digital.denverlibrary.org/nodes/view/1047002",
@@ -10858,7 +11046,7 @@
      "place": "place:cm-iron-springs-bridge",
      "name": "Iron Springs bridge over Ruxton Creek (Colorado Midland)",
      "how": "named",
-     "note": "The curved trestle at right. A camera fit against the lidar (29 November 2026) lays the atlas's line of the bridge along the photographed deck."
+     "note": "The curved bridge at right. A camera fit against the lidar (29 November 2026) lays the atlas's line of the bridge along the photographed deck."
     },
     {
      "place": "place:cm-tunnel-1",
@@ -11241,194 +11429,6 @@
      "name": "Independence",
      "how": "named",
      "note": "Named by the library's title; the Vindicator mine is lettered on the building above. Whose depot it is, the Midland Terminal's or the Florence and Cripple Creek's, no lettering in the picture shows."
-    }
-   ]
-  }
- },
- {
-  "id": "photo:region:dpl-whj-966",
-  "name": "Santa Fe-Midland Depot. Colorado Springs",
-  "grade": "measured",
-  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
-  "sources": [
-   "source:library-photographs-checked-2026-11-29"
-  ],
-  "status": "reviewed",
-  "contributor": "project",
-  "updated": "2026-11-29",
-  "notes": "Seen: A rock-faced stone depot with a hipped roof, a raised clerestory, a tall chimney and a 'Colorado Springs' board under its eaves stands right of three tracks behind a wide plank platform. Coaches stand on the left-hand track. Beyond the depot are a water tank and a taller stone building. Mountains fill the background, a long flat-topped one at the left. Marks on the copy: The publisher's own number and title lettered along the bottom ('3382 - Santa Fe-Midland Depot. Colorado Springs.'). A small red paper label, handwritten 'Extra', is stuck on the lower left corner of the print.",
-  "holder": "Denver Public Library, Western History Collection",
-  "call_number": "WHJ-966",
-  "url": "https://digital.denverlibrary.org/nodes/view/1074591",
-  "photographer": "William Henry Jackson (attributed by the library)",
-  "date": "1882-1900",
-  "date_basis": "holder's date",
-  "rights": "licensed",
-  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
-  "credit": "Denver Public Library, Western History Collection, WHJ-966",
-  "image": "img/collection/dpl-whj-966.jpg",
-  "thumb": "img/collection/t/dpl-whj-966.jpg",
-  "w": 1999,
-  "h": 1453,
-  "shows": [
-   "place:colorado-springs-union-depot"
-  ],
-  "topics": [
-   "photograph"
-  ],
-  "kind": "photograph",
-  "local": {
-   "form": "photograph",
-   "library": true,
-   "library_batch": "st2",
-   "source_file": "research/photos/referenced/dpl/dpl-whj-966-santa-fe-midland-depot-colorado-springs.jpg",
-   "places": [
-    {
-     "place": "place:colorado-springs-union-depot",
-     "name": "Colorado Springs Union Depot (Santa Fe; used by the Colorado Midland and the Short Line)",
-     "how": "named",
-     "note": "Lettered by the publisher as the Santa Fe-Midland depot at Colorado Springs. This is the stone union depot that stood on the station block before the brick station of 1917; the pin's point is on the later building, about 120 ft away. That the depot of the photograph is the stone building the maps of 1890 and 1907 draw on this block is inferred."
-    }
-   ]
-  }
- },
- {
-  "id": "photo:region:dpl-p-1731",
-  "name": "Rosemont station",
-  "grade": "measured",
-  "basis": "Catalogue record of the holding library, read on 2026-11-29; the picture itself looked at before use.",
-  "sources": [
-   "source:library-photographs-checked-2026-11-29"
-  ],
-  "status": "reviewed",
-  "contributor": "project",
-  "updated": "2026-11-29",
-  "notes": "Seen: A three-car passenger train, its engine smoking hard, comes round a curve on a fill. Beside the track stand a board-and-batten building with a porch and a sign ending '...s Mountain Home.', a log building joined to it, a rustic rail fence and a man holding a horse. A steep timbered mountain with two bare granite patches near its top fills the background. Marks on the copy: None seen.",
-  "holder": "Denver Public Library, Western History Collection",
-  "call_number": "P-1731",
-  "url": "https://digital.denverlibrary.org/nodes/view/1022051",
-  "photographer": "H. S. Poley",
-  "date": "1900-1904",
-  "date_basis": "holder's date",
-  "rights": "licensed",
-  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
-  "credit": "Denver Public Library, Western History Collection, P-1731",
-  "image": "img/collection/dpl-p-1731.jpg",
-  "thumb": "img/collection/t/dpl-p-1731.jpg",
-  "w": 1999,
-  "h": 1602,
-  "shows": [
-   "place:rosemont"
-  ],
-  "topics": [
-   "photograph"
-  ],
-  "kind": "photograph",
-  "local": {
-   "form": "photograph",
-   "library": true,
-   "library_batch": "st2",
-   "source_file": "research/photos/referenced/dpl/dpl-p-1731-rosemont-station.jpg",
-   "places": [
-    {
-     "place": "place:rosemont",
-     "name": "Rosemont",
-     "how": "named",
-     "note": "Titled 'Rosemont station' by the library, which also records the back of the print as reading Clyde. A camera fit against the lidar on 29 November 2026 puts the camera on the curve at Rosemont, looking north-east: the skyline and both granite patches match there, and no spot at Clyde can show this mountain. So it is Rosemont: inferred. The building is a lodging house, by its sign, and stood beside the line a few hundred feet from the camera; the picture does not show a station building, and the pin's place does not come from it."
-    }
-   ]
-  }
- },
- {
-  "id": "photo:region:dpl-p-252",
-  "name": "Cripple Creek stage at Grassy, Midland Terminal Railway",
-  "grade": "measured",
-  "basis": "Catalogue record of the holding library, as recorded when the copy was fetched in November 2026; the picture itself looked at before use.",
-  "sources": [
-   "source:library-photographs-checked-2026-11-29"
-  ],
-  "status": "reviewed",
-  "contributor": "project",
-  "updated": "2026-11-29",
-  "notes": "Seen: A six-horse stage coach with its driver stands in front of a long, low depot with a low roof (it reads as hipped from this side; the camera fit suggests a gable seen end-on), a brick chimney and a cresting along its ridge. An engine in steam and a car stand on the track behind the coach. A shed is at the left and a grey team at the right edge. Behind is a bare grass hill with a few trees on top, and a second timbered hill to the right. Marks on the copy: The photographer's own title lettered on the negative, and the negative's number at the lower right corner; nothing else. The negative is damaged at the upper left and broken away at the upper right corner.",
-  "holder": "Denver Public Library, Western History Collection",
-  "call_number": "P-252",
-  "url": "https://digital.denverlibrary.org/nodes/view/1035853",
-  "photographer": "H. S. Poley",
-  "date": "about 1895",
-  "date_basis": "holder's date",
-  "rights": "licensed",
-  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
-  "credit": "Denver Public Library, Western History Collection, P-252",
-  "image": "img/collection/dpl-p-252.jpg",
-  "thumb": "img/collection/t/dpl-p-252.jpg",
-  "w": 1999,
-  "h": 1593,
-  "shows": [
-   "place:grassy-midland-terminal-1895"
-  ],
-  "topics": [
-   "photograph"
-  ],
-  "kind": "photograph",
-  "local": {
-   "form": "photograph",
-   "library": true,
-   "library_batch": "st3",
-   "source_file": "web/img/places/cameron/dpl-p-252.jpg",
-   "places": [
-    {
-     "place": "place:grassy-midland-terminal-1895",
-     "name": "Grassy (the Midland Terminal's railhead of 1895)",
-     "how": "named",
-     "note": "Lettered by the photographer 'Cripple Creek stage at Grassy, Midland Terminal Railway'. It shows the depot at the railhead where passengers changed to the stage. The pin's place comes from this photograph: its camera was fitted against the lidar on 29 November 2026 (it stood about 200 ft west of the depot, looking east-north-east; the bare hill is the one north-east of the loop and the farther hill is Cow Mountain), and the pin is on the depot."
-    }
-   ]
-  }
- },
- {
-  "id": "photo:region:dpl-p-671",
-  "name": "Six horse stage at Grassy Depot, Midland Terminal",
-  "grade": "measured",
-  "basis": "Catalogue record of the holding library, as recorded when the copy was fetched in November 2026; the picture itself looked at before use.",
-  "sources": [
-   "source:library-photographs-checked-2026-11-29"
-  ],
-  "status": "reviewed",
-  "contributor": "project",
-  "updated": "2026-11-29",
-  "notes": "Seen: The gable end of a frame depot with a raised timber platform and steps down to a single track across the foreground; barrels stand on the platform. Beyond, a six-horse stage coach with men on top stands on a low bank. A wood of spruce and bare aspen is close behind. Marks on the copy: The negative's number at the lower right corner; nothing else. The emulsion is damaged along the left edge.",
-  "holder": "Denver Public Library, Western History Collection",
-  "call_number": "P-671",
-  "url": "https://digital.denverlibrary.org/nodes/view/1037184",
-  "photographer": "H. S. Poley",
-  "date": "1890-1895",
-  "date_basis": "holder's date",
-  "rights": "licensed",
-  "rights_note": "A library copy made before 1931 on the library's own date: shown with a credit line, by the permission the atlas's owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
-  "credit": "Denver Public Library, Western History Collection, P-671",
-  "image": "img/collection/dpl-p-671.jpg",
-  "thumb": "img/collection/t/dpl-p-671.jpg",
-  "w": 1999,
-  "h": 1603,
-  "shows": [
-   "place:grassy-midland-terminal-1895"
-  ],
-  "topics": [
-   "photograph"
-  ],
-  "kind": "photograph",
-  "local": {
-   "form": "photograph",
-   "library": true,
-   "library_batch": "st3",
-   "source_file": "web/img/places/cameron/dpl-p-671.jpg",
-   "places": [
-    {
-     "place": "place:grassy-midland-terminal-1895",
-     "name": "Grassy (the Midland Terminal's railhead of 1895)",
-     "how": "named",
-     "note": "Titled by the library 'Six horse stage at Grassy Depot, Midland Terminal'. The library's date range begins before the railway reached here, so the picture is of 1894 or 1895. The depot's gable roof matches the roof worked out for the other view (P-252), so it is probably the same building. This view could not be fitted to the ground: its background is a wood, on ground since buried by mine dumps. It probably looks roughly south: conjecture."
     }
    ]
   }
