@@ -6041,6 +6041,111 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.13389,
+     38.71282
+    ]
+   },
+   "properties": {
+    "id": "place:mt-portland-mill",
+    "name": "Portland Mill (Midland Terminal)",
+    "grade": "inferred",
+    "error_ft": 250,
+    "kind": "stop",
+    "basis": "The Sanborn map of Victor of August 1919, sheet 9, draws the Portland Gold Mining Company's Independence Mill, a cyanide mill 'Located 3/8 Mile N.E. of Victor P.O.', with an ore house and sidings on a track lettered 'Midland Terminal Ry'; the sheet of December 1908 letters the same track at the same works, then Stratton's Independence. The tables print Portland Mill 0.4 mile before Victor, and 0.4 mile by the traced track from the depot falls on that track between the ore house and the curve north. The point is there: inferred, good to about 250 ft. The Portland company's other mill at Victor is lettered 'Closed' on the 1919 sheets. The years given are those of the two tables read that print the stop, 1920 and 1929; tables before 1920 were not checked for it. Mileages are from Colorado Springs by the table of 6 October 1929. The line was traced and the sheets read by a helper; the atlas's editor looked at its plan and map details and did not re-run them.",
+    "sources": [
+     "source:victor-northeast-line-study-2026-11-29",
+     "source:official-guide-timetables",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": 51.2
+     }
+    ],
+    "summary": "A stop of the Midland Terminal's tables of the 1920s at the Portland Gold Mining Company's Independence mill, north-east of Victor, 0.4 mile by track before the Victor depot.",
+    "valid_from": 1920,
+    "valid_to": 1929
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.132931,
+     38.715353
+    ]
+   },
+   "properties": {
+    "id": "place:mt-labella-junction",
+    "name": "Labella Junction (Midland Terminal)",
+    "grade": "inferred",
+    "error_ft": 400,
+    "kind": "junction",
+    "basis": "The tables print Labella Junction 0.6 mile before Victor, with no train times. Measured along the traced line from the depot, 0.6 mile falls just north of the Independence mill, where the Midland Terminal's bench and the next bench to the east, which runs up toward the old La Bella works, lie about 200 ft apart and begin to part. That a connection between them stood here is inferred from the name and the mileage; no map read letters the junction, and no switch shows on the ground. The point is good to about 400 ft. The La Bella Mill, Water and Power Company's plant, closed by 1908, is drawn on the Sanborn sheets of 1908 (sheet 15) and 1919 (sheet 11). The years given are those of the two tables read that print the stop, 1920 and 1929; tables before 1920 were not checked for it. Mileages are from Colorado Springs by the table of 6 October 1929. The line was traced and the sheets read by a helper; the atlas's editor looked at its plan and map details and did not re-run them.",
+    "sources": [
+     "source:victor-northeast-line-study-2026-11-29",
+     "source:official-guide-timetables",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": 51.0
+     }
+    ],
+    "summary": "A junction printed without train times in the Midland Terminal's tables of the 1920s, north of the Independence mill, 0.6 mile by track before the Victor depot. Named for the La Bella Mill, Water and Power Company's works at Goldfield.",
+    "valid_from": 1920,
+    "valid_to": 1929
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.130813,
+     38.721508
+    ]
+   },
+   "properties": {
+    "id": "place:mt-switchback",
+    "name": "Switchback (Midland Terminal)",
+    "grade": "inferred",
+    "error_ft": 500,
+    "kind": "stop",
+    "basis": "The tables print Switchback 1.1 miles before Victor. Measured along the traced line from the depot, 1.1 miles falls where the graded bench up the east flank of Battle Mountain stops climbing and runs nearly level for about a thousand feet, the kind of ground a switchback's tail stands on. The point is on that level stretch. It rests on the name and the mileage alone: no second bench meeting this one at a sharp angle was found, the line above it is not identified, and the traced line measures 1.18 miles to the end of the level stretch against the tables' 1.1. So it is inferred and good only to about 500 ft. A later writer, a secondary source, speaks of 'the Taylor Switchback to the Independence Mine', given up in 1930. The years given are those of the two tables read that print the stop, 1920 and 1929; tables before 1920 were not checked for it. Mileages are from Colorado Springs by the table of 6 October 1929. The line was traced and the sheets read by a helper; the atlas's editor looked at its plan and map details and did not re-run them.",
+    "sources": [
+     "source:victor-northeast-line-study-2026-11-29",
+     "source:official-guide-timetables",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "on_lines": [
+     {
+      "line": "line:midland-terminal",
+      "milepost": 50.5
+     }
+    ],
+    "summary": "A stop printed in the Midland Terminal's tables of the 1920s, 1.1 miles by track before the Victor depot, on the east flank of Battle Mountain. Placed by its name and mileage; the reversing point itself has not been found.",
+    "valid_from": 1920,
+    "valid_to": 1929
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.834603,
      38.828288
     ]

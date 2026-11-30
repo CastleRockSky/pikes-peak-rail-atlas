@@ -42497,7 +42497,7 @@
   "valid_to": 1949,
   "grade": "measured",
   "error_ft": 40,
-  "basis": "From Divide to the end of the surviving trace near Independence the line is one continuous route of 21.67 miles, tested against the 1 m lidar mile by mile: 94 per cent of it lies on smooth ground under 4.5 per cent, and each mile carries its own grade and error (see atlas/tools/once_route_mt.py). It is the OpenStreetMap pieces put in order, with two gaps between Divide and Midland crossed by a line found from the lidar. The timetables put Gillett 14.4 and Cameron 19.7 miles from Divide; the route puts them at 14.6 and 19.8. Beyond Independence the line goes on by the routes below. An OpenStreetMap piece running 2.85 miles south-west from Gillett, once shown as part of this line, is removed: the USGS district map of 1903 draws no railway there and it follows the present Highway 67. Between Cripple Creek and Victor (by Anaconda, Beacon Hill, Elkton and Eclipse) the line is a trace of 4.75 miles from the USGS district map surveyed in 1894 and revised in 1902-1903 (Professional Paper 54, plate 1), inferred and good to about 200 ft at best: only 1 per cent of it reads as a smooth grade on the 1 m lidar, because most of that ground is now the open-pit mine. The timetable of 1920 gives 5.3 miles for the same run. Where the map draws several railways side by side the trace is not told apart from the Florence and Cripple Creek's (see atlas/tools/once_route_district.py). Into Victor the upper of the map's two lines is taken as this railway's: the key maps of the Sanborn sheets of August 1900 and December 1908 letter the upper line Midland Terminal, with a switchback, and the lower Florence and Cripple Creek. It now stops west of Victor, where it nears a bench that survives on the foot of Squaw Mountain; that bench carries the line to Victor Junction and the depot leg (the map's line lay up to 150 m from the bench there). Below Independence the line is carried 1.87 miles toward Victor (26 per cent of it on a smooth grade on the 1 m lidar, all of that in the first half mile). The first half mile, a horseshoe, is a surviving bench that the Divide route meets within 2 m, and the USGS map surveyed in 1894 letters the Midland Terminal on a line of that shape: bench measured, attribution inferred. Beyond it, along the east foot of Battle Mountain and west past the Portland mine, only the corridor is drawn, good to about 300 ft: the 1903 map has three to five unnamed tracks side by side there and the ground is reworked. The descent into Victor goes on in the next route (see atlas/tools/once_route_mt_victor_side.py and once_route_victor_sanborn.py). Through Victor the line is 0.78 miles of pieces taken from the Sanborn fire insurance sheets of December 1908 (sheets 2 and 3, fitted to the present street corners to 2 to 4 m RMS), with the 1903 map above the town (42 per cent smooth on the 1 m lidar, weighted by length). The sheets of 1896, 1900 and 1908 agree: the main track passes the north-west corner of the town, and the depot at 4th Street and Granite Avenue stands on a leg lettered 'Switchback', entered by reversing (Moody's of 1917 describes a branch to Victor). The main track past the town and the track by the depot lie on surviving smooth ground and are measured; the leg is inferred, good to about 25 ft. Where the leg left the main track is not on any sheet read; it was found on the lidar west of the town (next route). Above the town, from the rim of the open pit down, the line follows the 1903 map through ground the pit and its dumps have replaced (see atlas/tools/once_route_victor_sanborn.py). West of the town the main track and the depot leg are carried 0.77 miles on two benches that survive on the south-west foot of Squaw Mountain (83 per cent smooth on the 1 m lidar, weighted by length; the two benches themselves read 100 per cent). The main track falls westward from 3,015 to 3,004 m and the leg climbs westward from 2,990 to 3,002 m; they meet at a sharp angle 400 m west of the leg's end on the Sanborn sheet, so the depot was reached by running past and backing down. By the drawn line that meeting point is 0.56 mile from the depot, and the timetables of 1920 and 1932 print Victor Junction 0.6 mile from Victor: it is taken to be Victor Junction, and replaces a join that was marked conjecture. The 'Switchback' of the 1920 timetable is a different place, 1.1 miles before Victor on the Independence side, not located. West of the junction one bench is followed a fifth of a mile toward Eclipse, poorly (see atlas/tools/once_route_victor_joins.py).",
+  "basis": "From Divide to the end of the surviving trace near Independence the line is one continuous route of 21.67 miles, tested against the 1 m lidar mile by mile: 94 per cent of it lies on smooth ground under 4.5 per cent, and each mile carries its own grade and error (see atlas/tools/once_route_mt.py). It is the OpenStreetMap pieces put in order, with two gaps between Divide and Midland crossed by a line found from the lidar. The timetables put Gillett 14.4 and Cameron 19.7 miles from Divide; the route puts them at 14.6 and 19.8. Beyond Independence the line goes on by the routes below. An OpenStreetMap piece running 2.85 miles south-west from Gillett, once shown as part of this line, is removed: the USGS district map of 1903 draws no railway there and it follows the present Highway 67. Between Cripple Creek and Victor (by Anaconda, Beacon Hill, Elkton and Eclipse) the line is a trace of 4.75 miles from the USGS district map surveyed in 1894 and revised in 1902-1903 (Professional Paper 54, plate 1), inferred and good to about 200 ft at best: only 1 per cent of it reads as a smooth grade on the 1 m lidar, because most of that ground is now the open-pit mine. The timetable of 1920 gives 5.3 miles for the same run. Where the map draws several railways side by side the trace is not told apart from the Florence and Cripple Creek's (see atlas/tools/once_route_district.py). Into Victor the upper of the map's two lines is taken as this railway's: the key maps of the Sanborn sheets of August 1900 and December 1908 letter the upper line Midland Terminal, with a switchback, and the lower Florence and Cripple Creek. It now stops west of Victor, where it nears a bench that survives on the foot of Squaw Mountain; that bench carries the line to Victor Junction and the depot leg (the map's line lay up to 150 m from the bench there). Below Independence the line is carried 1.87 miles toward Victor (26 per cent of it on a smooth grade on the 1 m lidar, all of that in the first half mile). The first half mile, a horseshoe, is a surviving bench that the Divide route meets within 2 m, and the USGS map surveyed in 1894 letters the Midland Terminal on a line of that shape: bench measured, attribution inferred. Beyond it, along the east foot of Battle Mountain and west past the Portland mine, only the corridor is drawn, good to about 300 ft: the 1903 map has three to five unnamed tracks side by side there and the ground is reworked. The descent into Victor goes on in the next route (see atlas/tools/once_route_mt_victor_side.py and once_route_victor_sanborn.py). Through Victor the line is 0.78 miles of pieces taken from the Sanborn fire insurance sheets of December 1908 (sheets 2 and 3, fitted to the present street corners to 2 to 4 m RMS), with the 1903 map above the town (42 per cent smooth on the 1 m lidar, weighted by length). The sheets of 1896, 1900 and 1908 agree: the main track passes the north-west corner of the town, and the depot at 4th Street and Granite Avenue stands on a leg lettered 'Switchback', entered by reversing (Moody's of 1917 describes a branch to Victor). The main track past the town and the track by the depot lie on surviving smooth ground and are measured; the leg is inferred, good to about 25 ft. Where the leg left the main track is not on any sheet read; it was found on the lidar west of the town (next route). Above the town, from the rim of the open pit down, the line follows the 1903 map through ground the pit and its dumps have replaced (see atlas/tools/once_route_victor_sanborn.py). West of the town the main track and the depot leg are carried 0.77 miles on two benches that survive on the south-west foot of Squaw Mountain (83 per cent smooth on the 1 m lidar, weighted by length; the two benches themselves read 100 per cent). The main track falls westward from 3,015 to 3,004 m and the leg climbs westward from 2,990 to 3,002 m; they meet at a sharp angle 400 m west of the leg's end on the Sanborn sheet, so the depot was reached by running past and backing down. By the drawn line that meeting point is 0.56 mile from the depot, and the timetables of 1920 and 1932 print Victor Junction 0.6 mile from Victor: it is taken to be Victor Junction, and replaces a join that was marked conjecture. The 'Switchback' of the 1920 timetable is a different place, 1.1 miles before Victor on the Independence side, not located. West of the junction one bench is followed a fifth of a mile toward Eclipse, poorly (see atlas/tools/once_route_victor_joins.py). In the 1920s the tables print five stops between Independence and Victor (Franklin, Taylor, Switchback, Labella Junction, Portland Mill) that lay on a way into Victor from the north-east, past the Independence mill, and not on the line by Victor Junction. Its lower 1.03 miles are traced from the Sanborn sheets of 1908 and 1919 and the 1 m lidar (79 per cent of it a smooth grade), from the depot to a level stretch taken for the switchback's tail; the 1.4 miles from there up to Independence are not traced and are not drawn. The track at the mill is on the Sanborn sheet of December 1908; a later writer, a secondary source, says the switchback was given up in 1930, and the tables drop the stops between 1929 and 1932.",
   "sources": [
    "source:osm-railways",
    "source:wikipedia-midland-terminal",
@@ -42506,7 +42506,8 @@
    "source:usgs-pp54-plate1",
    "source:usgs-gf7-cripple-creek-special",
    "source:sanborn-victor",
-   "source:sanborn-victor-town-sheets"
+   "source:sanborn-victor-town-sheets",
+   "source:victor-northeast-line-study-2026-11-29"
   ],
   "status": "reviewed",
   "contributor": "project",
@@ -51354,6 +51355,389 @@
     "error_ft": 25,
     "basis": "The depot leg from Victor Junction east to the end of the leg on the Sanborn sheet, 0.27 mile: a second bench below the main track, read off the 1 m lidar and slid onto it; 100% reads as a smooth grade, falling from 3002 m at the junction to 2990 m. The two benches meet at a sharp angle pointing west, so a train from Independence ran past, stopped and backed down to the depot. By this line the junction is 0.56 mile from the depot; the timetables of 1920 and 1932 print Victor Junction 0.6 mile from Victor.",
     "from_route": "routes/midland-terminal-victor-junction.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -105.130384,
+       38.721061
+      ],
+      [
+       -105.130611,
+       38.721176
+      ],
+      [
+       -105.130722,
+       38.721336
+      ],
+      [
+       -105.130811,
+       38.721503
+      ],
+      [
+       -105.130903,
+       38.721676
+      ],
+      [
+       -105.130934,
+       38.72187
+      ],
+      [
+       -105.130948,
+       38.722049
+      ],
+      [
+       -105.130963,
+       38.722229
+      ],
+      [
+       -105.130977,
+       38.722414
+      ],
+      [
+       -105.130888,
+       38.722595
+      ],
+      [
+       -105.130828,
+       38.72268
+      ]
+     ]
+    },
+    "valid_from": 1908,
+    "valid_to": 1929,
+    "grade": "inferred",
+    "error_ft": 100,
+    "basis": "An eighth of a mile where the same bench runs nearly level. It falls 1.1 miles by track from the Victor depot, where the tables of 1920 and 1929 print 'Switchback', and level ground suits a switchback's tail. The reversing point itself was not found: no second bench meeting this one at a sharp angle could be picked out. The line on from here up to Independence, 1.4 miles by the tables, is not traced: the hillside above carries several parallel benches that could not be told apart, and beyond them the open pit has destroyed the ground.",
+    "from_route": "routes/midland-terminal-victor-northeast-line.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -105.133983,
+       38.713697
+      ],
+      [
+       -105.133915,
+       38.713869
+      ],
+      [
+       -105.133846,
+       38.714042
+      ],
+      [
+       -105.133778,
+       38.714214
+      ],
+      [
+       -105.133708,
+       38.714382
+      ],
+      [
+       -105.133632,
+       38.714552
+      ],
+      [
+       -105.133555,
+       38.714721
+      ],
+      [
+       -105.133479,
+       38.714888
+      ],
+      [
+       -105.133377,
+       38.715002
+      ],
+      [
+       -105.133214,
+       38.71513
+      ],
+      [
+       -105.133101,
+       38.715296
+      ],
+      [
+       -105.13289,
+       38.715385
+      ],
+      [
+       -105.132729,
+       38.715512
+      ],
+      [
+       -105.132563,
+       38.715616
+      ],
+      [
+       -105.132376,
+       38.715721
+      ],
+      [
+       -105.132189,
+       38.715826
+      ],
+      [
+       -105.132043,
+       38.715975
+      ],
+      [
+       -105.131875,
+       38.716104
+      ],
+      [
+       -105.131728,
+       38.716245
+      ],
+      [
+       -105.131598,
+       38.716398
+      ],
+      [
+       -105.131436,
+       38.716526
+      ],
+      [
+       -105.131282,
+       38.716652
+      ],
+      [
+       -105.131123,
+       38.716783
+      ],
+      [
+       -105.130982,
+       38.716927
+      ],
+      [
+       -105.13086,
+       38.71708
+      ],
+      [
+       -105.130739,
+       38.717233
+      ],
+      [
+       -105.130607,
+       38.717385
+      ],
+      [
+       -105.130516,
+       38.717552
+      ],
+      [
+       -105.130384,
+       38.717703
+      ],
+      [
+       -105.130336,
+       38.717884
+      ],
+      [
+       -105.13028,
+       38.718062
+      ],
+      [
+       -105.130192,
+       38.71823
+      ],
+      [
+       -105.130126,
+       38.718402
+      ],
+      [
+       -105.130038,
+       38.71857
+      ],
+      [
+       -105.129972,
+       38.718743
+      ],
+      [
+       -105.129904,
+       38.718931
+      ],
+      [
+       -105.129881,
+       38.719114
+      ],
+      [
+       -105.129882,
+       38.719294
+      ],
+      [
+       -105.129882,
+       38.719474
+      ],
+      [
+       -105.129882,
+       38.719654
+      ],
+      [
+       -105.129883,
+       38.719835
+      ],
+      [
+       -105.129901,
+       38.720029
+      ],
+      [
+       -105.129947,
+       38.720208
+      ],
+      [
+       -105.129992,
+       38.720385
+      ],
+      [
+       -105.130038,
+       38.720561
+      ],
+      [
+       -105.130083,
+       38.720738
+      ],
+      [
+       -105.130229,
+       38.720901
+      ],
+      [
+       -105.130313,
+       38.720973
+      ]
+     ]
+    },
+    "valid_from": 1908,
+    "valid_to": 1929,
+    "grade": "inferred",
+    "error_ft": 40,
+    "basis": "Six tenths of a mile of one continuous graded bench on the 1 m lidar, from just north of the mill north-east and then north along the east flank of Battle Mountain, climbing at 2 to 4.5 per cent. The bench itself is measured on the lidar to about 40 ft. That it was the Midland Terminal's is inferred: the 1919 sheet carries the Midland Terminal's track north from the mill on this line, and the distances along it fit the tables' stops. The bench beside it to the east is a different railway's (lettered for the Short Line's main line in 1919 and the Florence and Cripple Creek's in 1908).",
+    "from_route": "routes/midland-terminal-victor-northeast-line.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -105.138402,
+       38.711886
+      ],
+      [
+       -105.138169,
+       38.711864
+      ],
+      [
+       -105.137944,
+       38.711824
+      ],
+      [
+       -105.137696,
+       38.711836
+      ],
+      [
+       -105.137456,
+       38.71183
+      ],
+      [
+       -105.13728,
+       38.711781
+      ],
+      [
+       -105.137104,
+       38.711796
+      ],
+      [
+       -105.136875,
+       38.711814
+      ],
+      [
+       -105.136646,
+       38.711831
+      ],
+      [
+       -105.136408,
+       38.711777
+      ],
+      [
+       -105.136177,
+       38.711777
+      ],
+      [
+       -105.135975,
+       38.711774
+      ],
+      [
+       -105.135759,
+       38.711832
+      ],
+      [
+       -105.135561,
+       38.711924
+      ],
+      [
+       -105.135363,
+       38.712015
+      ],
+      [
+       -105.135164,
+       38.712107
+      ],
+      [
+       -105.134966,
+       38.712198
+      ],
+      [
+       -105.134769,
+       38.712289
+      ],
+      [
+       -105.134598,
+       38.712402
+      ],
+      [
+       -105.134366,
+       38.712488
+      ],
+      [
+       -105.134224,
+       38.71263
+      ],
+      [
+       -105.133992,
+       38.712716
+      ],
+      [
+       -105.133826,
+       38.712888
+      ],
+      [
+       -105.133779,
+       38.71315
+      ],
+      [
+       -105.133791,
+       38.71333
+      ],
+      [
+       -105.133826,
+       38.713509
+      ],
+      [
+       -105.133808,
+       38.7136
+      ]
+     ]
+    },
+    "valid_from": 1908,
+    "valid_to": 1929,
+    "grade": "inferred",
+    "error_ft": 60,
+    "basis": "A third of a mile from the end of the track the Sanborn sheets draw east of the depot, past the Strong mine to the ore house of the Independence mill. A bench on the 1 m lidar, 83 per cent of it smooth, lies on the line the Sanborn sheets give: the sheet of August 1919 letters a track 'Midland Terminal R'y' along the Strong's buildings (sheet 1, inset), and those of December 1908 (sheet 18) and August 1919 (sheet 9) letter 'Midland Terminal Ry' at the mill's ore house.",
+    "from_route": "routes/midland-terminal-victor-northeast-line.json"
    },
    {
     "geometry": {
