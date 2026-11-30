@@ -362,6 +362,37 @@
     "kind": "earthwork",
     "placeholder": false
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.13462,
+     38.74918
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:grassy-depot-1895",
+    "name": "The Midland Terminal's depot at Grassy, 1895 (later Cameron's ground)",
+    "valid_from": 1895,
+    "grade": "inferred",
+    "error_ft": 250,
+    "basis": "A photograph lettered by its maker 'Cripple Creek stage at Grassy, Midland Terminal Railway' (Denver Public Library P-252, about 1895) shows the depot. The skyline of the 1 m lidar was matched to the photograph's from about a thousand positions within half a mile, looking every way; one small group fits, to about one pixel over 30 points, and the direction of the sun in the picture agrees with that group alone. The camera stood at 38.74907, -105.13533, good to about 200 ft, looking east-north-east at the bare hill north-east of the loop, with Cow Mountain beyond. The depot is 160 to 250 ft in front of it, a distance judged from the assumed sizes of a window, a coach wheel and a horse; its long side ran about north and south, its front faced west, and the track ran north and south just west of it. The point is the depot's middle. It lies 172 ft beyond the south end of the traced bank of the loop, and so about 660 ft further along the Midland Terminal than the top of the loop. The top of the loop was measured at 5.2 miles from Gillett and the timetables print Cameron at 5.3; an eighth of a mile on gives 5.3, so the printed mileage falls at this spot. That agreement is independent of the camera fit, though only as good as the 5.2, which was measured along an OpenStreetMap trace. A modern pit about 100 ft across now covers the track and the depot's west half; nothing of the depot shows on the lidar. The USGS Cripple Creek Special Map (surveyed 1894, printed May 1895) letters 'Grassy' over a group of buildings about 1,970 ft to the east and draws no building here; its survey may be earlier than the depot, and that group was probably the settlement on the stage road: conjecture. The second photograph of the depot (P-671) has a gable roof like the one worked out for this view and is probably the same building; it could not be fitted. Whether the Cameron station of 1900 to 1948 was this building is not known; the year given is that of the photographs. The fit was made by a helper; the atlas's editor looked at its overlay and plan, made the measurement along the grade, and did not re-run the fit.",
+    "sources": [
+     "source:grassy-depot-camera-fit-2026-11-29",
+     "source:lidar-3dep",
+     "source:usgs-gf7-cripple-creek-special",
+     "source:official-guide-timetables"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-11-29",
+    "place": "place:cameron",
+    "kind": "depot",
+    "placeholder": false,
+    "facing_deg": 270
+   }
   }
  ]
 }

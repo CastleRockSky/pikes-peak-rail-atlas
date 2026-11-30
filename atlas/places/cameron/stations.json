@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "id": "station:cameron:dpl-p-252",
+  "name": "Poley's view of the stage at Grassy, about 1895",
+  "grade": "inferred",
+  "basis": "Skyline fit against the 1 m lidar (resampled to 5 m): 30 skyline points matched to about one pixel; about a thousand camera positions tried in every direction, one group fitting. Fixed to about 50 ft across the view and 200 ft along a line bearing 103 degrees, where distance trades against the unknown lens. Made by a helper on 29 November 2026 (research/stations/st6a-grassy-camera-fit.md); not re-run by the atlas's editor.",
+  "sources": [
+   "source:grassy-depot-camera-fit-2026-11-29",
+   "source:lidar-3dep"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-11-29",
+  "photo": "photo:cameron:dpl-p-252",
+  "place": "place:cameron",
+  "level": "solved",
+  "lat": 38.749071,
+  "lon": -105.135333,
+  "height_ft": 5,
+  "heading": 63.9,
+  "pitch": -0.6,
+  "roll": 0.3,
+  "fov": 37.2,
+  "cx": 0,
+  "cy": 0,
+  "position_error_ft": 200,
+  "heading_error_deg": 2,
+  "method": "skyline of the lidar matched to the photograph's skyline; field of view solved with the position",
+  "controls": [],
+  "notes": "The pitch is worked out here from the fitted horizon row (766 of 1593) and focal length (2,968 px); the heading error is the editor's judgement from the spread of fits, not a computed figure."
+ }
+]
