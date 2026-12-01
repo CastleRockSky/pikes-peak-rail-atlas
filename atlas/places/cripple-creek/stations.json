@@ -1,1 +1,351 @@
-[]
+[
+ {
+  "id": "station:cripple-creek:ppld-001-7236",
+  "name": "Baldwin, Cripple Creek looking north-west, August 1900 (PPLD 001-7236)",
+  "grade": "inferred",
+  "basis": "Fitted by a research helper on 1 December 2026. The far skyline (70 points, Mount Pisgah at the left) fits the 1 m lidar to 0.3 px, but by itself left the camera free along a band about 2,000 ft long. It was fixed by the Midland Terminal's line, as the atlas holds it from the railway's valuation map, which then runs through the trestle's deck and along the fill and ledge either side (six points, 3 to 10 ft off). Only one of eight starts converged, and every good position lies within about 300 ft of it. A weak point: today's slope in front of the station is convex and would hide the trestle, so the photographer stood a little forward of it, or mine dumps have since built the hill up. A check not used in the fit: the Short Line, built in 1901, would cross the foreground, and the picture shows no grade there. The atlas's editor looked at the match drawing and did not re-run the fit. Position good to about 150 ft.",
+  "sources": [
+   "source:cripple-creek-photo-fit-2026",
+   "source:lidar-3dep"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "From research/victor/v38-stations.json. The lens angle and horizon refer to the whole file, card mount included. cy is the horizon's height above the picture's centre as a percentage of the picture's height (horizon row 686 of 3,030). The print sits about 2 degrees askew on its card, which is the roll.",
+  "photo": "photo:cripple-creek:ppld-001-7236",
+  "place": "place:cripple-creek",
+  "level": "solved",
+  "lat": 38.742538,
+  "lon": -105.169611,
+  "height_ft": 5.2,
+  "heading": 308.15,
+  "pitch": 0.0,
+  "roll": -2.19,
+  "fov": 42.4,
+  "cx": 0,
+  "cy": 27.4,
+  "position_error_ft": 150,
+  "heading_error_deg": 1.0,
+  "method": "Skyline and railway-line control fitted jointly on the 1 m lidar.",
+  "controls": [
+   {
+    "type": "skyline",
+    "px": [
+     [
+      140,
+      379
+     ],
+     [
+      200,
+      365
+     ],
+     [
+      260,
+      341
+     ],
+     [
+      320,
+      334
+     ],
+     [
+      380,
+      347
+     ],
+     [
+      440,
+      384
+     ],
+     [
+      500,
+      417
+     ],
+     [
+      560,
+      436
+     ],
+     [
+      620,
+      460
+     ],
+     [
+      680,
+      488
+     ],
+     [
+      740,
+      514
+     ],
+     [
+      800,
+      531
+     ],
+     [
+      860,
+      567
+     ],
+     [
+      920,
+      591
+     ],
+     [
+      980,
+      609
+     ],
+     [
+      1040,
+      625
+     ],
+     [
+      1100,
+      642
+     ],
+     [
+      1160,
+      655
+     ],
+     [
+      1580,
+      688
+     ],
+     [
+      1640,
+      677
+     ],
+     [
+      1700,
+      668
+     ],
+     [
+      1760,
+      653
+     ],
+     [
+      1820,
+      643
+     ],
+     [
+      1880,
+      639
+     ],
+     [
+      1940,
+      632
+     ],
+     [
+      2000,
+      641
+     ],
+     [
+      2060,
+      648
+     ],
+     [
+      2120,
+      657
+     ],
+     [
+      2180,
+      658
+     ],
+     [
+      2240,
+      662
+     ],
+     [
+      2300,
+      663
+     ],
+     [
+      2360,
+      660
+     ],
+     [
+      2420,
+      652
+     ],
+     [
+      2480,
+      653
+     ],
+     [
+      2540,
+      654
+     ],
+     [
+      2600,
+      660
+     ],
+     [
+      2660,
+      658
+     ],
+     [
+      2720,
+      662
+     ],
+     [
+      2780,
+      660
+     ],
+     [
+      2840,
+      669
+     ],
+     [
+      2900,
+      674
+     ],
+     [
+      2960,
+      677
+     ],
+     [
+      3020,
+      680
+     ],
+     [
+      3080,
+      676
+     ],
+     [
+      3140,
+      666
+     ],
+     [
+      3200,
+      666
+     ],
+     [
+      3260,
+      674
+     ],
+     [
+      3320,
+      669
+     ],
+     [
+      3380,
+      666
+     ],
+     [
+      3440,
+      666
+     ],
+     [
+      3500,
+      675
+     ],
+     [
+      3560,
+      688
+     ],
+     [
+      3620,
+      699
+     ],
+     [
+      3680,
+      703
+     ],
+     [
+      3740,
+      699
+     ],
+     [
+      3800,
+      703
+     ],
+     [
+      3860,
+      706
+     ],
+     [
+      3920,
+      712
+     ],
+     [
+      3980,
+      717
+     ],
+     [
+      4040,
+      716
+     ],
+     [
+      4100,
+      719
+     ],
+     [
+      4160,
+      714
+     ],
+     [
+      4220,
+      714
+     ],
+     [
+      4280,
+      712
+     ],
+     [
+      4340,
+      711
+     ],
+     [
+      4400,
+      704
+     ],
+     [
+      4460,
+      693
+     ],
+     [
+      4520,
+      691
+     ],
+     [
+      4580,
+      688
+     ],
+     [
+      4640,
+      687
+     ]
+    ],
+    "note": "auto-traced and checked by eye; Mount Pisgah (x<1150) carries a 10 m tree allowance, the rest 3 m"
+   },
+   {
+    "type": "line",
+    "line": "midland-terminal-cripple-creek-to-victor segment 0",
+    "px": [
+     [
+      120,
+      2213
+     ],
+     [
+      440,
+      2176
+     ],
+     [
+      775,
+      2105
+     ],
+     [
+      1107,
+      2036
+     ],
+     [
+      1433,
+      1973
+     ],
+     [
+      1700,
+      1927
+     ]
+    ],
+    "up_ft": 1.6,
+    "note": "track on the fill at the frame edge, both deck ends and the middle of the trestle, and the ledge beyond; grade height taken from the surviving embankment (2,902 m)"
+   }
+  ]
+ }
+]

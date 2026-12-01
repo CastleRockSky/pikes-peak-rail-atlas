@@ -146,6 +146,47 @@
     "placeholder": false,
     "kind": "depot"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.1734,
+      38.743637
+     ],
+     [
+      -105.173549,
+      38.744057
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cripple-creek:mt-trestle-1900",
+    "name": "Midland Terminal trestle at the south-east edge of Cripple Creek (seen August 1900, later filled)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 100,
+    "basis": "A timber trestle on the Midland Terminal's main line at the south-east edge of Cripple Creek, about 1,150 ft south-south-west of the railway's depot, standing in August 1900. It is in the left foreground of S. S. Baldwin's photograph of that month (Pikes Peak Library District 001-7236, looked at by the atlas's editor): a single track on close-set cross-braced timber bents across a gully, a rock fill at its south end and a ledge at its north. That it existed is evidence. Which railway it is on, and where, are inferred: a research helper fitted the picture's camera to the far skyline on the lidar and found the Midland Terminal's line, as the railway's own valuation map draws it, running through the trestle's deck to within 10 ft; the Florence and Cripple Creek lay 1,100 ft to the west and the Short Line was not yet built. South end about 38.743637, -105.173400; north end about 38.744057, -105.173549; each good to about 100 ft along the line and 40 ft across it. About 157 ft long (145 to 170 ft over the cameras that fit) and about 27 ft high at the middle bents, give or take 5 ft, both scaled from the photograph. It was later filled: on the lidar a continuous bank now carries the grade here, with a hollow 13 to 16 ft deep on its east side where the gully was, and no abutments show. When it was filled is not known. No Sanborn sheet covers the spot.",
+    "sources": [
+     "source:cripple-creek-photo-fit-2026",
+     "source:lidar-3dep"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "From research/victor/v38-saved-picture-fits.md. valid_from is the year of the photograph, not the year it was built (the railway reached Cripple Creek in 1895, by later writers). No end year: the filling is undated. The count of bents (10 to 12) is a helper's and was not recounted.",
+    "place": "place:cripple-creek",
+    "kind": "trestle",
+    "placeholder": false,
+    "material": "timber",
+    "use": "railway trestle",
+    "dims": {
+     "length_ft": 157,
+     "height_ft": 27
+    }
+   }
   }
  ]
 }

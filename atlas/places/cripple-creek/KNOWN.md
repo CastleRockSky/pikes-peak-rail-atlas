@@ -15,6 +15,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | Florence and Cripple Creek freight house (1900) | 1900 to 1900 | inferred | 100 ft |  |  |
 | Midland Terminal freight house (1900) | 1900 to 1900 | inferred | 120 ft |  |  |
 | Tourist railway ticket office (said to be a depot moved from Anaconda and Bull Hill) | not dated | conjecture | 30 ft |  |  |
+| Midland Terminal trestle at the south-east edge of Cripple Creek (seen August 1900, later filled) | 1900 to ? | inferred | 100 ft |  |  |
 
 ### What each rests on
 
@@ -23,6 +24,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 - **Florence and Cripple Creek freight house (1900)** (inferred): Sanborn, September 1900, sheet 3: 'Freight Ho.', corrugated iron clad, open under 6 to 12 ft, with platforms on both sides, on lots 19 and 20 just west of Xenia Street, across the street from the depot and in the same band of lots. Placed by the same lot count as the depot, about 28 m west of Xenia Street. The 1908 sheet 18 shows nothing there; the 1908 index puts a freight depot on sheet 22, ...
 - **Midland Terminal freight house (1900)** (inferred): Sanborn, September 1900, sheet 12: 'M. T. R. R. Cos. Freight Ho.', corrugated iron clad, with a platform, east of the Midland Terminal's tracks and north of the depot, between Bennett and Carr Avenues. Read off the whole sheet only (no full-size crop): about 20 to 28 m east and 50 to 90 m north of the depot. The 1908 index lists a 'Freight House' on sheet 13, not read.
 - **Tourist railway ticket office (said to be a depot moved from Anaconda and Bull Hill)** (conjecture): A present building, from its OpenStreetMap outline at 520 E. Carr Avenue, tagged Cripple Creek and Victor Narrow Gauge Railroad. That it is a Midland Terminal depot built at Anaconda, moved to Bull Hill and then here in 1968 is a claim read only in search-result snippets (Wikipedia and a roadside marker). Neither the building's history nor the claim has been checked, so the record is conjecture; ...
+- **Midland Terminal trestle at the south-east edge of Cripple Creek (seen August 1900, later filled)** (inferred): A timber trestle on the Midland Terminal's main line at the south-east edge of Cripple Creek, about 1,150 ft south-south-west of the railway's depot, standing in August 1900. It is in the left foreground of S. S. Baldwin's photograph of that month (Pikes Peak Library District 001-7236, looked at by the atlas's editor): a single track on close-set cross-braced timber bents across a gully, a rock ...
 
 ## Photographs
 
@@ -33,7 +35,7 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 
 | Photograph | Level | Looks | Lens | Status |
 |---|---|---|---|---|
-| none yet | | | | |
+| Baldwin, Cripple Creek looking north-west, August 1900 (PPLD 001-7236) | solved (inferred) | 308° | 42° | Fitted by a research helper on 1 December 2026. The far skyline (70 points, Mount Pisgah at the left) fits the 1 m lidar to 0.3 px, but by itself left the camera free ... |
 
 ## Maps and aerial photographs laid on the ground
 

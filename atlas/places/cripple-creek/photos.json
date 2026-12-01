@@ -439,7 +439,7 @@
   "status": "reviewed",
   "contributor": "project",
   "updated": "2026-12-01",
-  "notes": "Library: 'elevated view of Cripple Creek looking northwest ... a railroad trestle in the left foreground. Mount Pisgah in the left background.' Looked at before use: the whole town from the hillside to its south-east, a conical hill at the left skyline; in the left foreground a timber trestle on close-set braced bents carrying a track across a gully. Lettered on the print by its maker 'Cripple Creek Colo / Looking N. W. Aug 1900'. A mounted print, shown with its mount. Which railway the trestle is on has not been worked out; it is not the Poverty Gulch trestle.",
+  "notes": "Library: 'elevated view of Cripple Creek looking northwest ... a railroad trestle in the left foreground. Mount Pisgah in the left background.' Looked at before use: the whole town from the hillside to its south-east, a conical hill at the left skyline; in the left foreground a timber trestle on close-set braced bents carrying a track across a gully. Lettered on the print by its maker 'Cripple Creek Colo / Looking N. W. Aug 1900'. A mounted print, shown with its mount. The trestle is on the Midland Terminal, by a camera fit of 1 Dec 2026 (inferred; see the trestle's own record); it is not the Poverty Gulch trestle.",
   "place": "place:cripple-creek",
   "holder": "Pikes Peak Library District, Special Collections",
   "call_number": "001-7236",
@@ -449,7 +449,9 @@
   "rights": "licensed",
   "rights_note": "A library copy made before 1931, saved by the atlas's owner from the library's page on 1 December 2026. The library's two rights fields disagree on this picture ('In Copyright - Educational Use' in one, 'copyright not evaluated' in the other); shown at the owner's decision of 1 December 2026, with a credit line, on the permission he reported on 23 November 2026 (terms not seen).",
   "credit": "Pikes Peak Library District, Special Collections, 001-7236",
-  "shows": [],
+  "shows": [
+   "structure:cripple-creek:mt-trestle-1900"
+  ],
   "topics": [
    "panorama"
   ],
