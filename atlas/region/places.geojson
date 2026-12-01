@@ -5844,17 +5844,17 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.163407,
-     38.749062
+     -105.163571,
+     38.74917
     ]
    },
    "properties": {
     "id": "place:sl-poverty-gulch-trestle",
     "name": "Poverty Gulch trestle, Cripple Creek (Short Line)",
     "grade": "inferred",
-    "error_ft": 50,
+    "error_ft": 35,
     "kind": "trestle",
-    "basis": "Engineering News of 1 May 1902 calls the trestle across Poverty Gulch, 'in the northeast part' of Cripple Creek, the largest on the line, 400 ft long and 70 ft high. A. J. Harlan's photograph of about 1901, lettered 'Poverty Gulch Bridge. C.S.&C.C.Ry.' (Pikes Peak Library District 402-100; looked at by the atlas's editor on the library's page), shows a tall timber deck trestle on a curve with an electric line passing under one end; a helper counted 18 to 19 bents. The place is from the ground (1 Dec 2026): the railway's bench is found on the 1 m lidar for 1.2 miles from the edge of the town, climbing at 3.2 to 3.9 per cent, and it is broken once, here. South end: where a narrow approach fill ends, at 38.748494, -105.163549, good to about 50 ft (the lidar puts the fill's end and the photograph the deck's end 50 to 100 ft apart, and the point is taken between them). North end: 38.749630, -105.163264, good to about 35 ft; it rests on the photograph and on the bench of the horseshoe, which begins 125 ft beyond it at the right level, the short fill between having gone. The two are about 430 ft apart (it could be 360 to 470), bearing 11 degrees east of north, against the 400 ft printed. The grade line is 57 ft above today's gulch floor against the 70 ft printed; the difference is taken to be later fill or wash on the floor, which is an inference. The point given is the middle of the straight line between the ends; the deck curved, by how much is not measured. The bench is measured; that it is this railway's, and that the gap is the trestle, are inferred from the gradient, the single gap of the right size and the line the USGS map of 1903 letters for the railway, which, correctly placed, runs along the bench and crosses within 140 ft of this point. A helper's camera fitted to Harlan's photograph stands on the north wall of the gulch (about 38.750523, -105.162610) looking south-south-west down it, so that the near end in the picture is the north end; that fit is only fair and used this grade as its railway, so it supports the place without proving it. History: the atlas first put the trestle 810 ft to the north-east, on that map's line as then laid on the ground, and wrote that the site was buried under mine fill; the map had been laid about 725 ft out of place, and the gulch here is open. Earlier camera fits, which assumed the photographer looked up the gulch, are withdrawn. A second view (History Colorado 2022.57.13494, T. J. Hileman, 1909) has not been seen at full size and would test this. Re-measured on 1 Dec 2026 by a second helper with a hand-fitted grade: the deep part of the gulch (20 to 25 ft below the grade) runs about 407 ft, close to the 400 ft printed; its ends lie about 55 to 70 ft north of the ends given here, which rest partly on the photograph. Not changed; the difference is inside the stated error at the south end and just outside it at the north.",
+    "basis": "Engineering News of 1 May 1902 calls the trestle across Poverty Gulch, 'in the northeast part' of Cripple Creek, the largest on the line, 400 ft long and 70 ft high. A. J. Harlan's photograph of about 1901, lettered 'Poverty Gulch Bridge. C.S.&C.C.Ry.' (Pikes Peak Library District 402-100; looked at by the atlas's editor on the library's page), shows a tall timber deck trestle on a curve with an electric line passing under one end; a helper counted 18 to 19 bents. The place is from the ground (1 Dec 2026): the railway's bench is found on the 1 m lidar for 1.2 miles from the edge of the town, climbing at 3.2 to 3.9 per cent, and it is broken once, here. South end: where a narrow approach fill ends, at 38.748494, -105.163549, good to about 50 ft (the lidar puts the fill's end and the photograph the deck's end 50 to 100 ft apart, and the point is taken between them). North end: 38.749630, -105.163264, good to about 35 ft; it rests on the photograph and on the bench of the horseshoe, which begins 125 ft beyond it at the right level, the short fill between having gone. The two are about 430 ft apart (it could be 360 to 470), bearing 11 degrees east of north, against the 400 ft printed. The grade line is 57 ft above today's gulch floor against the 70 ft printed; the difference is taken to be later fill or wash on the floor, which is an inference. The point given is the middle of the straight line between the ends; the deck curved, by how much is not measured. The bench is measured; that it is this railway's, and that the gap is the trestle, are inferred from the gradient, the single gap of the right size and the line the USGS map of 1903 letters for the railway, which, correctly placed, runs along the bench and crosses within 140 ft of this point. A helper's camera fitted to Harlan's photograph stands on the north wall of the gulch (about 38.750523, -105.162610) looking south-south-west down it, so that the near end in the picture is the north end; that fit is only fair and used this grade as its railway, so it supports the place without proving it. History: the atlas first put the trestle 810 ft to the north-east, on that map's line as then laid on the ground, and wrote that the site was buried under mine fill; the map had been laid about 725 ft out of place, and the gulch here is open. Earlier camera fits, which assumed the photographer looked up the gulch, are withdrawn. A second view (History Colorado 2022.57.13494, T. J. Hileman, 1909) has not been seen at full size and would test this. Re-measured on 1 Dec 2026 by a second helper with a hand-fitted grade: the deep part of the gulch (20 to 25 ft below the grade) runs about 407 ft, close to the 400 ft printed; its ends lie about 55 to 70 ft north of the ends given here, which rest partly on the photograph. Not changed; the difference is inside the stated error at the south end and just outside it at the north. Settled, as far as it can be without a second photograph, on 1 Dec 2026 (night): the trestle was curved. Harlan's photograph shows the deck on a strong curve, where the atlas's line ran almost straight across the gulch and then turned about 50 degrees in 65 ft at the north wall, which no railway could do; both earlier pairs of ends sat on that line. A research helper fitted the photograph's camera again from the skyline and the far approach fill alone, using neither the deck nor its ends, and reached the same standpoint as before. A curve of about 310 ft radius then lies on the photographed deck from end to end (the atlas's editor looked at the match). Its ends fall on the two fills that still stand on the lidar, which the fit did not use: the south end about 38.748593, -105.163557, good to 25 ft, at the end of the full-height south fill; the north end about 38.749703, -105.163393, good to 35 ft, on the end slope of what is left of the north fill, whose top has lost about 13 ft. Marks every 20 ft along the curve fall on the bents, about eighteen of which can be counted in view. So the deck was about 417 ft along the curve, give or take 40, which bears out the 400 ft printed in 1902; the opening on the curved line is about 490 ft; and the grade stood 58 ft above today's floor at the deepest, the floor having probably risen some 7 ft since. The earlier photograph reading had put the south end 36 ft too far south and the north end 45 ft off; the ground reading's rule fails in this gulch because both fills still stand nearly full height. Least sure are the north end, which moves up to 50 ft with weaker camera fits, and the curve's radius: the middle of the deck could lie 15 to 30 ft east or west of where it is drawn.",
     "sources": [
      "source:poverty-gulch-trestle-study",
      "source:engineering-news-1902-short-line",
@@ -5877,18 +5877,130 @@
     "local": {
      "ends": [
       [
-       -105.163549,
-       38.748494
+       -105.163557,
+       38.748593
       ],
       [
-       -105.163264,
-       38.74963
+       -105.163393,
+       38.749703
       ]
      ],
-     "length_ft": 430,
-     "height_ft": 57,
+     "length_ft": 400,
+     "height_ft": 58,
      "printed_length_ft": 400,
-     "printed_height_ft": 70
+     "printed_height_ft": 70,
+     "line": [
+      [
+       -105.163557,
+       38.748593
+      ],
+      [
+       -105.163558,
+       38.748638
+      ],
+      [
+       -105.163559,
+       38.748683
+      ],
+      [
+       -105.163561,
+       38.748728
+      ],
+      [
+       -105.163562,
+       38.748773
+      ],
+      [
+       -105.163563,
+       38.748818
+      ],
+      [
+       -105.163564,
+       38.748863
+      ],
+      [
+       -105.163565,
+       38.748909
+      ],
+      [
+       -105.163566,
+       38.748954
+      ],
+      [
+       -105.163567,
+       38.748999
+      ],
+      [
+       -105.163568,
+       38.749044
+      ],
+      [
+       -105.163569,
+       38.749089
+      ],
+      [
+       -105.16357,
+       38.749134
+      ],
+      [
+       -105.163572,
+       38.749179
+      ],
+      [
+       -105.163573,
+       38.749217
+      ],
+      [
+       -105.163572,
+       38.749262
+      ],
+      [
+       -105.163569,
+       38.749307
+      ],
+      [
+       -105.163562,
+       38.749352
+      ],
+      [
+       -105.163553,
+       38.749396
+      ],
+      [
+       -105.16354,
+       38.74944
+      ],
+      [
+       -105.163525,
+       38.749483
+      ],
+      [
+       -105.163507,
+       38.749526
+      ],
+      [
+       -105.163486,
+       38.749568
+      ],
+      [
+       -105.163462,
+       38.749609
+      ],
+      [
+       -105.163435,
+       38.749649
+      ],
+      [
+       -105.163406,
+       38.749688
+      ],
+      [
+       -105.163393,
+       38.749703
+      ]
+     ],
+     "opening_ft": 490,
+     "curved": true
     }
    }
   },
@@ -7650,7 +7762,7 @@
     "grade": "inferred",
     "error_ft": 100,
     "kind": "siding",
-    "basis": "The Midland Terminal's own valuation right-of-way and track map (Interstate Commerce Commission, about 1915 to 1920; sheet 9) draws a second track on the east side of the main at Bull Hill, between stations 11+50 and 0+70, about 1,080 ft by the station difference; no length is lettered (read at full size by a helper). The lidar shows 43 ft of level ground at its south switch, room for two tracks; the rest is disturbed. Put on the ground by chaining the sheet's stations along its fitted centreline, which is an inference; good to about 100 ft. The years are the sheet's, about 1915 to 1920, not the years it was laid or lifted.",
+    "basis": "The Midland Terminal's own valuation right-of-way and track map (Interstate Commerce Commission, about 1915 to 1920; sheet 9) draws a second track on the east side of the main at Bull Hill, between stations 11+50 and 0+70, about 1,080 ft by the station difference; no length is lettered (read at full size by a helper). The lidar shows 43 ft of level ground at its south switch, room for two tracks; the rest is disturbed. Put on the ground by chaining the sheet's stations along its fitted centreline, which is an inference; good to about 100 ft. The years are the sheet's, about 1915 to 1920, not the years it was laid or lifted. Note of 1 Dec 2026 (night): a second helper, reading the same sheet at full size, has this track on the west side of the main, not the east. The two readings disagree and the atlas's editor has not looked at the sheet: which side is not settled. The stations and the length are the same in both.",
     "sources": [
      "source:mt-valuation-sheets-2-8",
      "source:lidar-3dep"
@@ -8233,8 +8345,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.119288,
-     38.73018
+     -105.119547,
+     38.729727
     ]
    },
    "properties": {
@@ -10049,8 +10161,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.129313,
-     38.726581
+     -105.129774,
+     38.726633
     ]
    },
    "properties": {
