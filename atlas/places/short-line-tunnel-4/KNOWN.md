@@ -33,7 +33,7 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 
 | Photograph | Level | Looks | Lens | Status |
 |---|---|---|---|---|
-| Tunnel No. 4 and its trestle, from beside the track to the south-east | pin (inferred) | 327° | 51° | Solved, loosely. The camera stood beside the track about 430 ft east of the trestle, on the bank about 15 ft above the rails, looking north-west at the south portal 720 ... |
+| Tunnel No. 4 and its trestle, from the hillside south-west of the approach fill, looking up the line of the tunnel | solved (inferred) | 356° | 44° | Solved again by a research helper on 1 December 2026, against the trestle and grade as corrected that day and the 1 m lidar. The camera stood on the hillside about 120 ... |
 
 ## Maps and aerial photographs laid on the ground
 
@@ -43,10 +43,10 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 
 ## Still open
 
-- The McClure photograph (MCC-83) shows the south portal: its camera solves there to 12 px, and only that portal has a hollow for the trestle. The north portal was not put through the solver, because the ground there has no hollow at all. The camera is good only to about 150 ft.
+- The McClure photograph (MCC-83) shows the south portal: its camera, solved again on 1 Dec 2026 against the corrected trestle and the lidar skyline, fits there to 8.6 px and is good to about 40 ft, and only that portal has a hollow for the trestle. The north portal was not put through the solver, because the ground there has no hollow at all.
 - The tunnel numbering: sources disagree on which tunnels survive and how they are numbered. No. 4 here rests on the length alone.
 - Dates of the line (opened April 1901, abandoned about 1920 to 1922) are from secondary sources and need a primary one.
 - The portals read off the lidar are about 440 ft apart, against 521 ft in the library caption and about 530 ft on the map trace; the approach cuts may hide the true portals.
 - The trestle was re-measured on the lidar on 1 Dec 2026, along the railway's own line: about 330 ft long (280 to 370 ft) and about 71 ft high, its ends inferred. The earlier figure of about 500 ft, carried down from a photograph, is withdrawn. The trestle footings on the ground, or the railway's valuation sheet, would fix the length.
-- The portal was taken as 16 ft wide and 19 ft from rail to crown to give the photograph its scale. That is an assumption, not a measurement; the bore still exists and could be measured.
-- The camera station of McClure's photograph (MCC-83) needs solving again: it was fitted to a wrong line. The trestle's north end (where the rock ends) wants a look on the ground, and the railway's valuation sheet for this mile would give the bridge's lettered length.
+- The portal was taken as 16 ft wide and 22 ft from rail to crown in the camera fit of 1 Dec 2026 (19 ft in the earlier one). That is an assumption, not a measurement; the bore still exists and could be measured.
+- The trestle's north end wants a look on the ground (the photograph puts it 3 to 30 ft nearer the portal than the lidar reading), and the railway's valuation sheet for this mile would give the bridge's lettered length.

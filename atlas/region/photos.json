@@ -11432,5 +11432,385 @@
     }
    ]
   }
+ },
+ {
+  "id": "photo:region:dpl-x-22240",
+  "name": "Curved timber trestle with the bridge board '19D', Phantom Canyon (Florence and Cripple Creek)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: taken from beside a low timber trestle on a curve between granite walls: a framed bent with raking posts, about one storey high, over a bed of boulders; guard rails inside the running rails; two water barrels on platforms at the deck's edge; a telegraph pole. A board on the end of a cap reads '19D'. No lettering on the plate. Which crossing this is has not been settled: the board suggests the fourth bridge in the railway's mile 19, which would be in the Narrows.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "X-22240",
+  "url": "https://digital.denverlibrary.org/nodes/view/1072559",
+  "photographer": "not recorded here",
+  "date": "1895",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, X-22240",
+  "image": "img/collection/dpl-x-22240.jpg",
+  "thumb": "img/collection/t/dpl-x-22240.jpg",
+  "w": 1754,
+  "h": 2200,
+  "shows": [],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/dpl-x-22240.jpg"
+  }
+ },
+ {
+  "id": "photo:region:dpl-mcc-426",
+  "name": "Narrows, Phantom Canon, on the F. & C. C. Ry. (426, lettered on plate)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: looking along a curved timber trestle that hugs the foot of a cliff on the left, the creek in its bed to the right, rock walls and a spire above; a train stands on the grade beyond, in the middle distance. Framed bents show under the deck; guard rails inside the running rails; a water barrel platform at the deck's edge. Lettered on the plate: '426. NARROWS, PHANTOM CANON, ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' Which of the Narrows' crossings this is has not been settled.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "MCC-426",
+  "url": "https://digital.denverlibrary.org/nodes/view/1123209",
+  "photographer": "McClure, Louis Charles, 1867-1957",
+  "date": "1894-1915",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, MCC-426",
+  "image": "img/collection/dpl-mcc-426.jpg",
+  "thumb": "img/collection/t/dpl-mcc-426.jpg",
+  "w": 1779,
+  "h": 2200,
+  "shows": [],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/dpl-mcc-426.jpg"
+  }
+ },
+ {
+  "id": "photo:region:dpl-mcc-448",
+  "name": "Lone Tree Rock, Phantom Canon, F. & C. C. Ry. (448, lettered on plate)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: a square granite pillar with one tall tree on its top; the track on a lower level crosses the creek's slot beside it on a timber trestle of framed bents two storeys high, standing on a dry-stone footing, and curves round into the foreground; a passenger train stands on an upper level of track on the hillside just behind. Lettered on the plate: '448. LONE TREE ROCK, PHANTOM CANON, F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' Two levels of track this close together mean the Loop above Wilbur; exactly where has not been settled.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "MCC-448",
+  "url": "https://digital.denverlibrary.org/nodes/view/1123193",
+  "photographer": "McClure, Louis Charles, 1867-1957",
+  "date": "1894-1915",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, MCC-448",
+  "image": "img/collection/dpl-mcc-448.jpg",
+  "thumb": "img/collection/t/dpl-mcc-448.jpg",
+  "w": 2000,
+  "h": 1601,
+  "shows": [],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/dpl-mcc-448.jpg"
+  }
+ },
+ {
+  "id": "photo:region:dpl-mcc-425",
+  "name": "Lone Tree Rock, Phantom Canon, on the F. & C. C. Ry. (425, lettered on plate)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: the same pillar and trestle as McClure's 448, from further down the creek: the timber trestle spans the slot between the pillar and the rocks on the left, the creek running out beneath it; a train steams on the upper level behind; four men and a push car's track in the foreground. Lettered on the plate: '425. LONE TREE ROCK, PHANTOM CANON, ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.'",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "MCC-425",
+  "url": "https://digital.denverlibrary.org/nodes/view/1123194",
+  "photographer": "McClure, Louis Charles, 1867-1957",
+  "date": "1894-1915",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, MCC-425",
+  "image": "img/collection/dpl-mcc-425.jpg",
+  "thumb": "img/collection/t/dpl-mcc-425.jpg",
+  "w": 1999,
+  "h": 1613,
+  "shows": [],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/dpl-mcc-425.jpg"
+  }
+ },
+ {
+  "id": "photo:region:dpl-mcc-430",
+  "name": "The Loop, Phantom Canon, on the F. & C. C. Ry. (430, lettered on plate)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: an open valley from above: the track comes down the far side, swings round a horseshoe on the valley floor and crosses the creek twice on short low timber bridges, one in the foreground on a single framed bent and one beyond; a train stands on a higher level at the right. Lettered on the plate: '430. THE LOOP, PHANTOM CANON, ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.'",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "MCC-430",
+  "url": "https://digital.denverlibrary.org/nodes/view/1123201",
+  "photographer": "McClure, Louis Charles, 1867-1957",
+  "date": "1894-1915",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, MCC-430",
+  "image": "img/collection/dpl-mcc-430.jpg",
+  "thumb": "img/collection/t/dpl-mcc-430.jpg",
+  "w": 2000,
+  "h": 1611,
+  "shows": [
+   "place:loop"
+  ],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/dpl-mcc-430.jpg",
+   "places": [
+    {
+     "place": "place:loop",
+     "name": "Loop",
+     "how": "named",
+     "note": "Captioned 'The Loop'. The horseshoe and its two low creek bridges are in view."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-mcc-446",
+  "name": "The Loop on the F. & C. C. Ry. (446, lettered on plate)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: the same valley from higher up: a passenger train of three coaches on the top level at the right, the horseshoe and its two low creek bridges on the valley floor below, and the track running away up the valley. Lettered on the plate: '446. THE LOOP ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.'",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "MCC-446",
+  "url": "https://digital.denverlibrary.org/nodes/view/1123198",
+  "photographer": "McClure, Louis Charles, 1867-1957",
+  "date": "1894-1915",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, MCC-446",
+  "image": "img/collection/dpl-mcc-446.jpg",
+  "thumb": "img/collection/t/dpl-mcc-446.jpg",
+  "w": 2000,
+  "h": 1613,
+  "shows": [
+   "place:loop"
+  ],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/dpl-mcc-446.jpg",
+   "places": [
+    {
+     "place": "place:loop",
+     "name": "Loop",
+     "how": "named",
+     "note": "Captioned 'The Loop'."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:dpl-mcc-445",
+  "name": "Three elevations of track on the F. & C. C. Ry. (445, lettered on plate)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: three levels of track on one hillside: the lowest across the foreground with a short timber bridge of two or three low bents at the right, a passenger train on the middle level, and a freight train with two engines smoking on the skyline. Lettered on the plate: '445. THREE ELEVATIONS OF TRACK ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' Taken at the Loop, by the three levels; the plate does not name it.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "MCC-445",
+  "url": "https://digital.denverlibrary.org/nodes/view/1123251",
+  "photographer": "McClure, Louis Charles, 1867-1957",
+  "date": "1894-1915",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, MCC-445",
+  "image": "img/collection/dpl-mcc-445.jpg",
+  "thumb": "img/collection/t/dpl-mcc-445.jpg",
+  "w": 2000,
+  "h": 1607,
+  "shows": [],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/dpl-mcc-445.jpg"
+  }
+ },
+ {
+  "id": "photo:region:dpl-mcc-461",
+  "name": "Phantom Canon on the F. & C. C. Ry. (461, lettered on plate)",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: four men with a push car on the track beside a cliff; beyond a large boulder the track curves left onto a timber trestle of seven or eight framed bents, about as high as two men, across the creek, under wooded crags. Lettered on the plate: '461. PHANTOM CANON ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' Which crossing this is has not been settled.",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "MCC-461",
+  "url": "https://digital.denverlibrary.org/nodes/view/1123228",
+  "photographer": "McClure, Louis Charles, 1867-1957",
+  "date": "1894-1915",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's own rights statement for this record: Copyright Not Evaluated.",
+  "credit": "Denver Public Library, Western History Collection, MCC-461",
+  "image": "img/collection/dpl-mcc-461.jpg",
+  "thumb": "img/collection/t/dpl-mcc-461.jpg",
+  "w": 1795,
+  "h": 2200,
+  "shows": [],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/dpl-mcc-461.jpg"
+  }
+ },
+ {
+  "id": "photo:region:ppld-102-11424",
+  "name": "Phantom Canyon road on the old railway grade, with two bridges",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: the motor road on the old grade, curving round the foot of a cliff with a car on it; a plank bridge with new white railings in the right foreground and, a few hundred feet on, a second bridge on timber bents across the creek, also railed for the road. No lettering on the print. The railway had been taken up by then; whether these are its timber spans re-decked, and whether they are the pair a later book calls the Twin Bridges, is not known.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "102-11424",
+  "url": "https://digitalcollections.ppld.org/nodes/view/476640",
+  "photographer": "Standley, Harry L.",
+  "date": "about 1915",
+  "date_basis": "the library's catalogue",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). The library's two rights fields disagree on this picture ('In Copyright - Educational Use' in one, 'Copyright Not Evaluated' in the other); shown at the owner's decision of 1 December 2026 on such pictures.",
+  "credit": "Pikes Peak Library District, Special Collections, 102-11424",
+  "image": "img/collection/ppld-102-11424.jpg",
+  "thumb": "img/collection/t/ppld-102-11424.jpg",
+  "w": 2200,
+  "h": 1757,
+  "shows": [],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/ppld-102-11424.jpg"
+  }
  }
 ]

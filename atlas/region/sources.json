@@ -892,5 +892,13 @@
   "holder": "OpenStreetMap contributors",
   "url": "https://www.openstreetmap.org/",
   "accessed": "2026-12-01"
+ },
+ {
+  "id": "source:fcc-phantom-canyon-photographs-2026-12-01",
+  "kind": "photographs",
+  "title": "Photographs of the Florence and Cripple Creek Railroad in Phantom Canyon held by the Denver Public Library and the Pikes Peak Library District: catalogue records read by hand on 1 December 2026, and the pictures saved by the atlas's owner from the libraries' pages the same day (research/victor/v52-fcc-photographs.md)",
+  "holder": "Denver Public Library; Pikes Peak Library District",
+  "url": "https://digital.denverlibrary.org/",
+  "accessed": "2026-12-01"
  }
 ]

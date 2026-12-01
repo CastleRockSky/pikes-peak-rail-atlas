@@ -28165,7 +28165,7 @@
   "valid_to": 1920,
   "grade": "measured",
   "error_ft": 40,
-  "basis": "From the edge of Colorado Springs to Cameron the line is one continuous route of 36.26 miles, tested against the 1 m lidar mile by mile: 90 per cent of what could be tested lies on smooth ground under 4.5 per cent, and each mile carries its own grade and error (see atlas/tools/once_route_shortline.py). It is the OpenStreetMap pieces put in order, with two gaps (1.1 and 6.2 miles) followed along Gold Camp Road, which runs on the grade. Against the timetable of 26 September 1909, Duffields, Rosemont and Cameron Junction each fall 2.9 to 3.0 miles later on the route than their printed miles from Colorado Springs Yard, so the route's length agrees with the timetable to a tenth of a mile over 21 miles, and it begins about 3 miles out from the yard (that first stretch is the next route). Part of the route has no 1 m lidar and is untested. West of Cameron the pieces are as OpenStreetMap has them. Inside Colorado Springs the line is 2.82 miles from the yards south of the city centre to the start of the route above (63 per cent smooth on the 1 m lidar, weighted by length). The only map read that draws the railway here is the USGS sheet of 1909 at 1:125,000, good to about 400 ft. West of 8th Street a road on the USGS sheet of 1948 lies along that line: a long S-curve, a section-line road and diagonal now built over, and Lower Gold Camp Road, whose bench tests 80 per cent smooth. All of it is inferred. The drawn length is 2.79 miles against the 2.95 the timetable of 1909 implies; the yard itself is not located, and the branch to the Colorado City mills, which the 1909 sheet draws leaving near Colorado City Junction, is not traced (see atlas/tools/once_route_shortline_colorado_springs.py). West of Cameron the main line into Cripple Creek (by Hoosier Pass, Fairview and Poverty Gulch) is a trace of 5.28 miles from the USGS district map surveyed in 1894 and revised in 1902-1903 (Professional Paper 54, plate 1), which letters it with the railway's name. It is inferred and good to about 250 to 300 ft, except as said below (the map was first laid about 725 ft too far east-north-east; the trace was moved on 1 Dec 2026 by the measured correction): 30 per cent of it reads as a smooth grade on the 1 m lidar, because east of Poverty Gulch all of it is now inside the open-pit mine. Its length has no clean check: Poor's 1902 gives 45.82 miles from Colorado Springs to Cripple Creek and the 1909 timetable puts Cameron Junction 39.5 miles from the yard, which would make this run about 6.3 miles against roughly 4.4 to 4.6 traced; the two figures are counted from different points and the difference is not explained (see atlas/tools/once_route_district.py). The branch from Cameron to Victor and the electric lines are not traced. Other pieces west of Cameron are as OpenStreetMap has them. Redrawn on 29 November 2026 between the town and the Poverty Gulch horseshoe: the first trace there followed a second railway on the other side of the gulch, taken to be the High Line electric, and now follows the line the map letters (good to about 300 ft). Between the horseshoe and Fairview the trace is probably still on the electric line; the steam road's route there is not found and that stretch is conjecture (see atlas/tools/once_shortline_poverty_gulch_redraw.py). A camera fitted to Harlan's photograph of the Poverty Gulch trestle had pointed about 1,000 ft west-south-west of the map's crossing as first placed; the corrected crossing lies about 760 ft that way, so the two may agree (see the Poverty Gulch trestle's own notes). At Cameron the line goes round a horseshoe south-west of the town (now under mine waste; from the map alone, 150 ft), up the west side of the town, across the Midland Terminal on the level and east to meet the line from Colorado Springs (traced on 1 Dec 2026; see atlas/tools/once_shortline_cameron_loop.py). From 1 Dec 2026 the first 1.3 miles, from the edge of Cripple Creek up Poverty Gulch, over the trestle and round the horseshoe, are no longer from the map but lie on the bench found on the 1 m lidar, good to about 20 ft, with the trestle's two ends placed to 35 to 50 ft (see atlas/tools/once_mt_valuation_line_and_poverty_gulch_bench.py). The branch from Cameron to Victor is 4.37 miles traced from the USGS map of 1903, correctly placed (72 per cent of it on smooth ground on the 1 m lidar); Poor's Manual of 1902 gives 5.13 miles, and with the 0.4 mile at Cameron not traced about half a mile is unexplained. The map letters the railway beside the Midland Terminal from Pinnacle Park to Victor Pass. Near Victor Pass the trace reverses direction at a point beside the Midland Terminal: a switchback inferred from the map's sharp junction and from levels, which no written source mentions. Through Goldfield it is the bench the atlas had already tested (measured, 20 ft), and the loop east of Goldfield, about 300 degrees, is drawn on the map and lies on a bench. Below it the line passes the Taylor and Brunton sampler and the east side of the Independence mill, where the Sanborn sheets letter 'C. S. & C. C. D. RY. (MAIN LINE)', and ends at Second Street and Diamond Avenue. The papers have it reach Victor on 6 to 10 November 1901. Where a bench survives the piece is inferred to about 40 ft; elsewhere 160 to 200 ft. The year 1920 is a later writer's (see atlas/tools/once_electric_lines_golden_circle_victor_branch.py). At Colorado Springs a connection of 1.16 miles ran from the Short Line's yard to the Santa Fe's main track (smoothness on the lidar: not yet tested). Poor's Manual of 1902 prints it as a 'branch connection with Atchison System, 1.05 m.', and by 1907 the Short Line's passenger trains used it to reach the Santa Fe union depot. Its middle part is read from the Sanborn map of 1907 and its two ends are conjecture; each piece carries its own grade.",
+  "basis": "From the edge of Colorado Springs to Cameron the line is one continuous route of 36.26 miles, tested against the 1 m lidar mile by mile: 90 per cent of what could be tested lies on smooth ground under 4.5 per cent, and each mile carries its own grade and error (see atlas/tools/once_route_shortline.py). It is the OpenStreetMap pieces put in order, with two gaps (1.1 and 6.2 miles) followed along Gold Camp Road, which runs on the grade. Against the timetable of 26 September 1909, Duffields, Rosemont and Cameron Junction each fall 2.9 to 3.0 miles later on the route than their printed miles from Colorado Springs Yard, so the route's length agrees with the timetable to a tenth of a mile over 21 miles, and it begins about 3 miles out from the yard (that first stretch is the next route). Part of the route has no 1 m lidar and is untested. West of Cameron the pieces are as OpenStreetMap has them. Inside Colorado Springs the line is 2.82 miles from the yards south of the city centre to the start of the route above (63 per cent smooth on the 1 m lidar, weighted by length). The only map read that draws the railway here is the USGS sheet of 1909 at 1:125,000, good to about 400 ft. West of 8th Street a road on the USGS sheet of 1948 lies along that line: a long S-curve, a section-line road and diagonal now built over, and Lower Gold Camp Road, whose bench tests 80 per cent smooth. All of it is inferred. The drawn length is 2.79 miles against the 2.95 the timetable of 1909 implies; the yard itself is not located, and the branch to the Colorado City mills, which the 1909 sheet draws leaving near Colorado City Junction, is not traced (see atlas/tools/once_route_shortline_colorado_springs.py). West of Cameron the main line into Cripple Creek (by Hoosier Pass, Fairview and Poverty Gulch) is a trace of 5.28 miles from the USGS district map surveyed in 1894 and revised in 1902-1903 (Professional Paper 54, plate 1), which letters it with the railway's name. It is inferred and good to about 250 to 300 ft, except as said below (the map was first laid about 725 ft too far east-north-east; the trace was moved on 1 Dec 2026 by the measured correction): 30 per cent of it reads as a smooth grade on the 1 m lidar, because east of Poverty Gulch all of it is now inside the open-pit mine. Its length has no clean check: Poor's 1902 gives 45.82 miles from Colorado Springs to Cripple Creek and the 1909 timetable puts Cameron Junction 39.5 miles from the yard, which would make this run about 6.3 miles against roughly 4.4 to 4.6 traced; the two figures are counted from different points and the difference is not explained (see atlas/tools/once_route_district.py). The branch from Cameron to Victor and the electric lines are not traced. Other pieces west of Cameron are as OpenStreetMap has them. Redrawn on 29 November 2026 between the town and the Poverty Gulch horseshoe: the first trace there followed a second railway on the other side of the gulch, taken to be the High Line electric, and now follows the line the map letters (good to about 300 ft). Between the horseshoe and Fairview the trace is probably still on the electric line; the steam road's route there is not found and that stretch is conjecture (see atlas/tools/once_shortline_poverty_gulch_redraw.py). A camera fitted to Harlan's photograph of the Poverty Gulch trestle had pointed about 1,000 ft west-south-west of the map's crossing as first placed; the corrected crossing lies about 760 ft that way, so the two may agree (see the Poverty Gulch trestle's own notes). At Cameron the line goes round a horseshoe south-west of the town (now under mine waste; from the map alone, 150 ft), up the west side of the town, across the Midland Terminal on the level and east to meet the line from Colorado Springs (traced on 1 Dec 2026; see atlas/tools/once_shortline_cameron_loop.py). From 1 Dec 2026 the first 1.3 miles, from the edge of Cripple Creek up Poverty Gulch, over the trestle and round the horseshoe, are no longer from the map but lie on the bench found on the 1 m lidar, good to about 20 ft, with the trestle's two ends placed to 35 to 50 ft (see atlas/tools/once_mt_valuation_line_and_poverty_gulch_bench.py). The branch from Cameron to Victor is 4.27 miles traced from the USGS map of 1903, correctly placed (74 per cent of it on smooth ground on the 1 m lidar); Poor's Manual of 1902 gives 5.13 miles, and with the 0.4 mile at Cameron not traced about half a mile is unexplained. The map letters the railway beside the Midland Terminal from Pinnacle Park to Victor Pass. Near Victor Pass the trace reverses direction at a point beside the Midland Terminal: a switchback inferred from the map's sharp junction and from levels, which no written source mentions. Through Goldfield it is the bench the atlas had already tested (measured, 20 ft), and the loop east of Goldfield, about 300 degrees, is drawn on the map and lies on a bench. Below it the line passes the Taylor and Brunton sampler and the east side of the Independence mill, where the Sanborn sheets letter 'C. S. & C. C. D. RY. (MAIN LINE)', and ends at Second Street and Diamond Avenue. The papers have it reach Victor on 6 to 10 November 1901. Where a bench survives the piece is inferred to about 40 ft; elsewhere 160 to 200 ft. The year 1920 is a later writer's (see atlas/tools/once_electric_lines_golden_circle_victor_branch.py). At Colorado Springs a connection of 1.16 miles ran from the Short Line's yard to the Santa Fe's main track (smoothness on the lidar: not yet tested). Poor's Manual of 1902 prints it as a 'branch connection with Atchison System, 1.05 m.', and by 1907 the Short Line's passenger trains used it to reach the Santa Fe union depot. Its middle part is read from the Sanborn map of 1907 and its two ends are conjecture; each piece carries its own grade.",
   "sources": [
    "source:osm-railways",
    "source:wikipedia-cscc",
@@ -42793,76 +42793,140 @@
      "type": "LineString",
      "coordinates": [
       [
-       -105.119048,
-       38.730187
+       -105.119543,
+       38.731925
       ],
       [
-       -105.119262,
-       38.730215
+       -105.120266,
+       38.729757
       ],
       [
-       -105.119431,
-       38.729982
+       -105.120338,
+       38.729687
       ],
       [
-       -105.11963,
-       38.729761
+       -105.120398,
+       38.729611
       ],
       [
-       -105.119882,
-       38.729577
+       -105.120444,
+       38.729529
       ],
       [
-       -105.120141,
-       38.729399
+       -105.120508,
+       38.729454
       ],
       [
-       -105.120141,
-       38.729399
+       -105.120578,
+       38.729384
       ],
       [
-       -105.120422,
-       38.729242
+       -105.120669,
+       38.729328
       ],
       [
-       -105.120703,
-       38.729085
+       -105.120753,
+       38.729267
       ],
       [
-       -105.120984,
-       38.728928
+       -105.120843,
+       38.72921
       ],
       [
-       -105.121264,
-       38.72877
+       -105.120931,
+       38.729153
       ],
       [
-       -105.121543,
-       38.728611
+       -105.121018,
+       38.729094
       ],
       [
-       -105.121822,
-       38.728452
+       -105.121095,
+       38.729027
       ],
       [
-       -105.122097,
-       38.728288
+       -105.121178,
+       38.728964
       ],
       [
-       -105.122371,
-       38.728124
+       -105.121277,
+       38.728921
       ],
       [
-       -105.122645,
-       38.727959
+       -105.121379,
+       38.72888
       ],
       [
-       -105.122919,
-       38.727795
+       -105.121461,
+       38.728817
       ],
       [
-       -105.123185,
-       38.727623
+       -105.121538,
+       38.728751
+      ],
+      [
+       -105.121621,
+       38.728689
+      ],
+      [
+       -105.121731,
+       38.728669
+      ],
+      [
+       -105.121807,
+       38.728694
+      ],
+      [
+       -105.121732,
+       38.728638
+      ],
+      [
+       -105.121781,
+       38.72856
+      ],
+      [
+       -105.121787,
+       38.728473
+      ],
+      [
+       -105.121812,
+       38.728389
+      ],
+      [
+       -105.121892,
+       38.728324
+      ],
+      [
+       -105.121978,
+       38.728265
+      ],
+      [
+       -105.122074,
+       38.728215
+      ],
+      [
+       -105.122172,
+       38.728168
+      ],
+      [
+       -105.12227,
+       38.728121
+      ],
+      [
+       -105.12237,
+       38.728077
+      ],
+      [
+       -105.122469,
+       38.72803
+      ],
+      [
+       -105.122571,
+       38.727989
+      ],
+      [
+       -105.122677,
+       38.727953
       ],
       [
        -105.12345,
@@ -42873,8 +42937,8 @@
     "valid_from": 1901,
     "valid_to": 1920,
     "grade": "inferred",
-    "error_ft": 60,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 8 of 18 (0.31 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 2.8 per cent.",
+    "error_ft": 100,
+    "basis": "The same branch through the yard at Victor Pass and down to the wye below it, 0.40 miles: the plate of 1903 draws four tracks fanning south-west from the pass; the Short Line is taken to be the north-western, by following on from the lettered track. The line is the middle of the bundle, and the error covers its width. The ground at the summit is regraded flat. The plate draws the arc toward Goldfield leaving this bundle facing west, so a train from the pass could enter it only by backing.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -42882,313 +42946,92 @@
      "type": "LineString",
      "coordinates": [
       [
-       -105.120535,
-       38.734819
+       -105.121766,
+       38.736622
       ],
       [
-       -105.120574,
-       38.734441
+       -105.121549,
+       38.736422
       ],
       [
-       -105.12054,
-       38.734364
+       -105.121355,
+       38.736222
       ],
       [
-       -105.120515,
-       38.734279
+       -105.121185,
+       38.736008
       ],
       [
-       -105.120479,
-       38.734185
+       -105.121049,
+       38.735777
       ],
       [
-       -105.120444,
-       38.734104
+       -105.120937,
+       38.735533
       ],
       [
-       -105.120373,
-       38.734025
+       -105.120852,
+       38.735281
       ],
       [
-       -105.120334,
-       38.733942
+       -105.120773,
+       38.735023
       ],
       [
-       -105.120309,
-       38.733852
+       -105.12069,
+       38.734761
       ],
       [
-       -105.120305,
-       38.733746
+       -105.120591,
+       38.734502
       ],
       [
-       -105.120262,
-       38.733664
+       -105.120484,
+       38.734245
       ],
       [
-       -105.120243,
-       38.733575
+       -105.120376,
+       38.733987
       ],
       [
-       -105.120201,
-       38.733489
+       -105.120274,
+       38.733729
       ],
       [
-       -105.12017,
-       38.733384
+       -105.120178,
+       38.73347
       ],
       [
-       -105.12011,
-       38.733307
+       -105.120079,
+       38.733211
       ],
       [
-       -105.120112,
-       38.733319
+       -105.119985,
+       38.732951
       ],
       [
-       -105.12011,
-       38.73323
+       -105.11988,
+       38.732692
       ],
       [
-       -105.120069,
-       38.733118
+       -105.119799,
+       38.73243
       ],
       [
-       -105.120033,
-       38.733033
+       -105.119682,
+       38.732175
       ],
       [
-       -105.120002,
-       38.732948
-      ],
-      [
-       -105.119968,
-       38.732861
-      ],
-      [
-       -105.119935,
-       38.732777
-      ],
-      [
-       -105.119859,
-       38.7327
-      ],
-      [
-       -105.119824,
-       38.73261
-      ],
-      [
-       -105.119787,
-       38.732525
-      ],
-      [
-       -105.119753,
-       38.732439
-      ],
-      [
-       -105.119718,
-       38.732357
-      ],
-      [
-       -105.119697,
-       38.732321
-      ],
-      [
-       -105.119707,
-       38.732312
-      ],
-      [
-       -105.119749,
-       38.732205
-      ],
-      [
-       -105.119711,
-       38.732072
-      ],
-      [
-       -105.119612,
-       38.731993
-      ],
-      [
-       -105.11954,
-       38.731913
-      ],
-      [
-       -105.119514,
-       38.731824
-      ],
-      [
-       -105.119473,
-       38.731732
-      ],
-      [
-       -105.119449,
-       38.731636
-      ],
-      [
-       -105.119413,
-       38.731545
-      ],
-      [
-       -105.119411,
-       38.731464
-      ],
-      [
-       -105.119356,
-       38.73138
-      ],
-      [
-       -105.119283,
-       38.731315
-      ],
-      [
-       -105.119243,
-       38.731276
-      ],
-      [
-       -105.119105,
-       38.73115
-      ],
-      [
-       -105.119074,
-       38.730947
-      ],
-      [
-       -105.119066,
-       38.730843
-      ],
-      [
-       -105.119101,
-       38.730749
-      ],
-      [
-       -105.119133,
-       38.730683
-      ],
-      [
-       -105.119136,
-       38.730699
-      ],
-      [
-       -105.119127,
-       38.730696
-      ],
-      [
-       -105.119085,
-       38.730589
-      ],
-      [
-       -105.119079,
-       38.730517
-      ],
-      [
-       -105.11902,
-       38.730384
-      ],
-      [
-       -105.119048,
-       38.730187
+       -105.119543,
+       38.731925
       ]
      ]
     },
     "valid_from": 1901,
     "valid_to": 1920,
     "grade": "inferred",
-    "error_ft": 40,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 7 of 18 (0.35 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 0.8 per cent.",
-    "from_route": "routes/short-line-victor-branch.json"
-   },
-   {
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -105.121845,
-       38.736585
-      ],
-      [
-       -105.121586,
-       38.736323
-      ],
-      [
-       -105.121503,
-       38.736227
-      ],
-      [
-       -105.12141,
-       38.736132
-      ],
-      [
-       -105.121358,
-       38.736037
-      ],
-      [
-       -105.121302,
-       38.735948
-      ],
-      [
-       -105.121254,
-       38.735861
-      ],
-      [
-       -105.121203,
-       38.735771
-      ],
-      [
-       -105.121154,
-       38.735676
-      ],
-      [
-       -105.121098,
-       38.73558
-      ],
-      [
-       -105.12106,
-       38.735485
-      ],
-      [
-       -105.12097,
-       38.735428
-      ],
-      [
-       -105.120849,
-       38.735435
-      ],
-      [
-       -105.12076,
-       38.735388
-      ],
-      [
-       -105.120717,
-       38.735294
-      ],
-      [
-       -105.120678,
-       38.735199
-      ],
-      [
-       -105.120648,
-       38.735104
-      ],
-      [
-       -105.120603,
-       38.735009
-      ],
-      [
-       -105.120577,
-       38.734914
-      ],
-      [
-       -105.120535,
-       38.734819
-      ]
-     ]
-    },
-    "valid_from": 1901,
-    "valid_to": 1920,
-    "grade": "inferred",
-    "error_ft": 160,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 6 of 18 (0.15 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
+    "error_ft": 30,
+    "basis": "The same branch on the upper of two benches below Bull Cliff, 0.35 miles, to the summit of Victor Pass. On the 1 m lidar two graded benches run side by side here, 60 to 90 ft apart, the south-western 10 to 20 ft above the other; Cameron Road now runs on it. The benches are measured, to about 30 ft. That this upper one was the Short Line's is inferred: the plate of 1903 letters the south-western track 'C. S. AND C. C. D. R. R.' and the north-eastern 'MIDLAND TERMINAL', and its pair lands on the two benches with a median miss of 9 ft, where the other way round fits no better than 50 ft. Until 1 Dec 2026 the atlas drew this branch on the Midland Terminal's own bench. The two railways are 10 to 20 ft apart in height here, too little for one to bridge the other.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -43233,7 +43076,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 40,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 10 of 18 (0.10 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 5 of 13 (0.10 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -43342,7 +43185,7 @@
     "valid_to": 1920,
     "grade": "measured",
     "error_ft": 20,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 11 of 18 (0.30 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. It is the bench through Goldfield that the atlas tested and entered on 24 Nov 2026 (96 per cent smooth). The bench climbs or falls at about 3.7 per cent.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 6 of 13 (0.30 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. It is the bench through Goldfield that the atlas tested and entered on 24 Nov 2026 (96 per cent smooth). The bench climbs or falls at about 3.7 per cent.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -43539,80 +43382,7 @@
     "valid_to": 1920,
     "grade": "measured",
     "error_ft": 20,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 9 of 18 (0.55 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. It is the bench through Goldfield that the atlas tested and entered on 24 Nov 2026 (96 per cent smooth). The bench climbs or falls at about 3.8 per cent.",
-    "from_route": "routes/short-line-victor-branch.json"
-   },
-   {
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -105.123897,
-       38.737672
-      ],
-      [
-       -105.12318,
-       38.737644
-      ],
-      [
-       -105.123079,
-       38.737557
-      ],
-      [
-       -105.122962,
-       38.737468
-      ],
-      [
-       -105.122851,
-       38.73738
-      ],
-      [
-       -105.122746,
-       38.737301
-      ],
-      [
-       -105.122652,
-       38.737245
-      ],
-      [
-       -105.122549,
-       38.737162
-      ],
-      [
-       -105.122446,
-       38.737067
-      ],
-      [
-       -105.122355,
-       38.736981
-      ],
-      [
-       -105.122257,
-       38.736901
-      ],
-      [
-       -105.12215,
-       38.736816
-      ],
-      [
-       -105.122032,
-       38.736743
-      ],
-      [
-       -105.121945,
-       38.736661
-      ],
-      [
-       -105.121845,
-       38.736585
-      ]
-     ]
-    },
-    "valid_from": 1901,
-    "valid_to": 1920,
-    "grade": "inferred",
-    "error_ft": 200,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 5 of 18 (0.14 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. The ground is now pit, dump or leach pad and nothing can be tested: the map's line only.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 4 of 13 (0.55 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. It is the bench through Goldfield that the atlas tested and entered on 24 Nov 2026 (96 per cent smooth). The bench climbs or falls at about 3.8 per cent.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -43817,176 +43587,7 @@
     "valid_to": 1920,
     "grade": "measured",
     "error_ft": 20,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 12 of 18 (0.60 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. It is the bench through Goldfield that the atlas tested and entered on 24 Nov 2026 (96 per cent smooth). The bench climbs or falls at about 3.7 per cent.",
-    "from_route": "routes/short-line-victor-branch.json"
-   },
-   {
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -105.126547,
-       38.740616
-      ],
-      [
-       -105.125932,
-       38.740579
-      ],
-      [
-       -105.125893,
-       38.740533
-      ],
-      [
-       -105.125843,
-       38.740487
-      ],
-      [
-       -105.125772,
-       38.740428
-      ],
-      [
-       -105.125689,
-       38.740358
-      ],
-      [
-       -105.125658,
-       38.740249
-      ],
-      [
-       -105.125626,
-       38.740164
-      ],
-      [
-       -105.125571,
-       38.740097
-      ],
-      [
-       -105.125487,
-       38.740033
-      ],
-      [
-       -105.125418,
-       38.739952
-      ],
-      [
-       -105.125335,
-       38.739883
-      ],
-      [
-       -105.125299,
-       38.739773
-      ],
-      [
-       -105.125271,
-       38.739682
-      ],
-      [
-       -105.125222,
-       38.739623
-      ],
-      [
-       -105.12516,
-       38.739541
-      ],
-      [
-       -105.125086,
-       38.739462
-      ],
-      [
-       -105.125052,
-       38.73936
-      ],
-      [
-       -105.124996,
-       38.739274
-      ],
-      [
-       -105.124937,
-       38.739189
-      ],
-      [
-       -105.124888,
-       38.739108
-      ],
-      [
-       -105.124835,
-       38.739031
-      ],
-      [
-       -105.124804,
-       38.738925
-      ],
-      [
-       -105.124735,
-       38.738844
-      ],
-      [
-       -105.124649,
-       38.738779
-      ],
-      [
-       -105.124598,
-       38.738693
-      ],
-      [
-       -105.124575,
-       38.738598
-      ],
-      [
-       -105.12455,
-       38.738552
-      ],
-      [
-       -105.124557,
-       38.738578
-      ],
-      [
-       -105.124568,
-       38.738573
-      ],
-      [
-       -105.124529,
-       38.738419
-      ],
-      [
-       -105.124459,
-       38.73822
-      ],
-      [
-       -105.124402,
-       38.73809
-      ],
-      [
-       -105.124338,
-       38.738008
-      ],
-      [
-       -105.124244,
-       38.737934
-      ],
-      [
-       -105.124159,
-       38.737871
-      ],
-      [
-       -105.124082,
-       38.737811
-      ],
-      [
-       -105.123995,
-       38.737743
-      ],
-      [
-       -105.123897,
-       38.737672
-      ]
-     ]
-    },
-    "valid_from": 1901,
-    "valid_to": 1920,
-    "grade": "inferred",
-    "error_ft": 40,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 4 of 18 (0.27 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 0.8 per cent.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 7 of 13 (0.60 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. It is the bench through Goldfield that the atlas tested and entered on 24 Nov 2026 (96 per cent smooth). The bench climbs or falls at about 3.7 per cent.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -44087,132 +43688,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 40,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 14 of 18 (0.14 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 3.8 per cent.",
-    "from_route": "routes/short-line-victor-branch.json"
-   },
-   {
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -105.128413,
-       38.743364
-      ],
-      [
-       -105.128188,
-       38.742995
-      ],
-      [
-       -105.128133,
-       38.7429
-      ],
-      [
-       -105.128064,
-       38.742805
-      ],
-      [
-       -105.128019,
-       38.742712
-      ],
-      [
-       -105.127981,
-       38.742645
-      ],
-      [
-       -105.127907,
-       38.742558
-      ],
-      [
-       -105.127839,
-       38.742463
-      ],
-      [
-       -105.127781,
-       38.742367
-      ],
-      [
-       -105.127722,
-       38.742272
-      ],
-      [
-       -105.127657,
-       38.742177
-      ],
-      [
-       -105.127573,
-       38.742088
-      ],
-      [
-       -105.127522,
-       38.741996
-      ],
-      [
-       -105.127461,
-       38.741901
-      ],
-      [
-       -105.1274,
-       38.741806
-      ],
-      [
-       -105.127342,
-       38.741711
-      ],
-      [
-       -105.127281,
-       38.741616
-      ],
-      [
-       -105.127268,
-       38.741521
-      ],
-      [
-       -105.127189,
-       38.74145
-      ],
-      [
-       -105.127093,
-       38.741368
-      ],
-      [
-       -105.127004,
-       38.741273
-      ],
-      [
-       -105.126961,
-       38.741178
-      ],
-      [
-       -105.126922,
-       38.741083
-      ],
-      [
-       -105.126842,
-       38.740993
-      ],
-      [
-       -105.126762,
-       38.740902
-      ],
-      [
-       -105.126698,
-       38.740806
-      ],
-      [
-       -105.126631,
-       38.740711
-      ],
-      [
-       -105.126547,
-       38.740616
-      ]
-     ]
-    },
-    "valid_from": 1901,
-    "valid_to": 1920,
-    "grade": "inferred",
-    "error_ft": 160,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 3 of 18 (0.22 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 9 of 13 (0.14 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 3.8 per cent.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -44265,7 +43741,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 40,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 13 of 18 (0.12 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 8 of 13 (0.12 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -44334,96 +43810,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 160,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 15 of 18 (0.12 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
-    "from_route": "routes/short-line-victor-branch.json"
-   },
-   {
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -105.129608,
-       38.744627
-      ],
-      [
-       -105.129739,
-       38.744397
-      ],
-      [
-       -105.129637,
-       38.744358
-      ],
-      [
-       -105.129559,
-       38.744285
-      ],
-      [
-       -105.129441,
-       38.74419
-      ],
-      [
-       -105.129304,
-       38.744136
-      ],
-      [
-       -105.129256,
-       38.74412
-      ],
-      [
-       -105.129268,
-       38.744147
-      ],
-      [
-       -105.129217,
-       38.744084
-      ],
-      [
-       -105.129102,
-       38.743979
-      ],
-      [
-       -105.128997,
-       38.743923
-      ],
-      [
-       -105.128942,
-       38.743849
-      ],
-      [
-       -105.128848,
-       38.743785
-      ],
-      [
-       -105.128779,
-       38.743709
-      ],
-      [
-       -105.128712,
-       38.743637
-      ],
-      [
-       -105.128629,
-       38.743574
-      ],
-      [
-       -105.128575,
-       38.743496
-      ],
-      [
-       -105.128465,
-       38.743439
-      ],
-      [
-       -105.128413,
-       38.743364
-      ]
-     ]
-    },
-    "valid_from": 1901,
-    "valid_to": 1920,
-    "grade": "inferred",
-    "error_ft": 40,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 2 of 18 (0.12 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 0.4 per cent.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 10 of 13 (0.12 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -44435,56 +43822,212 @@
        38.745684
       ],
       [
-       -105.130752,
-       38.745617
+       -105.130769,
+       38.745549
       ],
       [
-       -105.130652,
-       38.745528
+       -105.130455,
+       38.745296
       ],
       [
-       -105.130547,
-       38.745437
+       -105.130362,
+       38.745209
       ],
       [
-       -105.130439,
-       38.745349
+       -105.130171,
+       38.745044
       ],
       [
-       -105.130324,
-       38.745263
+       -105.129986,
+       38.744881
       ],
       [
-       -105.13023,
-       38.745226
+       -105.1298,
+       38.74472
       ],
       [
-       -105.130213,
-       38.745159
+       -105.129642,
+       38.744539
       ],
       [
-       -105.130125,
-       38.74507
+       -105.129469,
+       38.744369
       ],
       [
-       -105.130028,
-       38.744987
+       -105.129296,
+       38.744191
       ],
       [
-       -105.129916,
-       38.744892
+       -105.129128,
+       38.744009
       ],
       [
-       -105.129804,
-       38.744802
+       -105.128964,
+       38.743825
       ],
       [
-       -105.129694,
-       38.744717
+       -105.128805,
+       38.743635
       ],
       [
-       -105.129608,
-       38.744627
+       -105.128658,
+       38.743456
+      ],
+      [
+       -105.128518,
+       38.743273
+      ],
+      [
+       -105.128381,
+       38.74309
+      ],
+      [
+       -105.128248,
+       38.742903
+      ],
+      [
+       -105.128122,
+       38.742719
+      ],
+      [
+       -105.127986,
+       38.742519
+      ],
+      [
+       -105.127854,
+       38.742322
+      ],
+      [
+       -105.127724,
+       38.742122
+      ],
+      [
+       -105.127558,
+       38.741938
+      ],
+      [
+       -105.127395,
+       38.741697
+      ],
+      [
+       -105.127227,
+       38.74145
+      ],
+      [
+       -105.127062,
+       38.741203
+      ],
+      [
+       -105.126891,
+       38.740957
+      ],
+      [
+       -105.126751,
+       38.740691
+      ],
+      [
+       -105.126599,
+       38.740484
+      ],
+      [
+       -105.126443,
+       38.740291
+      ],
+      [
+       -105.126264,
+       38.740103
+      ],
+      [
+       -105.126079,
+       38.739923
+      ],
+      [
+       -105.125878,
+       38.739756
+      ],
+      [
+       -105.125683,
+       38.739589
+      ],
+      [
+       -105.125483,
+       38.739417
+      ],
+      [
+       -105.125282,
+       38.739262
+      ],
+      [
+       -105.125076,
+       38.739109
+      ],
+      [
+       -105.124869,
+       38.738946
+      ],
+      [
+       -105.124655,
+       38.738798
+      ],
+      [
+       -105.12441,
+       38.738684
+      ],
+      [
+       -105.124202,
+       38.738524
+      ],
+      [
+       -105.124003,
+       38.738367
+      ],
+      [
+       -105.123801,
+       38.738216
+      ],
+      [
+       -105.123599,
+       38.738061
+      ],
+      [
+       -105.123431,
+       38.737876
+      ],
+      [
+       -105.123225,
+       38.73772
+      ],
+      [
+       -105.123021,
+       38.737563
+      ],
+      [
+       -105.122822,
+       38.737411
+      ],
+      [
+       -105.122578,
+       38.737283
+      ],
+      [
+       -105.12237,
+       38.73712
+      ],
+      [
+       -105.122174,
+       38.736969
+      ],
+      [
+       -105.122057,
+       38.736896
+      ],
+      [
+       -105.12182,
+       38.736638
+      ],
+      [
+       -105.121766,
+       38.736622
       ]
      ]
     },
@@ -44492,7 +44035,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 200,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 1 of 18 (0.10 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. The ground is now pit, dump or leach pad and nothing can be tested: the map's line only.",
+    "basis": "The Short Line's branch from Cameron to Victor, from Pinnacle Park to the foot of the mine dumps, 0.80 miles: the south-western of two tracks that the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed draws side by side, 40 to 80 ft apart, and letters 'C. S. AND C. C. D. R. R.' (the other it letters 'MIDLAND TERMINAL'). Traced from the plate by a research helper on 1 Dec 2026 and moved 26 ft east and 7 ft south, the shift that lays the same pair on two surviving benches further south. The ground here is dump and leach pad and nothing can be tested: the map's line only. Until this date two stretches of it were drawn on what were taken for surviving benches; they are mine-dump terraces, 115 to 150 ft above any grade the railway could have had.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -44585,7 +44128,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 40,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 16 of 18 (0.14 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 1.9 per cent.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 11 of 13 (0.14 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 1.9 per cent.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -44698,7 +44241,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 160,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 17 of 18 (0.17 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 12 of 13 (0.17 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. No clear bench survives (the ground is plain, built over or regraded): the map's line only.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -44995,7 +44538,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 40,
-    "basis": "The Short Line's branch from Cameron to Victor, piece 18 of 18 (0.48 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 0.3 per cent.",
+    "basis": "The Short Line's branch from Cameron to Victor, piece 13 of 13 (0.48 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. The bench is real; that it is this railway's rests on the map. The bench climbs or falls at about 0.3 per cent.",
     "from_route": "routes/short-line-victor-branch.json"
    }
   ],
