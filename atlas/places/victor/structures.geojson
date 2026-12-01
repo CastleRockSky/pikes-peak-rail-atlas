@@ -1043,10 +1043,10 @@
    "properties": {
     "id": "structure:victor:baptist-church",
     "name": "First Baptist Church",
-    "valid_from": 1900,
+    "valid_from": 1908,
     "grade": "measured",
     "error_ft": 15,
-    "basis": "The brick Baptist church at the north-west corner of 4th Street and Portland Avenue, drawn in 1908 and 1919 and still standing. In August 1900 the map shows only its foundation, lettered 'to be brick', so the date of 1898 given by later writers belongs to something earlier. As the Sanborn sheets letter it: August 1900 (sheet 4) 'Foundation for Bap't Church to be brick', foundation, to be brick, - storey(s); December 1908 (sheet 4) 'BAPTIST CHURCH / HEAT: STOVES / LIGHTS: ELEC. / 20' TO EAVES', brick; August 1919 (sheet 4) 'BAPTIST CHURCH / HEAT: STOVES / LIGHTS: ELEC. / 20' TO EAVES', brick. Position: the outline is that of the building standing today (present building outline, OpenStreetMap way 95167643, checked by a research helper on the NAIP air photograph of 13 Sept 2019 and matched by lot and block), taken as the same building because it stands on the same lots; it is not traced from the sheets. Built: after Aug 1900 (foundation only on the 1900 sheet) and by Dec 1908 (evidence: Sanborn 1900, 1908); 1898 (given by the Woods brothers) (secondary, a later writer: Victor Downtown Historic District nomination, Norgren 1984, listed 1985). Not looked for on the sheet(s) of Dec 1896; nothing follows from its absence there.",
+    "basis": "The brick Baptist church at the north-west corner of 4th Street and Portland Avenue, drawn in 1908 and 1919 and still standing. In August 1900 the map shows only its foundation, lettered 'to be brick', so the date of 1898 given by later writers belongs to something earlier. As the Sanborn sheets letter it: August 1900 (sheet 4) 'Foundation for Bap't Church to be brick', foundation, to be brick, - storey(s); December 1908 (sheet 4) 'BAPTIST CHURCH / HEAT: STOVES / LIGHTS: ELEC. / 20' TO EAVES', brick; August 1919 (sheet 4) 'BAPTIST CHURCH / HEAT: STOVES / LIGHTS: ELEC. / 20' TO EAVES', brick. Position: the outline is that of the building standing today (present building outline, OpenStreetMap way 95167643, checked by a research helper on the NAIP air photograph of 13 Sept 2019 and matched by lot and block), taken as the same building because it stands on the same lots; it is not traced from the sheets. Built: after Aug 1900 (foundation only on the 1900 sheet) and by Dec 1908 (evidence: Sanborn 1900, 1908); 1898 (given by the Woods brothers) (secondary, a later writer: Victor Downtown Historic District nomination, Norgren 1984, listed 1985). Not looked for on the sheet(s) of Dec 1896; nothing follows from its absence there. Start year changed on 1 Dec 2026 from 1900 to 1908: evidence: Aug 1900 sheet 4 draws only 'FOUNDATION FOR BAP'T CHURCH TO BE BRICK'. The building is first drawn in 1908. '1898' (a later account) is for the gift or the earlier frame church.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026",
@@ -1290,10 +1290,10 @@
    "properties": {
     "id": "structure:victor:bascom-building",
     "name": "Bascom Building",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "grade": "measured",
     "error_ft": 15,
-    "basis": "A two-storey brick store on the south side of Victor Avenue, a barber's on the 1908 map. It still stands; a later writer dates it to 1900. As the Sanborn sheets letter it: December 1908 (sheet ?) 'Barber', brick, 2 storey(s). Position: the outline is that of the building standing today (present building outline, OpenStreetMap way 350220161, checked by a research helper on the NAIP air photograph of 13 Sept 2019 and matched by lot and block), taken as the same building because it stands on the same lots; it is not traced from the sheets. Built: 1900 (secondary, a later writer: Victor Downtown Historic District nomination, Norgren 1984, listed 1985). On the Aug 1919 sheet (sheet 5) at this site: brick building at 100 S. 4th, three storeys and basement, with one-storey offices at 102 and 102 1/2, lettered '3B.', 'B&S.', '38'', 'Office', 'Office'.",
+    "basis": "A two-storey brick store on the south side of Victor Avenue, a barber's on the 1908 map. It still stands; a later writer dates it to 1900. As the Sanborn sheets letter it: December 1908 (sheet ?) 'Barber', brick, 2 storey(s). Position: the outline is that of the building standing today (present building outline, OpenStreetMap way 350220161, checked by a research helper on the NAIP air photograph of 13 Sept 2019 and matched by lot and block), taken as the same building because it stands on the same lots; it is not traced from the sheets. Built: 1900 (secondary, a later writer: Victor Downtown Historic District nomination, Norgren 1984, listed 1985). On the Aug 1919 sheet (sheet 5) at this site: brick building at 100 S. 4th, three storeys and basement, with one-storey offices at 102 and 102 1/2, lettered '3B.', 'B&S.', '38'', 'Office', 'Office'. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 5 draws a one-storey brick unit 'Conf.' on this front, shallower than the 1908 'Barber' unit (extended at the rear by 1908); 1896: frame. inferred after the fire. '1900' (a later account) agrees.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026",
@@ -1411,10 +1411,10 @@
    "properties": {
     "id": "structure:victor:boston-building",
     "name": "Boston Building (Emergency Hospital in 1908)",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "grade": "measured",
     "error_ft": 15,
-    "basis": "A two-storey brick block at the south-west corner of 4th Street and Victor Avenue, with the Emergency Hospital upstairs in 1908 and a hardware store by 1919. It still stands. As the Sanborn sheets letter it: December 1908 (sheet 4) 'EMERGENCY HOSPITAL 2D / HEAT: STOVES. LIGHTS: ELEC. / GRO. / HARDWARE & FURNITURE', brick, 2 storey(s); August 1919 (sheet 4) 'HARDW. / HARDWARE & FURNITURE / 180 GAL. GASOL. TANK UNDER GROUND', brick, 2 storey(s). Position: the outline is that of the building standing today (present building outline, OpenStreetMap way 349959557, checked by a research helper on the NAIP air photograph of 13 Sept 2019 and matched by lot and block), taken as the same building because it stands on the same lots; it is not traced from the sheets. Built: 1900 (secondary, a later writer: Victor Downtown Historic District nomination, Norgren 1984, listed 1985). Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there.",
+    "basis": "A two-storey brick block at the south-west corner of 4th Street and Victor Avenue, with the Emergency Hospital upstairs in 1908 and a hardware store by 1919. It still stands. As the Sanborn sheets letter it: December 1908 (sheet 4) 'EMERGENCY HOSPITAL 2D / HEAT: STOVES. LIGHTS: ELEC. / GRO. / HARDWARE & FURNITURE', brick, 2 storey(s); August 1919 (sheet 4) 'HARDW. / HARDWARE & FURNITURE / 180 GAL. GASOL. TANK UNDER GROUND', brick, 2 storey(s). Position: the outline is that of the building standing today (present building outline, OpenStreetMap way 349959557, checked by a research helper on the NAIP air photograph of 13 Sept 2019 and matched by lot and block), taken as the same building because it stands on the same lots; it is not traced from the sheets. Built: 1900 (secondary, a later writer: Victor Downtown Historic District nomination, Norgren 1984, listed 1985). Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 4 draws a brick building on the same outline at No. 400 ('Gen'l S.', 'Off. 2d'); 1896: frame 'W. Ho.', 'Gro.'. inferred after the fire. '1900' (a later account) agrees.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026",
@@ -1758,10 +1758,10 @@
     "id": "structure:victor:bumstead-grocery-warehouse",
     "name": "A. B. Bumstead's grocery warehouse (1896)",
     "valid_from": 1896,
-    "valid_to": 1900,
+    "valid_to": 1908,
     "grade": "measured",
     "error_ft": 8,
-    "basis": "An iron-clad wholesale grocery warehouse on Diamond Avenue in block 8, drawn in 1896. Papers list A. B. Bumstead among the losers in the fire of 1899. As the Sanborn sheets letter it: December 1896 (sheet 3) 'A. B. Bumstead's Gro. W. Ho.', frame, iron clad, 1 storey(s). Position: the outline traced off the Sanborn sheet of Dec 1896 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 4.3 ft RMS); about 44 by 27 ft as scaled. Gone or changed: between Dec 1896 and Aug 1900: drawn on the Dec 1896 sheet, not on the Aug 1900 sheet (evidence: Sanborn Dec 1896 and Aug 1900); the fire of 21 Aug 1899 is the likely cause (inferred: a research helper burned-area comparison; papers read by a research helper); A. B. Bumstead $20,000 in the AP loss list (evidence: read by a research helper). Standing today: no.",
+    "basis": "An iron-clad wholesale grocery warehouse on Diamond Avenue in block 8, drawn in 1896. Papers list A. B. Bumstead among the losers in the fire of 1899. As the Sanborn sheets letter it: December 1896 (sheet 3) 'A. B. Bumstead's Gro. W. Ho.', frame, iron clad, 1 storey(s). Position: the outline traced off the Sanborn sheet of Dec 1896 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 4.3 ft RMS); about 44 by 27 ft as scaled. Gone or changed: between Dec 1896 and Aug 1900: drawn on the Dec 1896 sheet, not on the Aug 1900 sheet (evidence: Sanborn Dec 1896 and Aug 1900); the fire of 21 Aug 1899 is the likely cause (inferred: a research helper burned-area comparison; papers read by a research helper); A. B. Bumstead $20,000 in the AP loss list (evidence: read by a research helper). Standing today: no. End year changed on 1 Dec 2026 from 1900 to 1908: evidence: the same iron-clad unit is drawn in Aug 1900 (as 'VICTOR HARDW. CO.', old No. 208), 4 ft from the atlas outline; gone (another plan) in Dec 1908.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -2224,10 +2224,10 @@
    "properties": {
     "id": "structure:victor:christian-science-117-s-4th",
     "name": "First Church of Christ Scientist, 117 S. 4th St.",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "grade": "measured",
     "error_ft": 15,
-    "basis": "A two-storey brick building on South 4th Street, a saloon in 1908 and the First Church of Christ Scientist on the 1919 map. Nothing stands on its lots in the 2019 air photograph; a later writer says it was pulled down in 2000. As the Sanborn sheets letter it: December 1908 (sheet 4) 'SAL.', brick, 2 storey(s); August 1919 (sheet 4) '1ST CHURCH OF CHRIST SCIENTISTS / HEAT: STOVES. LIGHTS: ELEC.', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 4) by a research helper, the sheet put on the ground by the present street corners (fit 9.1 ft RMS); about 126 by 25 ft as scaled. Gone or changed: demolished Nov 2000 (secondary, a later writer: Victor Heritage Society); lots open ground in 2019 (inferred: NAIP 2019 and lidar). Standing today: no.",
+    "basis": "A two-storey brick building on South 4th Street, a saloon in 1908 and the First Church of Christ Scientist on the 1919 map. Nothing stands on its lots in the 2019 air photograph; a later writer says it was pulled down in 2000. As the Sanborn sheets letter it: December 1908 (sheet 4) 'SAL.', brick, 2 storey(s); August 1919 (sheet 4) '1ST CHURCH OF CHRIST SCIENTISTS / HEAT: STOVES. LIGHTS: ELEC.', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 4) by a research helper, the sheet put on the ground by the present street corners (fit 9.1 ft RMS); about 126 by 25 ft as scaled. Gone or changed: demolished Nov 2000 (secondary, a later writer: Victor Heritage Society); lots open ground in 2019 (inferred: NAIP 2019 and lidar). Standing today: no. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 4 draws a brick building of the same outline ('Bowling Alley', 'Lodging 2d', 'Sal.', 8 sky lights); 1896: a frame stable, bar and lodgings of another plan. inferred after the fire (4th St. front of block 20). The 1908-1919 widening is later.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026",
@@ -2284,10 +2284,10 @@
    "properties": {
     "id": "structure:victor:christian-science-1908",
     "name": "Christian Science Church (1908)",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "grade": "measured",
     "error_ft": 13,
-    "basis": "A Christian Science church in part of a two-storey brick building at the north-east corner of 4th Street and Portland Avenue in 1908; by 1919 the building is vacant and the church has moved across 4th Street. As the Sanborn sheets letter it: December 1908 (sheet 5) 'CHRISTIAN SCIENCE CHURCH / HEAT: STOVES. LIGHTS: ELEC. (in a building lettered VACANT 1ST, RMS 2D, BUGGY STORAGE)', brick, 2 storey(s); August 1919 (sheet 5) 'VACANT 1ST / VACANT / VAC.', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 5) by a research helper, the sheet put on the ground by the present street corners (fit 7.7 ft RMS); about 51 by 24 ft as scaled. Standing today: not checked. Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there.",
+    "basis": "A Christian Science church in part of a two-storey brick building at the north-east corner of 4th Street and Portland Avenue in 1908; by 1919 the building is vacant and the church has moved across 4th Street. As the Sanborn sheets letter it: December 1908 (sheet 5) 'CHRISTIAN SCIENCE CHURCH / HEAT: STOVES. LIGHTS: ELEC. (in a building lettered VACANT 1ST, RMS 2D, BUGGY STORAGE)', brick, 2 storey(s); August 1919 (sheet 5) 'VACANT 1ST / VACANT / VAC.', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 5) by a research helper, the sheet put on the ground by the present street corners (fit 7.7 ft RMS); about 51 by 24 ft as scaled. Standing today: not checked. Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 5 letters 'Church Rm.' in a building of the same outline; 1896: a small frame cabin. Built Dec 1896 - Aug 1900.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -2596,10 +2596,10 @@
    "properties": {
     "id": "structure:victor:colorado-telephone-exchange",
     "name": "Colorado Telephone Co. office and exchange",
-    "valid_from": 1900,
+    "valid_from": 1908,
     "grade": "measured",
     "error_ft": 12,
-    "basis": "A two-storey brick building lettered 'Colo. Telephone Co. Office & Exchange' on North 4th Street in 1908 and 1919. In August 1900 the lot held only a small frame shop. As the Sanborn sheets letter it: August 1900 (sheet ?) 'Vac. (small frame building on the lot)', frame, 1 storey(s); December 1908 (sheet 3) 'COLO. TELEPHONE CO. OFFICE & EXCHANGE', brick, 2 storey(s); August 1919 (sheet 3) 'COLO. TELEPHONE CO. OFFICE & EXCHANGE', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 6.3 ft RMS); about 98 by 26 ft as scaled. Built: between Aug 1900 and Dec 1908 (evidence: Sanborn 1900 and 1908 sheet 3, read by a research helper). Standing today: not checked. Not looked for on the sheet(s) of Dec 1896; nothing follows from its absence there.",
+    "basis": "A two-storey brick building lettered 'Colo. Telephone Co. Office & Exchange' on North 4th Street in 1908 and 1919. In August 1900 the lot held only a small frame shop. As the Sanborn sheets letter it: August 1900 (sheet ?) 'Vac. (small frame building on the lot)', frame, 1 storey(s); December 1908 (sheet 3) 'COLO. TELEPHONE CO. OFFICE & EXCHANGE', brick, 2 storey(s); August 1919 (sheet 3) 'COLO. TELEPHONE CO. OFFICE & EXCHANGE', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 6.3 ft RMS); about 98 by 26 ft as scaled. Built: between Aug 1900 and Dec 1908 (evidence: Sanborn 1900 and 1908 sheet 3, read by a research helper). Standing today: not checked. Not looked for on the sheet(s) of Dec 1896; nothing follows from its absence there. Start year changed on 1 Dec 2026 from 1900 to 1908: evidence: the outline in the atlas is the brick exchange of 1908-1919 (99 x 25 ft); in Aug 1900 only a small frame 'Vac.' (33 x 13 ft) stood at No. 114. Either change valid_from to 1908 or split the record.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -2655,11 +2655,11 @@
    "properties": {
     "id": "structure:victor:coors-beer-vault",
     "name": "Coors beer vault",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "valid_to": 1919,
     "grade": "measured",
     "error_ft": 10,
-    "basis": "A small frame building lettered 'Coors Beer Vault' on the north side of Granite Avenue near 4th Street, on the 1908 map only. As the Sanborn sheets letter it: December 1908 (sheet 3) 'COORS BEER VAULT', frame, 1 storey(s). Position: the outline traced off the Sanborn sheet of Dec 1908 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 7.0 ft RMS); about 30 by 16 ft as scaled. Gone or changed: between Dec 1908 and Aug 1919: drawn on the Dec 1908 sheet, not on the Aug 1919 sheet (evidence: Sanborn Dec 1908 and Aug 1919). Standing today: no.",
+    "basis": "A small frame building lettered 'Coors Beer Vault' on the north side of Granite Avenue near 4th Street, on the 1908 map only. As the Sanborn sheets letter it: December 1908 (sheet 3) 'COORS BEER VAULT', frame, 1 storey(s). Position: the outline traced off the Sanborn sheet of Dec 1908 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 7.0 ft RMS); about 30 by 16 ft as scaled. Gone or changed: between Dec 1908 and Aug 1919: drawn on the Dec 1908 sheet, not on the Aug 1919 sheet (evidence: Sanborn Dec 1908 and Aug 1919). Standing today: no. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 3 draws a 'BEER W. HO.' of the same outline and place; 1896: empty. inferred: the same building.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -3075,10 +3075,10 @@
    "properties": {
     "id": "structure:victor:elks-hall-410-victor",
     "name": "Elks hall, 410-412 Victor Av. (Donnelly Block?)",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "grade": "measured",
     "error_ft": 15,
-    "basis": "A two-storey brick building on the south side of Victor Avenue with the Elks' hall and club rooms upstairs over a hardware store and saloon in 1908; in 1919 the upper floor is vacant. As the Sanborn sheets letter it: December 1908 (sheet 4) 'B.P.O.E. HALL & CLUB ROOMS 2D / HARDW. 1ST / SAL. 1ST / TIN SHOP', brick, 2 storey(s); August 1919 (sheet 4) 'HARDW. 1ST / VACANT 2 / TIN SHOP', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 4) by a research helper, the sheet put on the ground by the present street corners (fit 9.1 ft RMS); about 119 by 51 ft as scaled. Standing today: not checked. Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there.",
+    "basis": "A two-storey brick building on the south side of Victor Avenue with the Elks' hall and club rooms upstairs over a hardware store and saloon in 1908; in 1919 the upper floor is vacant. As the Sanborn sheets letter it: December 1908 (sheet 4) 'B.P.O.E. HALL & CLUB ROOMS 2D / HARDW. 1ST / SAL. 1ST / TIN SHOP', brick, 2 storey(s); August 1919 (sheet 4) 'HARDW. 1ST / VACANT 2 / TIN SHOP', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 4) by a research helper, the sheet put on the ground by the present street corners (fit 9.1 ft RMS); about 119 by 51 ft as scaled. Standing today: not checked. Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 4 draws a brick building of the same long outline ('Lodge 2d', 'Hardware', 'Store 1st', 'Tin Shop Bst.'); 1896: iron-clad and frame shops of another plan. Built Dec 1896 - Aug 1900.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -3300,10 +3300,10 @@
    "properties": {
     "id": "structure:victor:express-office-125-n-3rd",
     "name": "Express office, 125 N. 3rd St.",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "grade": "measured",
     "error_ft": 12,
-    "basis": "A two-storey brick building on the east front of North 3rd Street lettered 'Express Office' in 1908 and vacant in 1919. As the Sanborn sheets letter it: December 1908 (sheet 3) 'EXPRESS OFFICE', brick, 2 storey(s); August 1919 (sheet 3) 'VAC.', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 6.3 ft RMS); about 71 by 26 ft as scaled. Standing today: not checked. Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there.",
+    "basis": "A two-storey brick building on the east front of North 3rd Street lettered 'Express Office' in 1908 and vacant in 1919. As the Sanborn sheets letter it: December 1908 (sheet 3) 'EXPRESS OFFICE', brick, 2 storey(s); August 1919 (sheet 3) 'VAC.', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 6.3 ft RMS); about 71 by 26 ft as scaled. Standing today: not checked. Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 3 draws a two-storey brick building of the same outline at No. 125 ('B.&S. & Ladies D.S.'); 1896: frame. inferred after the fire (block 12).",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -4977,11 +4977,11 @@
    "properties": {
     "id": "structure:victor:imperial-beer-vault",
     "name": "Imperial beer vault",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "valid_to": 1919,
     "grade": "measured",
     "error_ft": 10,
-    "basis": "A small frame building lettered 'Imperial Beer Vault' on North 3rd Street by the railway tracks, on the 1908 map only. As the Sanborn sheets letter it: December 1908 (sheet 3) 'IMPERIAL BEER VAULT', frame, 1 storey(s). Position: the outline traced off the Sanborn sheet of Dec 1908 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 7.0 ft RMS); about 26 by 17 ft as scaled. Gone or changed: between Dec 1908 and Aug 1919: drawn on the Dec 1908 sheet, not on the Aug 1919 sheet (evidence: Sanborn Dec 1908 and Aug 1919). Standing today: no.",
+    "basis": "A small frame building lettered 'Imperial Beer Vault' on North 3rd Street by the railway tracks, on the 1908 map only. As the Sanborn sheets letter it: December 1908 (sheet 3) 'IMPERIAL BEER VAULT', frame, 1 storey(s). Position: the outline traced off the Sanborn sheet of Dec 1908 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 7.0 ft RMS); about 26 by 17 ft as scaled. Gone or changed: between Dec 1908 and Aug 1919: drawn on the Dec 1908 sheet, not on the Aug 1919 sheet (evidence: Sanborn Dec 1908 and Aug 1919). Standing today: no. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 3 draws an iron-clad 'Beer W. Ho.' of the same outline; 1896: empty. inferred: the same building.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -6192,10 +6192,10 @@
    "properties": {
     "id": "structure:victor:myers-house",
     "name": "Myers House",
-    "valid_from": 1900,
+    "valid_from": 1896,
     "grade": "measured",
     "error_ft": 17,
-    "basis": "A two-storey frame boarding house on Granite Avenue in block 5, drawn in 1900. As the Sanborn sheets letter it: August 1900 (sheet 2) 'Myers Ho.', frame, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1900 (sheet 2) by a research helper, the sheet put on the ground by the present street corners (fit 13.6 ft RMS); about 62 by 24 ft as scaled. Standing today: not checked. On the Dec 1908 sheet (sheet 2) at this site: a two-storey frame boarding house at 506 (old 508), same lot and plan; Aug 1919 sheet 2 the same, lettered 1908: '(508) 506', '2', 'Boarding'; 1919: '506', '2', 'Boarding'.",
+    "basis": "A two-storey frame boarding house on Granite Avenue in block 5, drawn in 1900. As the Sanborn sheets letter it: August 1900 (sheet 2) 'Myers Ho.', frame, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1900 (sheet 2) by a research helper, the sheet put on the ground by the present street corners (fit 13.6 ft RMS); about 62 by 24 ft as scaled. Standing today: not checked. On the Dec 1908 sheet (sheet 2) at this site: a two-storey frame boarding house at 506 (old 508), same lot and plan; Aug 1919 sheet 2 the same, lettered 1908: '(508) 506', '2', 'Boarding'; 1919: '506', '2', 'Boarding'. Start year changed on 1 Dec 2026 from 1900 to 1896: evidence: Dec 1896 sheet 2 draws a frame building of the same plan (two storeys with a one-storey rear) at No. 509 (old numbering), where the 1900 sheet letters 'MYERS HO.' 'Board'g' at 508 (509). inferred: the same building.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -6251,10 +6251,10 @@
    "properties": {
     "id": "structure:victor:nevada-house",
     "name": "Nevada House",
-    "valid_from": 1900,
+    "valid_from": 1896,
     "grade": "measured",
     "error_ft": 8,
-    "basis": "A frame lodging house on the north side of Granite Avenue in block A, lettered on the 1900 sheet and, by a research helper's note, on the 1896 one. As the Sanborn sheets letter it: August 1900 (sheet 3) 'Nevada Ho.', frame, - storey(s). Position: the outline traced off the Sanborn sheet of Aug 1900 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 4.3 ft RMS); about 32 by 28 ft as scaled. Standing today: not checked. On the Dec 1908 sheet (sheet 3) at this site: a two-storey frame dwelling with a dashed one-storey west part at 311 (old 309), on the Nevada House's site; 1919 the same, lettered 1908: '311 (309)', '2', 'D.'; 1919: '311', '2', 'D.'.",
+    "basis": "A frame lodging house on the north side of Granite Avenue in block A, lettered on the 1900 sheet and, by a research helper's note, on the 1896 one. As the Sanborn sheets letter it: August 1900 (sheet 3) 'Nevada Ho.', frame, - storey(s). Position: the outline traced off the Sanborn sheet of Aug 1900 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 4.3 ft RMS); about 32 by 28 ft as scaled. Standing today: not checked. On the Dec 1908 sheet (sheet 3) at this site: a two-storey frame dwelling with a dashed one-storey west part at 311 (old 309), on the Nevada House's site; 1919 the same, lettered 1908: '311 (309)', '2', 'D.'; 1919: '311', '2', 'D.'. Start year changed on 1 Dec 2026 from 1900 to 1896: evidence: Dec 1896 sheet 3 letters 'Lodging' and 'NEVADA HO.' on the same outline. The same building drawn and named in 1896.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -8884,10 +8884,10 @@
    "properties": {
     "id": "structure:victor:teller-house",
     "name": "Teller House boarding house",
-    "valid_from": 1900,
+    "valid_from": 1896,
     "grade": "measured",
     "error_ft": 17,
-    "basis": "A two-storey frame boarding house at 5th Street and Granite Avenue in block 5, drawn in 1900. As the Sanborn sheets letter it: August 1900 (sheet 2) 'Teller Ho. Board'g', frame, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1900 (sheet 2) by a research helper, the sheet put on the ground by the present street corners (fit 13.6 ft RMS); about 39 by 39 ft as scaled. Standing today: not checked. On the Dec 1908 sheet (sheet 2) at this site: a two-storey frame T-shaped house at 500, same plan; 1919 the same, lettered 1908: 'Vacant', '2'; 1919: 'Vacant', '2'.",
+    "basis": "A two-storey frame boarding house at 5th Street and Granite Avenue in block 5, drawn in 1900. As the Sanborn sheets letter it: August 1900 (sheet 2) 'Teller Ho. Board'g', frame, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1900 (sheet 2) by a research helper, the sheet put on the ground by the present street corners (fit 13.6 ft RMS); about 39 by 39 ft as scaled. Standing today: not checked. On the Dec 1908 sheet (sheet 2) at this site: a two-storey frame T-shaped house at 500, same plan; 1919 the same, lettered 1908: 'Vacant', '2'; 1919: 'Vacant', '2'. Start year changed on 1 Dec 2026 from 1900 to 1896: evidence: Dec 1896 sheet 2 draws a frame 'Board'g', 2, of the same plan at the corner where the 1900 sheet letters 'TELLER HO.' inferred: the same building.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -9309,10 +9309,10 @@
    "properties": {
     "id": "structure:victor:trading-transfer-yard",
     "name": "Colorado Trading & Transfer Co. office and coal house",
-    "valid_from": 1908,
+    "valid_from": 1900,
     "grade": "measured",
     "error_ft": 12,
-    "basis": "The Colorado Trading & Transfer Co.'s office, coal house and platform scales at the north-east corner of 3rd Street and Diamond Avenue, drawn in 1908 and 1919, when a long new coal house was added to the east. As the Sanborn sheets letter it: December 1908 (sheet 3) 'THE COLORADO TRADING & TRANSFER CO. / OFFICE / COAL HO. / HAY W. HO. (IRON CLAD) / PLATFORM / SCALES', frame and iron clad, 1 storey(s); August 1919 (sheet 3) 'THE COLORADO TRADING & TRANSFER CO. / OFF. / HARDW. W. HO. / COAL HO. / COAL HO.', frame and iron clad, 1 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 6.3 ft RMS); about 68 by 40 ft as scaled. Standing today: not checked. Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there.",
+    "basis": "The Colorado Trading & Transfer Co.'s office, coal house and platform scales at the north-east corner of 3rd Street and Diamond Avenue, drawn in 1908 and 1919, when a long new coal house was added to the east. As the Sanborn sheets letter it: December 1908 (sheet 3) 'THE COLORADO TRADING & TRANSFER CO. / OFFICE / COAL HO. / HAY W. HO. (IRON CLAD) / PLATFORM / SCALES', frame and iron clad, 1 storey(s); August 1919 (sheet 3) 'THE COLORADO TRADING & TRANSFER CO. / OFF. / HARDW. W. HO. / COAL HO. / COAL HO.', frame and iron clad, 1 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 6.3 ft RMS); about 68 by 40 ft as scaled. Standing today: not checked. Not looked for on the sheet(s) of Dec 1896, Aug 1900; nothing follows from its absence there. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 3 draws the same row (brick two-storey office at the west, 'Hay & Grain', iron-clad warehouse) on the same outline; 1896: cabins and small frame buildings. Built Dec 1896 - Aug 1900.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -9377,10 +9377,10 @@
     "id": "structure:victor:victor-hardware-1896",
     "name": "Victor Hardware Co. warehouse (1896)",
     "valid_from": 1896,
-    "valid_to": 1900,
+    "valid_to": 1908,
     "grade": "measured",
     "error_ft": 8,
-    "basis": "An iron-clad hardware warehouse and office on Diamond Avenue in block 8, drawn in 1896. As the Sanborn sheets letter it: December 1896 (sheet 3) 'Victor Hardw. Co. / Off. (Corr. Ir. Clad)', frame, iron clad, 1 storey(s). Position: the outline traced off the Sanborn sheet of Dec 1896 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 4.3 ft RMS); about 61 by 46 ft as scaled. Gone or changed: between Dec 1896 and Aug 1900: drawn on the Dec 1896 sheet, not on the Aug 1900 sheet (evidence: Sanborn Dec 1896 and Aug 1900); the fire of 21 Aug 1899 is the likely cause (inferred: a research helper burned-area comparison; papers read by a research helper); Tompkins Hardware and Bumstead listed among fire losses (evidence: AP loss list, read by a research helper). Standing today: no.",
+    "basis": "An iron-clad hardware warehouse and office on Diamond Avenue in block 8, drawn in 1896. As the Sanborn sheets letter it: December 1896 (sheet 3) 'Victor Hardw. Co. / Off. (Corr. Ir. Clad)', frame, iron clad, 1 storey(s). Position: the outline traced off the Sanborn sheet of Dec 1896 (sheet 3) by a research helper, the sheet put on the ground by the present street corners (fit 4.3 ft RMS); about 61 by 46 ft as scaled. Gone or changed: between Dec 1896 and Aug 1900: drawn on the Dec 1896 sheet, not on the Aug 1900 sheet (evidence: Sanborn Dec 1896 and Aug 1900); the fire of 21 Aug 1899 is the likely cause (inferred: a research helper burned-area comparison; papers read by a research helper); Tompkins Hardware and Bumstead listed among fire losses (evidence: AP loss list, read by a research helper). Standing today: no. End year changed on 1 Dec 2026 from 1900 to 1908: evidence: the same unit is drawn in Aug 1900 as 'TOMKIN'S HARDW. CO.' (old No. 206), 19 ft from the atlas outline; replaced by Dec 1908.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
@@ -12555,6 +12555,988 @@
     "material": "timber",
     "use": "railway trestle",
     "observed": 1903
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1413161,
+       38.7094743
+      ],
+      [
+       -105.1409373,
+       38.7094239
+      ],
+      [
+       -105.1409516,
+       38.7093578
+      ],
+      [
+       -105.1413304,
+       38.7094083
+      ],
+      [
+       -105.1413161,
+       38.7094743
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:bottling-works",
+    "name": "Bottling works building, 120 S. 4th St. (two stores in 1900; ruined walls standing)",
+    "valid_from": 1900,
+    "grade": "measured",
+    "error_ft": 12,
+    "basis": "Bottling works building, 120 S. 4th St. (two stores in 1900; ruined walls standing). As the Sanborn sheets draw it: Dec 1896 sheet 5: the frame 'ASPEN LODGING HO.' (No. 410, one storey) on the lot: a different building; Aug 1900 sheet 5: No. 120 (old 410), brick, '2', two stores 'S.' / 'S.' with a dashed partition; 112 x 25 ft as scaled; Dec 1908 sheet 5: No. 120, brick, '2', 'Bottling Works' over the north half, 'Vacant' south half, 'OVERLOOKING'; 110 x 24 ft; centre 0.8 ft from the 1900 trace; Aug 1919 sheet 5: 'VACANT' (an earlier helper; not re-read). Position: the outline traced by a research helper on 1 Dec 2026, the sheet put on the ground by the present street corners; good to about 12 ft. Start: between Dec 1896 and Aug 1900; probably after the fire of 21 Aug 1899. Today: evidence: on the NAIP photograph of 13 Sept 2019 a roofless walled shell of exactly this size and place; on the 1 m lidar its floor lies below the ground round it. No the modern map outline. Standing as a ruin. evidence (the helper on the sheets): the same brick outline on the 1900 and 1908 sheets, within 1 ft; an earlier helper had it as one storey, the sheets letter '2'. Outline traced on 1908 sheet 5 (fit 7.1 ft RMS, an earlier helper) + 5 ft reading. Start: inferred from the 1896 frame lodging house and the brick rebuilding of S. 4th St. after the fire; 'c. 1899' is the 1985 nomination's (a later account).",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Standing not confirmed: no the modern map outline, and the 2019 photograph shows only a low roof or ruin. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "brick",
+    "use": "stores (1900); bottling works (1908); vacant (1919)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1403198,
+       38.7112335
+      ],
+      [
+       -105.1402911,
+       38.7113669
+      ],
+      [
+       -105.1400404,
+       38.7113341
+      ],
+      [
+       -105.1400691,
+       38.7112007
+      ],
+      [
+       -105.1403198,
+       38.7112335
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:building-129-n-3rd",
+    "name": "One-storey brick block, 129-131 N. 3rd St. (lots 1-2, block 12)",
+    "valid_from": 1900,
+    "grade": "measured",
+    "error_ft": 15,
+    "basis": "One-storey brick block, 129-131 N. 3rd St. (lots 1-2, block 12). As the Sanborn sheets draw it: Dec 1896 sheet 3: frame buildings: 'S.' (lot 1), 'Lodg. 2d / Harness / Assay Off.' (lot 2), 'Meat. S.' (lot 3); Aug 1900 sheet 3: Nos. 131, 129 1/2, 129 (old 531-529): brick, 1, 'Sal.', 'Tailor.', 'Rest.'; 65 x 51 ft; LOT 3 EMPTY; Dec 1908 sheet 3: same outline (3 ft): 'Sal.', 'B.& S. & Cobbler', 'Notions'; Aug 1919 sheet 3: same outline (2 ft): 'D.', 'Vac.', 'Notions'. Position: the outline traced by a research helper on 1 Dec 2026, the sheet put on the ground by the present street corners; good to about 15 ft. The outline is the modern map's outline (133 3rd Street), the building standing today; the 1900, 1908 and 1919 sheet traces lie within 12 ft of it. Start: between Dec 1896 and Aug 1900; probably after the fire of 21 Aug 1899. Today: evidence: the dark-roofed building at 133 3rd Street on the 2019 photograph matches all three traces in size and place (within 12 ft). An earlier helper recorded 'lot empty in 1900': true of lot 3, not of lots 1-2. The address 129-131 is the sheets' number for the lots 1-2 building (evidence); the 1985 legal description 'lots 2 & 3' (a later account) does not fit it exactly. Which of the two buildings the 1985 survey meant is inferred (by its address) to be this one.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Placed by lots only (25 ft); the 1908 lettering was not read. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "brick",
+    "use": "saloon, tailor, restaurant (1900); saloon, barber and cobbler, notions (1908); drugs?, vacant, notions (1919)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1400691,
+       38.7112007
+      ],
+      [
+       -105.1400849,
+       38.7111273
+      ],
+      [
+       -105.1403355,
+       38.7111601
+      ],
+      [
+       -105.1403198,
+       38.7112335
+      ],
+      [
+       -105.1400691,
+       38.7112007
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:building-127-n-3rd",
+    "name": "Two-storey brick building, 127-127 1/2 N. 3rd St. (lot 3, block 12)",
+    "valid_from": 1908,
+    "grade": "measured",
+    "error_ft": 15,
+    "basis": "Two-storey brick building, 127-127 1/2 N. 3rd St. (lot 3, block 12). As the Sanborn sheets draw it: Aug 1900 sheet 3: lot 3 empty; Dec 1908 sheet 3: 'A.127B.', brick, '2', 'Vacant' over 'Restr't'; 69 x 25 ft; Aug 1919 sheet 3: same, 'Vac.' / 'Vac.' (2 ft). Position: the outline traced by a research helper on 1 Dec 2026, the sheet put on the ground by the present street corners; good to about 15 ft. The outline is the modern map's outline (127 3rd Street); the 1908 and 1919 traces lie within 10 ft. Start: between Aug 1900 and Dec 1908 (lot empty in Aug 1900). Today: evidence: a building with a light roof at 127 3rd Street on the 2019 photograph, same size and place. evidence. The point an earlier helper and an earlier helper looked at for '129-131' falls on this building.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: not in the held list: found beside 129-131 while re-checking it Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "brick",
+    "use": "vacant above, restaurant below (1908); vacant (1919)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1405494,
+       38.7114129
+      ],
+      [
+       -105.1404933,
+       38.7114055
+      ],
+      [
+       -105.1405215,
+       38.7112745
+      ],
+      [
+       -105.1405799,
+       38.7112822
+      ],
+      [
+       -105.1405949,
+       38.7112126
+      ],
+      [
+       -105.1407468,
+       38.7112327
+      ],
+      [
+       -105.1405494,
+       38.7114129
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:printing-office-126-n-4th",
+    "name": "Brick block on the triangular lots, 126-132 N. 4th St. (Electric Power Printing, 1900; Job Printing, 1908)",
+    "valid_from": 1900,
+    "grade": "measured",
+    "error_ft": 12,
+    "basis": "Brick block on the triangular lots, 126-132 N. 4th St. (Electric Power Printing, 1900; Job Printing, 1908). As the Sanborn sheets draw it: Dec 1896 sheet 3: lots 30-32 hold the LITTLE MONTANA MINE (iron-clad shaft house); no building on the triangle; Aug 1900 sheet 3: one brick block over lots 30-32, '2.B.', 'S.', 'ELECTRIC POWER PRINT. Bast.', 'Off's & Lodg'gs 2d'; 99 x 43 ft (triangle); Dec 1908 sheet 3: same triangle (6.6 ft), divided into units each '2S.B.': 132 'Tailor', 130 'Vacant 1st', 128 'Vacant / ELEC. MOTOR', 126 'ELEC. MOTOR / Job Printing / ST. HEATER' (drawn green); Aug 1919 sheet 3: same triangle, units 'vac.' (the helper, by eye). Position: the outline traced by a research helper on 1 Dec 2026, the sheet put on the ground by the present street corners; good to about 12 ft. Start: between Dec 1896 and Aug 1900; probably after the fire of 21 Aug 1899 (block 12). Today: evidence: an open lot on the 2019 photograph; nothing stands. No the modern map outline. One building, not two: An earlier helper's and an earlier helper's points (46 ft apart) were on different units of the same block (evidence, the helper). The 1908 'Job Printing' unit alone is about 44 x 26 ft (ring kept in the scratch traces).",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: An earlier helper reads a building over lots 30-32 (70 x 55 ft) in 1900, an earlier helper one on lot 30 (25 x 50 ft) in 1908; the points are 46 ft apart. Whether it is one building is not checked. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "brick",
+    "use": "store, electric power printing in the basement, offices and lodgings (1900); tailor, job printing, vacant units (1908); vacant (1919)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1407903,
+       38.7131332
+      ],
+      [
+       -105.1407061,
+       38.7131227
+      ],
+      [
+       -105.1407156,
+       38.7130759
+      ],
+      [
+       -105.1406981,
+       38.7130737
+      ],
+      [
+       -105.1407063,
+       38.7130334
+      ],
+      [
+       -105.140759,
+       38.71304
+      ],
+      [
+       -105.140762,
+       38.7130253
+      ],
+      [
+       -105.1408111,
+       38.7130315
+      ],
+      [
+       -105.1407903,
+       38.7131332
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:elks-lodgings",
+    "name": "'The Elms' lodging house (a dwelling by 1908), 305 N. 4th St.",
+    "valid_from": 1896,
+    "grade": "measured",
+    "error_ft": 21,
+    "basis": "'The Elms' lodging house (a dwelling by 1908), 305 N. 4th St.. As the Sanborn sheets draw it: Dec 1896 sheet 2: '\"THE ELMS\" Lodg's', frame, '2'; Aug 1900 sheet 2: 'Lodg's', frame, '2', same notched plan; Dec 1908 sheet 2: No. 305: frame dwelling 'D.', '1 1/2', with a one-storey part at the north-east; same notched plan, 38 x 29 ft; centre 10 ft from the 1896 trace and 14 ft from the 1900 trace; Aug 1919 sheet 2: a dwelling of the same notched plan at the place (the helper, by eye; not traced). Position: the outline traced by a research helper on 1 Dec 2026, the sheet put on the ground by the present street corners; good to about 21 ft. Start: by Dec 1896 (town promoted from Sept 1893, a later account). Today: The house at 305 4th Street stands 10 ft from the 1908 trace and is of similar size (2019 photograph). That it is the same building is inferred, weakly: the storeys differ (2 in 1896, 1 1/2 in 1908) and frame houses were often rebuilt. An earlier helper corrected the name (THE ELMS, not The Elks). the helper adds the 1908 and 1919 sheets: the building was still there, as a dwelling. Error: 1908 sheet 2 fit 15.9 ft RMS + 5.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Only one edition read as a record; whether the 1900 lodging house is the same building is not checked. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "frame",
+    "use": "lodging house (1896, 1900); dwelling (1908)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.14012,
+       38.7099954
+      ],
+      [
+       -105.1398582,
+       38.7099617
+      ],
+      [
+       -105.1398779,
+       38.7098678
+      ],
+      [
+       -105.1401397,
+       38.7099014
+      ],
+      [
+       -105.14012,
+       38.7099954
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:bank-3rd-victor-1896",
+    "name": "Bank at the south-east corner of 3rd St. and Victor Av. (1896)",
+    "valid_from": 1896,
+    "valid_to": 1899,
+    "grade": "measured",
+    "error_ft": 11,
+    "basis": "Bank at the south-east corner of 3rd St. and Victor Av. (1896). As the Sanborn sheets draw it: Dec 1896 sheet 5: Nos. 430-428: brick '2B', 'Bank', a green-drawn part, 'Off's 2d', 'Hard W., Tin Shop', iron-clad storage strip at the east; 76 x 35 ft; Aug 1900 sheet 5: Nos. 100-102 (old 430-428): brick '2B' 'Hardw.', 'Conf.', green 'Paint'g 2d', 'Off's 2d', 'Tin Shop Bst.'; 72 x 52 ft: deeper, and the green part on the other side. Position: the outline traced by a research helper on 1 Dec 2026, the sheet put on the ground by the present street corners; good to about 11 ft. Start: by Dec 1896. Today: The Lowell Thomas Museum covers the site; it is the 1900 building (the atlas's schoen-drug-museum), not this one. evidence: the plans differ in depth and layout. valid_to 1899 is inferred from the papers (by an earlier helper, an earlier helper) that both of the town's banks burned on 21 Aug 1899; this sheet does not name the bank. If the atlas keeps valid_to to sheets only, use 1900.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: May be the same building as the Schoen Drug Store / museum (brick in 1896 and 1900); papers say both banks burned in 1899. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "brick",
+    "use": "bank, offices, hardware and tin shop"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1433487,
+       38.7083395
+      ],
+      [
+       -105.1431362,
+       38.7083111
+      ],
+      [
+       -105.1431584,
+       38.7082095
+      ],
+      [
+       -105.1431444,
+       38.7082076
+      ],
+      [
+       -105.1431812,
+       38.7080393
+      ],
+      [
+       -105.1434205,
+       38.7080714
+      ],
+      [
+       -105.1434063,
+       38.7081364
+      ],
+      [
+       -105.1433164,
+       38.7081243
+      ],
+      [
+       -105.1432956,
+       38.7082194
+      ],
+      [
+       -105.1433727,
+       38.7082298
+      ],
+      [
+       -105.1433487,
+       38.7083395
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:garfield-school",
+    "name": "West Side Public School, later Garfield School (S. 5th St. at Spicer Av.)",
+    "valid_from": 1896,
+    "grade": "measured",
+    "error_ft": 14,
+    "basis": "West Side Public School, later Garfield School (S. 5th St. at Spicer Av.). As the Sanborn sheets draw it: Dec 1896 sheet 4: 'PUBLIC SCHOOL', frame, 2; main block 60 x 39 ft; Aug 1900 sheet 4: 'WEST SIDE PUBLIC SCHOOL', 'Heat: Stoves, Lights: Kero. Oil Lamps', frame, 2; the same block (centres 1 ft apart), plus a frame building of 61 x 35 ft on lots 12-13 to the north; Dec 1908 sheet 4: 'GARFIELD SCHOOL', 'HEAT: STEAM LIGHTS: ELEC.', frame, 2, with a '3S.B.' stair tower; an L-shaped building of about 100 x 69 ft over lots 12-16; Aug 1919 sheet 4: 'GARFIELD SCHOOL'. Position: the outline traced by a research helper on 1 Dec 2026, the sheet put on the ground by the present street corners; good to about 14 ft. Start: by Dec 1896. Today: evidence: a modern house (501 Spicer Avenue, the modern map's outline) on the south-east part of the site; a pit on the lidar at the north-east. The school is gone. The 1896 and 1900 school is the same building (evidence: same outline within 1 ft). The 1908 building is larger and of another plan; its south-east part lies over the old school, 28 ft off on the weaker 1896/1900 fits (15 ft RMS). inferred: enlarged between Aug 1900 and Dec 1908 rather than replaced, but replacement is not ruled out. Kept as one record, as the atlas does for the Presbyterian church; the outline is 1908's.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Identity across 1900-1908 in doubt: footprint changes (about 35 x 60 ft to 60 x 95 ft; checked by an earlier helper). Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "frame",
+    "use": "public school"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.138825,
+     38.709338
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:lumber-yard-block-23",
+    "name": "Lumber yard in block 23 (Victor Lumber Co.; Maroney Lumber Co.)",
+    "valid_from": 1896,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Lumber yard in block 23 (Victor Lumber Co.; Maroney Lumber Co.). As the Sanborn sheets draw it: 1896: The Victor Lumber Co. / Lumber Shed / Lumber Pile; 1900: Victor Lumber Co. / Lumber Shed / W.Ho.; 1908: THE MARONEY LUMBER CO. / LUMBER PILE / SASH, DOORS, GLASS W. HO. / LUMBER SHED / DRIVE; 1919: THE MARONEY LUMBER CO. / LUMBER PILE / SASH DOORS & GLASS WARE HO. / LUMBER SHED. Position: a point traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 30 ft. Start: by Dec 1896. A yard of sheds and piles, entered as a point like the two Cunningham yards already in the atlas. the helper looked at the 1896 and 1908 sheets: the yard is on the same lots in both; the sheds change. Not traced.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: A yard, not one building; the sheds change between editions and the company changes name. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "other",
+    "placeholder": false,
+    "use": "lumber yard"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1367496,
+       38.7094808
+      ],
+      [
+       -105.1366085,
+       38.7094601
+      ],
+      [
+       -105.1366189,
+       38.7094168
+      ],
+      [
+       -105.136426,
+       38.7093885
+      ],
+      [
+       -105.1364615,
+       38.7092401
+      ],
+      [
+       -105.1366544,
+       38.7092685
+      ],
+      [
+       -105.1366637,
+       38.7092298
+      ],
+      [
+       -105.1368048,
+       38.7092505
+      ],
+      [
+       -105.1367496,
+       38.7094808
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:victor-high-school",
+    "name": "Victor High School (E. Victor Av. at Dewey St.)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 25,
+    "basis": "Victor High School (E. Victor Av. at Dewey St.). As the Sanborn sheets draw it: Aug 1900 sheet 8: 'VICTOR PUBLIC HIGH SCHOOL', 'HEAT: STOVES', brick, 2; 84 x 73 ft; Dec 1908 sheet 1: 'VICTOR HIGH SCHOOL', 'HEAT: STEAM LIGHTS: ELEC.', '2S.B.', 'Assembly Room 1st' on the east; 97 x 85 ft; frame 'Gymnasium' to the south; Aug 1919 sheet 1: 'VICTOR HIGH SCHOOL', 'Assembly Room 1st', '2S.B.'; 91 x 86 ft; 'MANUAL TRAINING' in the old gymnasium. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 25 ft. Start: cornerstone laid 28 Aug 1899 (Victor Daily Record, 29 Aug 1899, as a research helper read it); drawn Aug 1900; the east wing (assembly room) enlarged between Aug 1900 and Dec 1908. Today: inferred (moderate): probably standing. The large flat-roofed building on the platform south of E. Victor Av. is of the same size (about 100 x 90 ft) and L-plan, 14 ft from the 1908 trace. Not confirmed by a photograph or a record. Positions from the helper's new fits of the 1900 sheet 8 and 1908/1919 sheet 1 town panels : the three editions' traces agree within 5 ft. The west block (about 41 x 85 ft) is the same in 1900 and 1908 (evidence); the east part grew from 31 to 56 ft deep.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Placed on sheet 1 with only two street corners (50 ft); the 1900 footprint (65 x 50 ft) and the 1908 one (60 x 75 ft) differ. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "brick",
+    "use": "high school"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1371904,
+       38.7095208
+      ],
+      [
+       -105.1369647,
+       38.7094877
+      ],
+      [
+       -105.1369969,
+       38.7093531
+      ],
+      [
+       -105.1371509,
+       38.7093758
+      ],
+      [
+       -105.1371346,
+       38.709444
+      ],
+      [
+       -105.1371699,
+       38.7094492
+      ],
+      [
+       -105.1371997,
+       38.7094822
+      ],
+      [
+       -105.1371904,
+       38.7095208
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:victor-iron-works",
+    "name": "Victor Iron Works (E. Victor Av. and Dewey St., block 24)",
+    "valid_from": 1900,
+    "valid_to": 1919,
+    "grade": "inferred",
+    "error_ft": 25,
+    "basis": "Victor Iron Works (E. Victor Av. and Dewey St., block 24). As the Sanborn sheets draw it: Aug 1900 sheet 8: 'VICTOR IRON WORKS', 'Machine Shop', iron clad, 'Eng.', 'Cor.' at the west, one storey; 59 x 26 ft; Dec 1908 sheet 1: 'VICTOR IRON WORKS', 'Bl.Sm. 1st Machine Shop 2d', 'Foundry 1st Pattern Shop 2d', iron clad, 'ENG. 6HP.', 'UP. BLR.', cupola; 66 x 50 ft; centre 12 ft from 1900; Aug 1919 sheet 1: not drawn. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 25 ft. Start: by Aug 1900 (Victor Av. east of 1st St. is not on the 1896 sheets). Today: evidence: open ground on the 2019 photograph; nothing stands. The 1908 works is larger than the 1900 machine shop (enlarged or rebuilt between 1900 and 1908, inferred); one record, 1908 outline. Not the same as the atlas's iron-works-1896 (block 10, burned 1899).",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Both sheets are weakly fitted (165 ft and 50 ft); the 1900 and 1908 plans differ in size. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "iron clad",
+    "use": "foundry, machine shop, blacksmith and pattern shop"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1373755,
+       38.7099486
+      ],
+      [
+       -105.1372547,
+       38.7099444
+      ],
+      [
+       -105.1372668,
+       38.7098209
+      ],
+      [
+       -105.1373342,
+       38.709822
+      ],
+      [
+       -105.1373319,
+       38.7098786
+      ],
+      [
+       -105.137377,
+       38.7098852
+      ],
+      [
+       -105.1373755,
+       38.7099486
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:jefferson-mine",
+    "name": "Jefferson mine shaft house (N. 1st St. at E. Victor Av.)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 25,
+    "basis": "Jefferson mine shaft house (N. 1st St. at E. Victor Av.). As the Sanborn sheets draw it: Aug 1900 sheet 8: 'JEFFERSON MINE. Closed', iron clad, 'IR. CH. 30'', 'Shaft' to the south-west; 40 x 32 ft; Dec 1908 sheet 1: 'THE JEFFERSON MINE (Closed)', 'ENG.', 'IR. CH. 30' AB. RF.'; same plan, 9 ft from 1900; Aug 1919 sheet 1: 'THE JEFFERSON MINE (OLD AND CLOSED)'; same plan, 1 ft from 1908. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 25 ft. Start: by Aug 1900. Today: evidence: a dump slope on the lidar at the site; no building on the 2019 photograph. Same skewed plan on all three editions (evidence). The plate of 1903 numbers a 'Jefferson' (no. 290, a later account by an earlier helper).",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Sheet 1 town panel tied to two corners only; the two editions' readings are 44 ft apart. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "other",
+    "placeholder": false,
+    "material": "iron clad",
+    "use": "mine (closed in 1900, 1908 and 1919)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1374958,
+       38.7109144
+      ],
+      [
+       -105.1373888,
+       38.7108987
+      ],
+      [
+       -105.1374665,
+       38.7105743
+      ],
+      [
+       -105.1375735,
+       38.7105901
+      ],
+      [
+       -105.1374958,
+       38.7109144
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:charlie-tar-mine",
+    "name": "Charlie Tar mine engine house and long building (N. 1st St. at E. Diamond Av.)",
+    "valid_from": 1908,
+    "valid_to": 1919,
+    "grade": "inferred",
+    "error_ft": 25,
+    "basis": "Charlie Tar mine engine house and long building (N. 1st St. at E. Diamond Av.). As the Sanborn sheets draw it: Dec 1908 sheet 1: 'THE CHARLIE TAR MINE', 'NO LIGHTS. POWER: STEAM. FUEL: COAL. CITY WATER.', 'ENG. 10HP.', 'UP. BLR.', 'IR. CH. 8' AB. RF.', 'VACANT', '1-2'; 120 x 31 ft; Aug 1919 sheet 1: not drawn. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 25 ft. Start: not settled: the Aug 1900 sheet 8 was not read at this spot. Today: The lidar shows a raised dump along the outline; nothing stands (2019 photograph). An earlier helper suggests the 1903 plate's 'Jolly Tar' (no. 289) is this mine (a guess).",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Sheet 1 town panel tied to two corners only (50 ft). Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "other",
+    "placeholder": false,
+    "material": "frame",
+    "use": "mine; the long body 'VACANT' in 1908"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1363806,
+       38.7105977
+      ],
+      [
+       -105.1359334,
+       38.7105324
+      ],
+      [
+       -105.1359658,
+       38.7103963
+      ],
+      [
+       -105.1364129,
+       38.7104617
+      ],
+      [
+       -105.1363806,
+       38.7105977
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:hay-feed-warehouse-dewey",
+    "name": "Hay and feed warehouse east of N. Dewey St.",
+    "valid_from": 1908,
+    "grade": "inferred",
+    "error_ft": 25,
+    "basis": "Hay and feed warehouse east of N. Dewey St.. As the Sanborn sheets draw it: Dec 1908 sheet 1: 'Hay & Feed Ware Ho. (IRON CLAD)', '1-1 1/2', '18''; 130 x 50 ft; Aug 1919 sheet 1: the same, 5.5 ft from the 1908 trace (south edge assumed as 1908). Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 25 ft. Start: not settled: the Aug 1900 sheet 8 was not read at this spot. Today: Present buildings overlap its east end (2019 photograph); not the same plan. evidence.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Sheet 1 town panel tied to two corners only (50 ft). Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "iron clad",
+    "use": "hay and feed warehouse"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1371073,
+       38.7091005
+      ],
+      [
+       -105.1370499,
+       38.7090882
+      ],
+      [
+       -105.1370751,
+       38.7089666
+      ],
+      [
+       -105.1371535,
+       38.7089838
+      ],
+      [
+       -105.1371073,
+       38.7091005
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:kony-ho-mine",
+    "name": "Kony Ho mine shaft house (south of E. Victor Av.)",
+    "valid_from": 1919,
+    "grade": "inferred",
+    "error_ft": 25,
+    "basis": "Kony Ho mine shaft house (south of E. Victor Av.). As the Sanborn sheets draw it: Aug 1919 sheet 1: 'KONY HO MINE', 'NO WATCHMAN. HEAT: STEAM. POWER: STEAM...', iron clad, 'ENG. 50 H.P.', iron chimney; 45 x 23 ft; a frame 'ELEC. MOTOR' house to the north. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 25 ft. Start: between Dec 1908 and Aug 1919 (not on the 1908 sheet, an earlier helper). Today: Open ground at the edge of the school platform (2019); nothing stands. evidence.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Sheet 1 town panel tied to two corners only (50 ft). Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "other",
+    "placeholder": false,
+    "material": "iron clad",
+    "use": "mine"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1377875,
+       38.7101224
+      ],
+      [
+       -105.1376826,
+       38.710107
+      ],
+      [
+       -105.1377328,
+       38.7098974
+      ],
+      [
+       -105.1378377,
+       38.7099128
+      ],
+      [
+       -105.1377875,
+       38.7101224
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:dance-hall-1st-st",
+    "name": "Dance hall and saloon, 110-112 N. 1st St.",
+    "valid_from": 1900,
+    "valid_to": 1908,
+    "grade": "inferred",
+    "error_ft": 25,
+    "basis": "Dance hall and saloon, 110-112 N. 1st St.. As the Sanborn sheets draw it: Aug 1900 sheet 8: 'Dance Hall & Sal.', frame, 1, 'OPEN UNDER 10''; 78 x 30 ft; Dec 1908 sheet 1: no building of this plan at the place (the helper, by eye on the panel; small frame units further north). Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 25 ft. Start: by Aug 1900. Today: Ball field (2019); nothing stands. An earlier helper held it at 165 ft because 1900 sheet 8 had no fit; the helper's new fit of the panel brings it to about 25 ft. valid_to 1908 inferred (looked at by eye only).",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Sheet 8 of 1900 has one usable corner: 165 ft. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "frame",
+    "use": "dance hall and saloon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.141809,
+       38.7034372
+      ],
+      [
+       -105.141691,
+       38.7034238
+      ],
+      [
+       -105.1417045,
+       38.7033506
+      ],
+      [
+       -105.141687,
+       38.7033486
+      ],
+      [
+       -105.1416988,
+       38.7032846
+      ],
+      [
+       -105.1417163,
+       38.7032865
+      ],
+      [
+       -105.1417303,
+       38.7032106
+      ],
+      [
+       -105.1418483,
+       38.7032239
+      ],
+      [
+       -105.1418343,
+       38.7032999
+      ],
+      [
+       -105.141881,
+       38.7033052
+      ],
+      [
+       -105.1418692,
+       38.7033693
+      ],
+      [
+       -105.1418225,
+       38.703364
+      ],
+      [
+       -105.141809,
+       38.7034372
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:lincoln-school",
+    "name": "Lincoln School (W. Independence Av. and S. 3rd St., Lawrence)",
+    "valid_from": 1908,
+    "grade": "inferred",
+    "error_ft": 35,
+    "basis": "Lincoln School (W. Independence Av. and S. 3rd St., Lawrence). As the Sanborn sheets draw it: Dec 1908 sheet 3 inset: 'LINCOLN SCHOOL', 'HEAT: STEAM - NO LIGHTS', brick, '2S.B.', block J, Lawrence Addition; 78 x 53 ft; Aug 1919 sheet 3 inset: 'BLDG NOT USED, DOORS & WINDOWS BOARDED UP'. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 35 ft. Start: dedicated 9 Apr 1901 (Victor Heritage Society by an earlier helper, a later account); not on any 1900 sheet read. Today: On the lidar a rectangular sunken feature with raised edges lies under the west half of the outline, about 20 ft west of it: probably the foundation the local writers say remains (inferred). Not on the 2019 photograph held (outside its frame). the helper put the inset on the ground from one corner (Independence/3rd, the modern map), the line of 3rd Street (the modern map, Lawrence/3rd to Independence/3rd) and the nominal scale; the projected block edges then follow the present streets on the lidar. Weak by construction: 35 ft.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Inset placed from one street corner: 150 ft. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "building",
+    "placeholder": false,
+    "material": "brick",
+    "use": "public school"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1459094,
+       38.7105669
+      ],
+      [
+       -105.1458278,
+       38.7105569
+      ],
+      [
+       -105.145846,
+       38.7104655
+      ],
+      [
+       -105.1458868,
+       38.7104705
+      ],
+      [
+       -105.1459014,
+       38.7103974
+      ],
+      [
+       -105.1459713,
+       38.710406
+      ],
+      [
+       -105.1459528,
+       38.7104992
+      ],
+      [
+       -105.1459236,
+       38.7104956
+      ],
+      [
+       -105.1459094,
+       38.7105669
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:golconda-mine",
+    "name": "Golconda mine shaft house (719-720 W. Victor Av., Golconda Addition)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 50,
+    "basis": "Golconda mine shaft house (719-720 W. Victor Av., Golconda Addition). As the Sanborn sheets draw it: Aug 1900 sheet 8 (Golconda panel): 'GOLCONDA P.& P. G.M. Co.', 'CITY WATER. POWER: GASOLINE. LIGHTS: ELEC. 2 GASOL. ENG'S. 1 AIR COMPRESSOR. 1 HOIST.', 'COR. IR. CL.', 'Shaft'; two offset parts, 61 x 32 ft; Dec 1908 sheet 6 inset: 'THE GOLCONDA P.& P. GOLD MINING CO. (CLOSED)'; Aug 1919 sheet 6 inset: '(CLOSED & OLD)'. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker controls than the town's main sheets; good to about 50 ft. Start: by Aug 1900. Today: On the lidar a dump with a pit at its top lies at the building's north-east corner (probably the shaft, inferred); no building (2019 photograph). An earlier helper had it at 250 ft from the 1908 inset. the helper used the 1900 panel: one corner (Victor/7th, the modern map), the line of 7th Street (to Spicer/7th, the modern map) and the nominal scale; the modern map's '8th Street' corners are in Goldfield and could not be used. The projected block's east edge follows the present road. 66 ft from an earlier helper's point. valid_from 1900 (first drawn), not 1908 as an earlier helper had it.",
+    "sources": [
+     "source:sanborn-victor-1896-1919",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "notes": "Held back when the town's buildings were entered, because: Inset placed from one street corner with an assumed turn: 250 ft. Released on 1 Dec 2026 after a re-check of the sheets at half size (research/victor/v57-victor-buildings.md); the editor did not re-read the sheets. valid_from is the first sheet that draws it unless the record says otherwise.",
+    "place": "place:victor",
+    "kind": "other",
+    "placeholder": false,
+    "material": "iron clad",
+    "use": "mine (closed in 1908 and 1919)"
    }
   }
  ]

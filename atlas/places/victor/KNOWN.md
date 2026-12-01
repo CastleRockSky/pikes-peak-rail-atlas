@@ -47,32 +47,32 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | Assay office and rooming house, 119-121 N. 4th | 1900 to ? | measured | 15 ft |  |  |
 | Baltimore Hotel | 1900 to ? | measured | 12 ft |  |  |
 | Bank at 4th and Victor (1896) | 1896 to 1899 | measured | 8 ft |  |  |
-| First Baptist Church | 1900 to ? | measured | 15 ft |  |  |
+| First Baptist Church | 1908 to ? | measured | 15 ft |  |  |
 | Barnes Machine & Tool Co. foundry | 1908 to 1919 | measured | 10 ft |  |  |
 | Barnes Machine & Tool Co. machine shop | 1908 to 1919 | measured | 10 ft |  |  |
 | Building at 104 S. 3rd St. (Barret's Furniture) | 1900 to ? | measured | 15 ft |  |  |
-| Bascom Building | 1908 to ? | measured | 15 ft |  |  |
+| Bascom Building | 1900 to ? | measured | 15 ft |  |  |
 | Blake lease shaft (Spicer claim) | 1896 to 1908 | measured | 13 ft |  |  |
-| Boston Building (Emergency Hospital in 1908) | 1908 to ? | measured | 15 ft |  |  |
+| Boston Building (Emergency Hospital in 1908) | 1900 to ? | measured | 15 ft |  |  |
 | Building at 102 S. 4th St. | 1908 to ? | measured | 15 ft |  |  |
 | Building at 106 S. 4th St. (garage in 1919) | 1900 to ? | measured | 15 ft |  |  |
 | Building at 112 S. 3rd St. | 1908 to ? | measured | 15 ft |  |  |
 | Building at 116 S. 3rd St. | 1900 to ? | measured | 15 ft |  |  |
 | Building at 206 Victor Av. | 1900 to ? | measured | 15 ft |  |  |
-| A. B. Bumstead's grocery warehouse (1896) | 1896 to 1900 | measured | 8 ft |  |  |
+| A. B. Bumstead's grocery warehouse (1896) | 1896 to 1908 | measured | 8 ft |  |  |
 | Victor Business Men's Club (1896) | 1896 to 1900 | measured | 9 ft |  |  |
 | Business Men's Club (later the American Legion building) | 1900 to ? | measured | 13 ft |  |  |
 | Joe Caffery Building | 1900 to ? | measured | 20 ft |  |  |
 | Catholic church on Lee Avenue (the old R.C. church) | 1896 to 1919 | measured | 13 ft |  |  |
 | Cheap Theatre; Isis Theatre | 1900 to ? | measured | 15 ft |  |  |
-| First Church of Christ Scientist, 117 S. 4th St. | 1908 to ? | measured | 15 ft |  |  |
-| Christian Science Church (1908) | 1908 to ? | measured | 13 ft |  |  |
+| First Church of Christ Scientist, 117 S. 4th St. | 1900 to ? | measured | 15 ft |  |  |
+| Christian Science Church (1908) | 1900 to ? | measured | 13 ft |  |  |
 | Victor City Hall and engine house | 1908 to ? | measured | 15 ft |  |  |
 | City Hall (1896) | 1896 to 1900 | measured | 16 ft |  |  |
 | City Hotel | 1908 to 1919 | measured | 12 ft |  |  |
 | City jail and fire station (1900) | 1900 to 1908 | measured | 19 ft |  |  |
-| Colorado Telephone Co. office and exchange | 1900 to ? | measured | 12 ft |  |  |
-| Coors beer vault | 1908 to 1919 | measured | 10 ft |  |  |
+| Colorado Telephone Co. office and exchange | 1908 to ? | measured | 12 ft |  |  |
+| Coors beer vault | 1900 to 1919 | measured | 10 ft |  |  |
 | Cunningham's lumber yard (1896) | 1896 to 1900 | inferred | 15 ft |  |  |
 | J. B. Cunningham's lumber yard (1900) | 1900 to 1901 | inferred | 15 ft |  |  |
 | Delmonico Hotel | 1896 to 1900 | measured | 11 ft |  |  |
@@ -80,10 +80,10 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | T. F. Dunn Building (undertaker) | 1900 to ? | measured | 15 ft |  |  |
 | Eclipse Livery | 1900 to ? | measured | 13 ft |  |  |
 | Eclipse Livery (1896) | 1896 to 1900 | measured | 11 ft |  |  |
-| Elks hall, 410-412 Victor Av. (Donnelly Block?) | 1908 to ? | measured | 15 ft |  |  |
+| Elks hall, 410-412 Victor Av. (Donnelly Block?) | 1900 to ? | measured | 15 ft |  |  |
 | Episcopal Church | 1900 to ? | measured | 13 ft |  |  |
 | Eureka House | 1896 to 1900 | measured | 10 ft |  |  |
-| Express office, 125 N. 3rd St. | 1908 to ? | measured | 12 ft |  |  |
+| Express office, 125 N. 3rd St. | 1900 to ? | measured | 12 ft |  |  |
 | Hay and grain warehouse on the F&CC siding | 1900 to 1919 | measured | 8 ft |  |  |
 | Garage for 30 cars | 1919 to ? | measured | 13 ft |  |  |
 | Victor General Mercantile building | 1900 to ? | measured | 15 ft |  |  |
@@ -103,7 +103,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | S. H. Hoag's grocery warehouse (1896) | 1896 to 1900 | measured | 8 ft |  |  |
 | Hotel Metropole | 1896 to 1900 | measured | 16 ft |  |  |
 | Hotel Victor (1896) | 1896 to 1899 | measured | 16 ft |  |  |
-| Imperial beer vault | 1908 to 1919 | measured | 10 ft |  |  |
+| Imperial beer vault | 1900 to 1919 | measured | 10 ft |  |  |
 | Iowa House lodgings | 1896 to 1900 | measured | 19 ft |  |  |
 | Iron works (1896) | 1896 to 1900 | measured | 8 ft |  |  |
 | Jewell Terrace tenements | 1900 to 1919 | measured | 8 ft |  |  |
@@ -122,8 +122,8 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | The Montana lodging house | 1896 to 1900 | measured | 10 ft |  |  |
 | Mount Rosa mine | 1896 to 1900 | measured | 8 ft |  |  |
 | Coal shed on the Midland Terminal tracks | 1900 to 1919 | measured | 10 ft |  |  |
-| Myers House | 1900 to ? | measured | 17 ft |  |  |
-| Nevada House | 1900 to ? | measured | 8 ft |  |  |
+| Myers House | 1896 to ? | measured | 17 ft |  |  |
+| Nevada House | 1896 to ? | measured | 8 ft |  |  |
 | Nurses' Home | 1919 to ? | measured | 20 ft |  |  |
 | Victor Opera House | 1908 to ? | measured | 12 ft |  |  |
 | Victor Opera House (1896) | 1896 to 1900 | measured | 10 ft |  |  |
@@ -159,14 +159,14 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | Confectionery and waiting room, 4th and Victor | 1908 to ? | measured | 22 ft |  |  |
 | Swedish Lutheran Church | 1908 to ? | measured | 11 ft |  |  |
 | Tatlow Building | 1900 to ? | measured | 15 ft |  |  |
-| Teller House boarding house | 1900 to ? | measured | 17 ft |  |  |
+| Teller House boarding house | 1896 to ? | measured | 17 ft |  |  |
 | Teller County Mining Supply Co.'s barn | 1900 to ? | measured | 19 ft |  |  |
 | Teller County Mining Supply Co. building; Gold Coin Apartments | 1900 to ? | measured | 22 ft |  |  |
 | Theatre building, 506-508 Victor Av. (1900) | 1900 to ? | measured | 21 ft |  |  |
 | Theatre Comique | 1896 to 1900 | measured | 9 ft |  |  |
 | Town View House | 1896 to ? | measured | 8 ft |  |  |
-| Colorado Trading & Transfer Co. office and coal house | 1908 to ? | measured | 12 ft |  |  |
-| Victor Hardware Co. warehouse (1896) | 1896 to 1900 | measured | 8 ft |  |  |
+| Colorado Trading & Transfer Co. office and coal house | 1900 to ? | measured | 12 ft |  |  |
+| Victor Hardware Co. warehouse (1896) | 1896 to 1908 | measured | 8 ft |  |  |
 | Bank Block (now the Victor Hotel) | 1900 to ? | measured | 15 ft |  |  |
 | Victor House lodgings | 1896 to 1900 | measured | 19 ft |  |  |
 | Victor Livery Barn (1896) | 1896 to 1900 | measured | 21 ft |  |  |
@@ -217,6 +217,23 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | Conveyor on trestle, then chute at the Stratton's Independence No. 1 and mill (1919) | 1919 to ? | inferred | 45 ft |  |  |
 | Timber trestle on the line toward Independence, east side of Battle Mountain, seen in 1903 (taken to be the Midland Terminal's) | 1903 to ? | inferred | 200 ft |  |  |
 | Short timber trestle further along the same track below Independence, seen in 1903 | 1903 to ? | inferred | 200 ft |  |  |
+| Bottling works building, 120 S. 4th St. (two stores in 1900; ruined walls standing) | 1900 to ? | measured | 12 ft |  |  |
+| One-storey brick block, 129-131 N. 3rd St. (lots 1-2, block 12) | 1900 to ? | measured | 15 ft |  |  |
+| Two-storey brick building, 127-127 1/2 N. 3rd St. (lot 3, block 12) | 1908 to ? | measured | 15 ft |  |  |
+| Brick block on the triangular lots, 126-132 N. 4th St. (Electric Power Printing, 1900; Job Printing, 1908) | 1900 to ? | measured | 12 ft |  |  |
+| 'The Elms' lodging house (a dwelling by 1908), 305 N. 4th St. | 1896 to ? | measured | 21 ft |  |  |
+| Bank at the south-east corner of 3rd St. and Victor Av. (1896) | 1896 to 1899 | measured | 11 ft |  |  |
+| West Side Public School, later Garfield School (S. 5th St. at Spicer Av.) | 1896 to ? | measured | 14 ft |  |  |
+| Lumber yard in block 23 (Victor Lumber Co.; Maroney Lumber Co.) | 1896 to ? | inferred | 30 ft |  |  |
+| Victor High School (E. Victor Av. at Dewey St.) | 1900 to ? | inferred | 25 ft |  |  |
+| Victor Iron Works (E. Victor Av. and Dewey St., block 24) | 1900 to 1919 | inferred | 25 ft |  |  |
+| Jefferson mine shaft house (N. 1st St. at E. Victor Av.) | 1900 to ? | inferred | 25 ft |  |  |
+| Charlie Tar mine engine house and long building (N. 1st St. at E. Diamond Av.) | 1908 to 1919 | inferred | 25 ft |  |  |
+| Hay and feed warehouse east of N. Dewey St. | 1908 to ? | inferred | 25 ft |  |  |
+| Kony Ho mine shaft house (south of E. Victor Av.) | 1919 to ? | inferred | 25 ft |  |  |
+| Dance hall and saloon, 110-112 N. 1st St. | 1900 to 1908 | inferred | 25 ft |  |  |
+| Lincoln School (W. Independence Av. and S. 3rd St., Lawrence) | 1908 to ? | inferred | 35 ft |  |  |
+| Golconda mine shaft house (719-720 W. Victor Av., Golconda Addition) | 1900 to ? | inferred | 50 ft |  |  |
 
 ### Part by part
 
@@ -505,6 +522,23 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 - **Conveyor on trestle, then chute at the Stratton's Independence No. 1 and mill (1919)** (inferred): At the Stratton's Independence No. 1 and mill: lettered 'IR. CL. CONVEYER ON TRESTLE / CHUTE' on the Sanborn plan of the mine of Aug 1919 (sheet 9), about 230 ft long as scaled. from the shaft-house side south to ore house JJ; replaces the 1908 'CAR WAY' (not a railway). Drawn on: Aug 1919. Placed by fitting that plan to the ground from the mine's shaft, the railways and the plan's own scale bar ...
 - **Timber trestle on the line toward Independence, east side of Battle Mountain, seen in 1903 (taken to be the Midland Terminal's)** (inferred): A timber trestle on about five bents, its deck some 45 to 60 ft long, carrying a single track across a draw, with the track curving on to the north-north-east through a cut: seen in F. L. Ransome's photograph of 1903 (USGS rfl00527; looked at in an enlargement by the atlas's editor). That it stood in 1903 is evidence. Its place is inferred, from the sight line of the fitted camera met with the ...
 - **Short timber trestle further along the same track below Independence, seen in 1903** (inferred): A short timber trestle carrying the same track over a draw in the middle distance of F. L. Ransome's photograph of 1903 (USGS rfl00527; seen by the atlas's editor at reduced size). That it stood in 1903 is evidence. Its place is inferred from the fitted camera's sight line and the lidar ground: about 38.72488, -105.13046, good to about 200 ft. The atlas's Midland Terminal line passes 30 to 80 ft ...
+- **Bottling works building, 120 S. 4th St. (two stores in 1900; ruined walls standing)** (measured): Bottling works building, 120 S. 4th St. (two stores in 1900; ruined walls standing). As the Sanborn sheets draw it: Dec 1896 sheet 5: the frame 'ASPEN LODGING HO.' (No. 410, one storey) on the lot: a different building; Aug 1900 sheet 5: No. 120 (old 410), brick, '2', two stores 'S.' / 'S.' with a dashed partition; 112 x 25 ft as scaled; Dec 1908 sheet 5: No. 120, brick, '2', 'Bottling Works' ...
+- **One-storey brick block, 129-131 N. 3rd St. (lots 1-2, block 12)** (measured): One-storey brick block, 129-131 N. 3rd St. (lots 1-2, block 12). As the Sanborn sheets draw it: Dec 1896 sheet 3: frame buildings: 'S.' (lot 1), 'Lodg. 2d / Harness / Assay Off.' (lot 2), 'Meat. S.' (lot 3); Aug 1900 sheet 3: Nos. 131, 129 1/2, 129 (old 531-529): brick, 1, 'Sal.', 'Tailor.', 'Rest.'; 65 x 51 ft; LOT 3 EMPTY; Dec 1908 sheet 3: same outline (3 ft): 'Sal.', 'B.& S. & Cobbler', ...
+- **Two-storey brick building, 127-127 1/2 N. 3rd St. (lot 3, block 12)** (measured): Two-storey brick building, 127-127 1/2 N. 3rd St. (lot 3, block 12). As the Sanborn sheets draw it: Aug 1900 sheet 3: lot 3 empty; Dec 1908 sheet 3: 'A.127B.', brick, '2', 'Vacant' over 'Restr't'; 69 x 25 ft; Aug 1919 sheet 3: same, 'Vac.' / 'Vac.' (2 ft). Position: the outline traced by a research helper on 1 Dec 2026, the sheet put on the ground by the present street corners; good to about 15 ...
+- **Brick block on the triangular lots, 126-132 N. 4th St. (Electric Power Printing, 1900; Job Printing, 1908)** (measured): Brick block on the triangular lots, 126-132 N. 4th St. (Electric Power Printing, 1900; Job Printing, 1908). As the Sanborn sheets draw it: Dec 1896 sheet 3: lots 30-32 hold the LITTLE MONTANA MINE (iron-clad shaft house); no building on the triangle; Aug 1900 sheet 3: one brick block over lots 30-32, '2.B.', 'S.', 'ELECTRIC POWER PRINT. Bast.', 'Off's & Lodg'gs 2d'; 99 x 43 ft (triangle); Dec ...
+- **'The Elms' lodging house (a dwelling by 1908), 305 N. 4th St.** (measured): 'The Elms' lodging house (a dwelling by 1908), 305 N. 4th St.. As the Sanborn sheets draw it: Dec 1896 sheet 2: '"THE ELMS" Lodg's', frame, '2'; Aug 1900 sheet 2: 'Lodg's', frame, '2', same notched plan; Dec 1908 sheet 2: No. 305: frame dwelling 'D.', '1 1/2', with a one-storey part at the north-east; same notched plan, 38 x 29 ft; centre 10 ft from the 1896 trace and 14 ft from the 1900 trace; ...
+- **Bank at the south-east corner of 3rd St. and Victor Av. (1896)** (measured): Bank at the south-east corner of 3rd St. and Victor Av. (1896). As the Sanborn sheets draw it: Dec 1896 sheet 5: Nos. 430-428: brick '2B', 'Bank', a green-drawn part, 'Off's 2d', 'Hard W., Tin Shop', iron-clad storage strip at the east; 76 x 35 ft; Aug 1900 sheet 5: Nos. 100-102 (old 430-428): brick '2B' 'Hardw.', 'Conf.', green 'Paint'g 2d', 'Off's 2d', 'Tin Shop Bst.'; 72 x 52 ft: deeper, and ...
+- **West Side Public School, later Garfield School (S. 5th St. at Spicer Av.)** (measured): West Side Public School, later Garfield School (S. 5th St. at Spicer Av.). As the Sanborn sheets draw it: Dec 1896 sheet 4: 'PUBLIC SCHOOL', frame, 2; main block 60 x 39 ft; Aug 1900 sheet 4: 'WEST SIDE PUBLIC SCHOOL', 'Heat: Stoves, Lights: Kero. Oil Lamps', frame, 2; the same block (centres 1 ft apart), plus a frame building of 61 x 35 ft on lots 12-13 to the north; Dec 1908 sheet 4: 'GARFIELD ...
+- **Lumber yard in block 23 (Victor Lumber Co.; Maroney Lumber Co.)** (inferred): Lumber yard in block 23 (Victor Lumber Co.; Maroney Lumber Co.). As the Sanborn sheets draw it: 1896: The Victor Lumber Co. / Lumber Shed / Lumber Pile; 1900: Victor Lumber Co. / Lumber Shed / W.Ho.; 1908: THE MARONEY LUMBER CO. / LUMBER PILE / SASH, DOORS, GLASS W. HO. / LUMBER SHED / DRIVE; 1919: THE MARONEY LUMBER CO. / LUMBER PILE / SASH DOORS & GLASS WARE HO. / LUMBER SHED. Position: a point ...
+- **Victor High School (E. Victor Av. at Dewey St.)** (inferred): Victor High School (E. Victor Av. at Dewey St.). As the Sanborn sheets draw it: Aug 1900 sheet 8: 'VICTOR PUBLIC HIGH SCHOOL', 'HEAT: STOVES', brick, 2; 84 x 73 ft; Dec 1908 sheet 1: 'VICTOR HIGH SCHOOL', 'HEAT: STEAM LIGHTS: ELEC.', '2S.B.', 'Assembly Room 1st' on the east; 97 x 85 ft; frame 'Gymnasium' to the south; Aug 1919 sheet 1: 'VICTOR HIGH SCHOOL', 'Assembly Room 1st', '2S.B.'; 91 x 86 ...
+- **Victor Iron Works (E. Victor Av. and Dewey St., block 24)** (inferred): Victor Iron Works (E. Victor Av. and Dewey St., block 24). As the Sanborn sheets draw it: Aug 1900 sheet 8: 'VICTOR IRON WORKS', 'Machine Shop', iron clad, 'Eng.', 'Cor.' at the west, one storey; 59 x 26 ft; Dec 1908 sheet 1: 'VICTOR IRON WORKS', 'Bl.Sm. 1st Machine Shop 2d', 'Foundry 1st Pattern Shop 2d', iron clad, 'ENG. 6HP.', 'UP. BLR.', cupola; 66 x 50 ft; centre 12 ft from 1900; Aug 1919 ...
+- **Jefferson mine shaft house (N. 1st St. at E. Victor Av.)** (inferred): Jefferson mine shaft house (N. 1st St. at E. Victor Av.). As the Sanborn sheets draw it: Aug 1900 sheet 8: 'JEFFERSON MINE. Closed', iron clad, 'IR. CH. 30'', 'Shaft' to the south-west; 40 x 32 ft; Dec 1908 sheet 1: 'THE JEFFERSON MINE (Closed)', 'ENG.', 'IR. CH. 30' AB. RF.'; same plan, 9 ft from 1900; Aug 1919 sheet 1: 'THE JEFFERSON MINE (OLD AND CLOSED)'; same plan, 1 ft from 1908. Position: ...
+- **Charlie Tar mine engine house and long building (N. 1st St. at E. Diamond Av.)** (inferred): Charlie Tar mine engine house and long building (N. 1st St. at E. Diamond Av.). As the Sanborn sheets draw it: Dec 1908 sheet 1: 'THE CHARLIE TAR MINE', 'NO LIGHTS. POWER: STEAM. FUEL: COAL. CITY WATER.', 'ENG. 10HP.', 'UP. BLR.', 'IR. CH. 8' AB. RF.', 'VACANT', '1-2'; 120 x 31 ft; Aug 1919 sheet 1: not drawn. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put ...
+- **Hay and feed warehouse east of N. Dewey St.** (inferred): Hay and feed warehouse east of N. Dewey St.. As the Sanborn sheets draw it: Dec 1908 sheet 1: 'Hay & Feed Ware Ho. (IRON CLAD)', '1-1 1/2', '18''; 130 x 50 ft; Aug 1919 sheet 1: the same, 5.5 ft from the 1908 trace (south edge assumed as 1908). Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or weaker ...
+- **Kony Ho mine shaft house (south of E. Victor Av.)** (inferred): Kony Ho mine shaft house (south of E. Victor Av.). As the Sanborn sheets draw it: Aug 1919 sheet 1: 'KONY HO MINE', 'NO WATCHMAN. HEAT: STEAM. POWER: STEAM...', iron clad, 'ENG. 50 H.P.', iron chimney; 45 x 23 ft; a frame 'ELEC. MOTOR' house to the north. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 Dec 2026 from fewer or ...
+- **Dance hall and saloon, 110-112 N. 1st St.** (inferred): Dance hall and saloon, 110-112 N. 1st St.. As the Sanborn sheets draw it: Aug 1900 sheet 8: 'Dance Hall & Sal.', frame, 1, 'OPEN UNDER 10''; 78 x 30 ft; Dec 1908 sheet 1: no building of this plan at the place (the helper, by eye on the panel; small frame units further north). Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit made on 1 ...
+- **Lincoln School (W. Independence Av. and S. 3rd St., Lawrence)** (inferred): Lincoln School (W. Independence Av. and S. 3rd St., Lawrence). As the Sanborn sheets draw it: Dec 1908 sheet 3 inset: 'LINCOLN SCHOOL', 'HEAT: STEAM - NO LIGHTS', brick, '2S.B.', block J, Lawrence Addition; 78 x 53 ft; Aug 1919 sheet 3 inset: 'BLDG NOT USED, DOORS & WINDOWS BOARDED UP'. Position: the outline traced by a research helper on 1 Dec 2026, the sheet's panel put on the ground by a fit ...
+- **Golconda mine shaft house (719-720 W. Victor Av., Golconda Addition)** (inferred): Golconda mine shaft house (719-720 W. Victor Av., Golconda Addition). As the Sanborn sheets draw it: Aug 1900 sheet 8 (Golconda panel): 'GOLCONDA P.& P. G.M. Co.', 'CITY WATER. POWER: GASOLINE. LIGHTS: ELEC. 2 GASOL. ENG'S. 1 AIR COMPRESSOR. 1 HOIST.', 'COR. IR. CL.', 'Shaft'; two offset parts, 61 x 32 ft; Dec 1908 sheet 6 inset: 'THE GOLCONDA P.& P. GOLD MINING CO. (CLOSED)'; Aug 1919 sheet 6 ...
 
 ## Buildings
 

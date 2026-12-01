@@ -2057,9 +2057,9 @@
     "id": "place:adelaide",
     "name": "Adelaide (first site, to the flood of 1895)",
     "grade": "inferred",
-    "error_ft": 300,
+    "error_ft": 1000,
     "kind": "stop",
-    "basis": "The Florence and Cripple Creek's timetable of 2 June 1895 prints Adelaide, a telegraph station, 17.4 miles from Florence. The pin is at 17.4 miles by the stationing of the railway's own survey of 1894, which the timetable's miles match (the Victor depot is 34.56 miles by stationing and 34.6 in the timetable). That falls on the surveyed line on the valley floor, 325 ft from the present road, and 124 ft from the mouth of East Fork Eightmile Creek. N. D. Holmes's guide to the line for the Rocky Mountain Railroad Club (2013), a modern compilation from two books not held here; no company station list has been found, says this first Adelaide was destroyed by the flood of 30 July 1895 and the station rebuilt down the canyon. The pin stood 1,100 ft from here before, measured along the atlas's line, which is shorter than the surveyed one. Newspapers of the time (read on the page images) bear out the flood: on the evening of 30 July 1895 a cloudburst carried away the hotel at Adelaide and drowned three people in it, Mrs. Carr the landlady, Lee Tracy and a man named Watson (Rocky Mountain News and Colorado Daily Chieftain, 1 August 1895). None found says the station was moved; that still rests on Holmes. The first line here was patched and used until the high line opened on 27 June 1896, so the move, if there was one, may belong to 1896 and not 1895.",
+    "basis": "The Florence and Cripple Creek's timetable of 2 June 1895 prints Adelaide, a telegraph station, 17.4 miles from Florence. The pin is at 17.4 miles by the stationing of the railway's own survey of 1894, which the timetable's miles match (the Victor depot is 34.56 miles by stationing and 34.6 in the timetable). That falls on the surveyed line on the valley floor, 325 ft from the present road, and 124 ft from the mouth of East Fork Eightmile Creek. N. D. Holmes's guide to the line for the Rocky Mountain Railroad Club (2013), a modern compilation from two books not held here; no company station list has been found, says this first Adelaide was destroyed by the flood of 30 July 1895 and the station rebuilt down the canyon. The pin stood 1,100 ft from here before, measured along the atlas's line, which is shorter than the surveyed one. Newspapers of the time (read on the page images) bear out the flood: on the evening of 30 July 1895 a cloudburst carried away the hotel at Adelaide and drowned three people in it, Mrs. Carr the landlady, Lee Tracy and a man named Watson (Rocky Mountain News and Colorado Daily Chieftain, 1 August 1895). None found says the station was moved; that still rests on Holmes. The first line here was patched and used until the high line opened on 27 June 1896, so the move, if there was one, may belong to 1896 and not 1895. Note of 1 Dec 2026 (night): the railway's mile 17.4, counted from the Denver and Rio Grande's depot at Florence, falls about 960 ft down the canyon from this pin. The pin is kept, because it sits on the only wide level ground here, a flat about 590 ft long at the mouth of the East Fork, which fits the later descriptions; but the margin is widened to 1,000 ft to cover the mileage.",
     "sources": [
      "source:official-guide-timetables",
      "source:fcc-survey-1894",
@@ -2069,7 +2069,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
@@ -2191,17 +2191,17 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.108159,
-     38.63326
+     -105.110997,
+     38.632903
     ]
    },
    "properties": {
     "id": "place:wilbur",
     "name": "Wilbur",
     "grade": "inferred",
-    "error_ft": 500,
+    "error_ft": 400,
     "kind": "stop",
-    "basis": "The Florence and Cripple Creek's timetable of 2 June 1895 prints Wilbur, a telegraph station, 25.3 miles from Florence. The pin is at 25.3 miles by the stationing of the railway's own survey of 1894, which the timetable's miles match, on the bench the present road follows on the south side of the valley. N. D. Holmes's guide to the line for the Rocky Mountain Railroad Club (2013), a modern compilation from two books not held here; no company station list has been found, describes a depot, siding, tank and coaling dock with foundations north-west of the road, and his driving distance puts it 650 ft down the valley, where the floor is wide; the station is taken to lie between the two. The pin stood about 280 ft from here before, measured along the atlas's line. Note: the atlas's line here runs on the creek floor up to 100 ft from the surveyed bench.",
+    "basis": "The Florence and Cripple Creek's timetable of 2 June 1895 prints Wilbur, a telegraph station, 25.3 miles from Florence. The pin is at 25.3 miles by the stationing of the railway's own survey of 1894, which the timetable's miles match, on the bench the present road follows on the south side of the valley. N. D. Holmes's guide to the line for the Rocky Mountain Railroad Club (2013), a modern compilation from two books not held here; no company station list has been found, describes a depot, siding, tank and coaling dock with foundations north-west of the road, and his driving distance puts it 650 ft down the valley, where the floor is wide; the station is taken to lie between the two. The pin stood about 280 ft from here before, measured along the atlas's line. The atlas's line here ran on the creek floor up to 130 ft from the surveyed bench until 1 Dec 2026, when it was put on the road's line. Note of 1 Dec 2026 (night): the pin is moved 820 ft down the valley. The railway counted its miles from the Denver and Rio Grande's depot at Florence, about a quarter of a mile before its own survey began, so mile 25.3 is not the survey's station of that number, which is where the pin stood, but a point 820 ft short of it. Chained along the survey of 1894, back from the Victor depot, and back 14.96 miles from Cripple Creek by the railway's track record of 1913, that point comes out within about 100 ft. The ground agrees: on the 1 m lidar, along the surveyed bench, the grade eases to about 3 per cent and the level ground widens to 70 to 135 ft for some 900 ft just down the valley from the new point, room for the siding, tank and coal dock later writers describe, and nearer the driving distance given above; the place the pin stood before is on 4 to 5 per cent with no widening. Inferred; good to about 400 ft. The depot's own site is not found.",
     "sources": [
      "source:official-guide-timetables",
      "source:fcc-survey-1894",
@@ -2210,7 +2210,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
@@ -2260,17 +2260,17 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.128334,
-     38.680577
+     -105.127024,
+     38.684588
     ]
    },
    "properties": {
     "id": "place:alta-vista",
     "name": "Alta Vista",
     "grade": "inferred",
-    "error_ft": 800,
+    "error_ft": 600,
     "kind": "stop",
-    "basis": "On the 1 m lidar the line climbs at 3.5 to 3.8 per cent to this point and is level for the next 1.6 miles; benches join and leave the line just beyond, and the bench is up to 120 ft wide. N. D. Holmes's guide to the line for the Rocky Mountain Railroad Club (2013), a modern compilation from two books not held here; no company station list has been found, calls Alta Vista the top of the four per cent grade and the end of the helper district, with yard tracks, a wye, depot and tank, and his driving distance falls here. His milepost (31.4) would put it 3,200 ft further on, where the bench is narrow and nothing joins it: not settled, hence the wide margin.",
+    "basis": "On the 1 m lidar the line climbs at 3.5 to 3.8 per cent to this point and is level for the next 1.6 miles; benches join and leave the line just beyond, and the bench is up to 120 ft wide. N. D. Holmes's guide to the line for the Rocky Mountain Railroad Club (2013), a modern compilation from two books not held here; no company station list has been found, calls Alta Vista the top of the four per cent grade and the end of the helper district, with yard tracks, a wye, depot and tank, and his driving distance falls here. His milepost (31.4) would put it 3,200 ft further on, where the bench is narrow and nothing joins it: not settled, hence the wide margin. Note of 1 Dec 2026 (night): the pin is moved 1,510 ft further on, onto the level. Measured on the 1 m lidar the four per cent climb ends at 30.07 miles along the drawn line, where the pin stood; about 1,150 ft at about one per cent follow, and the line is level from 30.30 miles, at 9,705 ft. The railway's own mile 31.3 (its roster of 1895, as a book of 1976 prints it) falls 650 ft onto that level when the miles are counted from the Denver and Rio Grande's depot at Florence, the count that puts Vesta Junction, Tunnel No. 1 and the Victor and Cripple Creek depots within 65 ft of their printed miles; chained along the survey of 1894 and chained back 3.3 miles from the Victor depot it comes out within 80 ft. So the doubt noted above is answered: the pin held before marked the end of the steep climb, not the summit, and the words above about 'this point' describe that earlier pin. The station's own site is still not found: no yard bench for the four tracks later writers give it, no wye and no building site shows on the lidar within half a mile, and the old maps held letter no station here. Good to about 600 ft.",
     "sources": [
      "source:lidar-3dep",
      "source:rmrc-fcc-guide",
@@ -2278,11 +2278,11 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
-      "milepost": null
+      "milepost": 31.3
      }
     ],
     "summary": "The head of the long climb out of Phantom Canyon, where helper engines were cut off; placed at the top of the grade on the lidar.",
@@ -2303,9 +2303,9 @@
     "id": "place:hollywood",
     "name": "Hollywood (South Victor)",
     "grade": "inferred",
-    "error_ft": 400,
+    "error_ft": 600,
     "kind": "siding",
-    "basis": "A siding of 925 ft below a townsite also called South Victor, according to N. D. Holmes's guide to the line for the Rocky Mountain Railroad Club (2013), a modern compilation from two books not held here; no company station list has been found. Placed at his milepost 34.1 on the 1894 survey's stationing, which falls in a stretch of nearly half a mile where the bench is about 120 ft wide on the lidar. The USGS names list has 'Hollywood' 412 ft off the line a little further on.",
+    "basis": "A siding of 925 ft below a townsite also called South Victor, according to N. D. Holmes's guide to the line for the Rocky Mountain Railroad Club (2013), a modern compilation from two books not held here; no company station list has been found. Placed at his milepost 34.1 on the 1894 survey's stationing, which falls in a stretch of nearly half a mile where the bench is about 120 ft wide on the lidar. The USGS names list has 'Hollywood' 412 ft off the line a little further on. Note of 1 Dec 2026 (night): the list of 1901 puts the station about 530 ft back toward Florence from this pin. The pin is kept on the one wide level stretch hereabouts, about 560 ft long, and the margin is widened to 600 ft.",
     "sources": [
      "source:rmrc-fcc-guide",
      "source:fcc-survey-1894",
@@ -2314,7 +2314,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
