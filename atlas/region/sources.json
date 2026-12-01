@@ -884,5 +884,13 @@
   "url": "https://catalog.archives.gov/",
   "date": "1915-1920",
   "accessed": "2026-12-01"
+ },
+ {
+  "id": "source:osm-phantom-canyon-road",
+  "kind": "map",
+  "title": "OpenStreetMap, Phantom Canyon Road (35 ways joined, Florence mesa to Victor), used as the centreline of the old railway bench for measuring gaps in it on the lidar (research/victor/v48-fcc-bridges.md)",
+  "holder": "OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/",
+  "accessed": "2026-12-01"
  }
 ]

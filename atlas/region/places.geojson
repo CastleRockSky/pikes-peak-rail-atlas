@@ -459,7 +459,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-23",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -473,8 +473,9 @@
      "The tunnel numbering: sources disagree on which tunnels survive and how they are numbered. No. 4 here rests on the length alone.",
      "Dates of the line (opened April 1901, abandoned about 1920 to 1922) are from secondary sources and need a primary one.",
      "The portals read off the lidar are about 440 ft apart, against 521 ft in the library caption and about 530 ft on the map trace; the approach cuts may hide the true portals.",
-     "The trestle carried from the photograph to the ground comes out about 500 ft long and up to 70 ft high, but its far end misses the grade by about 45 ft, so its course is good only to about 100 ft. A second photograph, or the trestle footings on the ground, would fix it.",
-     "The portal was taken as 16 ft wide and 19 ft from rail to crown to give the photograph its scale. That is an assumption, not a measurement; the bore still exists and could be measured."
+     "The trestle was re-measured on the lidar on 1 Dec 2026, along the railway's own line: about 330 ft long (280 to 370 ft) and about 71 ft high, its ends inferred. The earlier figure of about 500 ft, carried down from a photograph, is withdrawn. The trestle footings on the ground, or the railway's valuation sheet, would fix the length.",
+     "The portal was taken as 16 ft wide and 19 ft from rail to crown to give the photograph its scale. That is an assumption, not a measurement; the bore still exists and could be measured.",
+     "The camera station of McClure's photograph (MCC-83) needs solving again: it was fitted to a wrong line. The trestle's north end (where the rock ends) wants a look on the ground, and the railway's valuation sheet for this mile would give the bridge's lettered length."
     ]
    }
   },
@@ -2549,7 +2550,7 @@
     "grade": "measured",
     "error_ft": 30,
     "kind": "bridge",
-    "basis": "The bridge stands and carries Phantom Canyon Road; its ends are taken from the modern map (OpenStreetMap way 42789435, 224 ft long), each good to about 30 ft, and on the 1 m lidar the creek is 57 ft below the grade here. The Colorado bridge inventory form of 1984 (a later account, from a field inspection in 1983; read on the page) describes a steel deck girder bridge of three 69 ft spans on two laced steel towers, 210 ft overall, calls it the railway's Bridge No. 10, gives its completion as April 1894, and places it in the south-west quarter of section 14, township 17 south, range 69 west, which is here. Doubt: the atlas takes the road hereabouts to be the high line of 1896 and puts the first line of 1894 on the valley floor, with the split between them unsure just here; a bridge of April 1894 at this height bears on that and has not been worked out. The date is the form's, not a record of the time. Wilkins's book of 1976 (a later account, read on the page by a helper) says the Adelaide loop crossed the canyon on a trestle 56 ft high, half a mile up the fork from the station at 17.4 miles (p. 34); the creek here is 56 to 57 ft below the grade on the lidar and the crossing is at mile 17.98, so that trestle stood where this bridge stands (inferred). The book also says the high line of 1896 rejoined the first track inside the East Fork (p. 80): if so the loop here was the line of 1894 kept in use, which goes some way to answer the doubt above; inferred, from the book alone.",
+    "basis": "The bridge stands and carries Phantom Canyon Road; its ends are taken from the modern map (OpenStreetMap way 42789435, 224 ft long), each good to about 30 ft, and on the 1 m lidar the creek is 57 ft below the grade here. The Colorado bridge inventory form of 1984 (a later account, from a field inspection in 1983; read on the page) describes a steel deck girder bridge of three 69 ft spans on two laced steel towers, 210 ft overall, calls it the railway's Bridge No. 10, gives its completion as April 1894, and places it in the south-west quarter of section 14, township 17 south, range 69 west, which is here. Doubt: the atlas takes the road hereabouts to be the high line of 1896 and puts the first line of 1894 on the valley floor, with the split between them unsure just here; a bridge of April 1894 at this height bears on that and has not been worked out. The date is the form's, not a record of the time. Wilkins's book of 1976 (a later account, read on the page by a helper) says the Adelaide loop crossed the canyon on a trestle 56 ft high, half a mile up the fork from the station at 17.4 miles (p. 34); the creek here is 56 to 57 ft below the grade on the lidar and the crossing is at mile 17.98, so that trestle stood where this bridge stands (inferred). The book also says the high line of 1896 rejoined the first track inside the East Fork (p. 80): if so the loop here was the line of 1894 kept in use, which goes some way to answer the doubt above; inferred, from the book alone. Note of 1 Dec 2026: the same form carries a highway structure number, 'FRCO 10-224'. So 'Bridge No. 10' may be the county's number and not the railway's; the form does not say, and this is only a doubt.",
     "sources": [
      "source:osm-railways",
      "source:lidar-3dep",
@@ -2558,7 +2559,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
@@ -5285,15 +5286,16 @@
     "grade": "inferred",
     "error_ft": 30,
     "kind": "bridge",
-    "basis": "Wilkins's book of 1976, a later account, says a bridge 110 ft long and 45 ft above Eight Mile Creek, a mile north of Wilbur, burned on 15 April 1904 and was rebuilt with steel girders (p. 131, read on the page by the helper). On the 1 m lidar the line crosses the creek once between Wilbur and Loop, at mile 26.27 by the stationing of the 1894 survey, 0.97 mile past Wilbur: an opening in the grade 246 ft long with its approach slopes and 31 ft deep, where Phantom Canyon Road now crosses on a bridge of about 114 ft. That this is the book's bridge is inferred, and strongly: there is no other crossing in that mile. The ends given are the road bridge's, good to about 30 ft. The book's 45 ft is more than the 31 ft measured; not explained. The length, height and dates are the book's. The book was read and the line measured by a helper; the atlas's editor looked at the pictures of the crossing and did not read the book.",
+    "basis": "Wilkins's book of 1976, a later account, says a bridge 110 ft long and 45 ft above Eight Mile Creek, a mile north of Wilbur, burned on 15 April 1904 and was rebuilt with steel girders (p. 131, read on the page by the helper). On the 1 m lidar the line crosses the creek once between Wilbur and Loop, at mile 26.27 by the stationing of the 1894 survey, 0.97 mile past Wilbur: an opening in the grade 246 ft long with its approach slopes and 31 ft deep, where Phantom Canyon Road now crosses on a bridge of about 114 ft. That this is the book's bridge is inferred, and strongly: there is no other crossing in that mile. The ends given are the road bridge's, good to about 30 ft. The book's 45 ft is more than the 31 ft measured; not explained. The length, height and dates are the book's. The book was read and the line measured by a helper; the atlas's editor looked at the pictures of the crossing and did not read the book. Note of 1 Dec 2026: measured again square across the creek, along the road that runs on the bench, the opening is 121 ft from bank to bank (102 ft at a stricter test) and 33 ft deep. The 246 ft given above was taken on the skew of the drawn line and included the approach slopes; 121 ft is the better figure and sits close to the book's 110 ft. Two papers of 1898, as a helper read them, call the bridge here 160 to 180 ft and lately replaced in iron or steel, which the ground does not settle.",
     "sources": [
      "source:lidar-3dep",
      "source:wilkins-fcc-1976",
-     "source:fcc-survey-1894"
+     "source:fcc-survey-1894",
+     "source:osm-phantom-canyon-road"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
@@ -5306,7 +5308,7 @@
     "local": {
      "length_ft": 110,
      "height_ft": 31,
-     "opening_ft": 246,
+     "opening_ft": 121,
      "ends": [
       [
        -105.112387,
@@ -6682,6 +6684,300 @@
      ],
      "length_ft": 59,
      "bridge_number": "4-A"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.119211,
+     38.51756
+    ]
+   },
+   "properties": {
+    "id": "place:fcc-crossing-below-tunnel-1",
+    "name": "Creek crossing below Tunnel No. 1 (Florence and Cripple Creek)",
+    "grade": "inferred",
+    "error_ft": 25,
+    "kind": "bridge",
+    "basis": "Measured by a research helper on 1 December 2026 on the 1 m lidar, along the centreline of Phantom Canyon Road, which runs on the railway's bench: a gap in the bench 46 ft from bank to bank and up to 14 ft deep, about 10.6 miles from Florence along the line as drawn. Today: road bridge (about 55 ft long on the modern map) in the gap of the bench. The gap is measured; that a railway bridge or trestle stood in it is inferred (the line had to cross here), with middling confidence. Its length and type are not known: the figure is the opening, not a bridge. A book of 1976 captions a photograph 'between the Twin Bridges' somewhere near here, and a guide of 2013 speaks of wooden pony trusses about its milepost 12; neither gives a place, and whether this is one of that pair is a guess. The lidar cannot show whether today's road bridge stands on the railway's abutments. Ends good to about 25 ft. The atlas's drawn line lay off the bench here and was moved onto the road's line on 1 Dec 2026.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-phantom-canyon-road",
+     "source:wilkins-fcc-1976"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:florence-and-cripple-creek",
+      "milepost": null
+     }
+    ],
+    "summary": "A place where the line crossed the creek in Phantom Canyon: a gap in the old grade 46 ft long and 14 ft deep, where the road now crosses on a bridge. What kind of railway bridge stood here is not known.",
+    "valid_from": 1894,
+    "valid_to": 1912,
+    "local": {
+     "ends": [
+      [
+       -105.119154,
+       38.517516
+      ],
+      [
+       -105.119268,
+       38.517605
+      ]
+     ],
+     "opening_ft": 46,
+     "height_ft": 14
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.124041,
+     38.51955
+    ]
+   },
+   "properties": {
+    "id": "place:fcc-crossing-east-of-tunnel-1",
+    "name": "Creek crossing just east of Tunnel No. 1 (Florence and Cripple Creek)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "bridge",
+    "basis": "Measured by a research helper on 1 December 2026 on the 1 m lidar, along the centreline of Phantom Canyon Road, which runs on the railway's bench: a gap in the bench 46 ft from bank to bank and up to 18 ft deep, about 11.0 miles from Florence along the line as drawn. Today: road bridge (about 39 ft long on the modern map) in the gap, 120-180 ft east of the east portal. The gap is measured; that a railway bridge or trestle stood in it is inferred (the line had to cross here), and it is fairly sure. Its length and type are not known: the figure is the opening, not a bridge. A guide of 2013 speaks of a wooden pony truss by the tunnel, and a book of 1976 says a 'Bridge 11A' burned on 8 March 1906; whether either is this crossing is a guess. The tunnel lies 120 to 180 ft to the west, which makes the measurement rougher here. The lidar cannot show whether today's road bridge stands on the railway's abutments. Ends good to about 40 ft.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-phantom-canyon-road",
+     "source:wilkins-fcc-1976"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:florence-and-cripple-creek",
+      "milepost": null
+     }
+    ],
+    "summary": "A place where the line crossed the creek in Phantom Canyon: a gap in the old grade 46 ft long and 18 ft deep, where the road now crosses on a bridge. What kind of railway bridge stood here is not known.",
+    "valid_from": 1894,
+    "valid_to": 1912,
+    "local": {
+     "ends": [
+      [
+       -105.12396,
+       38.519551
+      ],
+      [
+       -105.124121,
+       38.519549
+      ]
+     ],
+     "opening_ft": 46,
+     "height_ft": 18
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.125707,
+     38.528813
+    ]
+   },
+   "properties": {
+    "id": "place:fcc-crossing-mile-11-9",
+    "name": "Creek crossing about a mile above Tunnel No. 1 (Florence and Cripple Creek)",
+    "grade": "inferred",
+    "error_ft": 25,
+    "kind": "bridge",
+    "basis": "Measured by a research helper on 1 December 2026 on the 1 m lidar, along the centreline of Phantom Canyon Road, which runs on the railway's bench: a gap in the bench 72 ft from bank to bank and up to 14 ft deep, about 11.9 miles from Florence along the line as drawn. Today: road bridge (about 111 ft long on the modern map) on the bench. The gap is measured; that a railway bridge or trestle stood in it is inferred (the line had to cross here), with middling confidence. Its length and type are not known: the figure is the opening, not a bridge. No list or photograph has been matched to it. A short curved bench beside the road just south of the crossing is unexplained. The lidar cannot show whether today's road bridge stands on the railway's abutments. Ends good to about 25 ft. The atlas's drawn line lay off the bench here and was moved onto the road's line on 1 Dec 2026.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-phantom-canyon-road",
+     "source:wilkins-fcc-1976"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:florence-and-cripple-creek",
+      "milepost": null
+     }
+    ],
+    "summary": "A place where the line crossed the creek in Phantom Canyon: a gap in the old grade 72 ft long and 14 ft deep, where the road now crosses on a bridge. What kind of railway bridge stood here is not known.",
+    "valid_from": 1894,
+    "valid_to": 1912,
+    "local": {
+     "ends": [
+      [
+       -105.125649,
+       38.528725
+      ],
+      [
+       -105.125765,
+       38.528901
+      ]
+     ],
+     "opening_ft": 72,
+     "height_ft": 14
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.12549,
+     38.534076
+    ]
+   },
+   "properties": {
+    "id": "place:fcc-crossing-mile-12-7",
+    "name": "Creek crossing below the start of the high line (Florence and Cripple Creek)",
+    "grade": "inferred",
+    "error_ft": 25,
+    "kind": "bridge",
+    "basis": "Measured by a research helper on 1 December 2026 on the 1 m lidar, along the centreline of Phantom Canyon Road, which runs on the railway's bench: a gap in the bench 62 ft from bank to bank and up to 23 ft deep, about 12.7 miles from Florence along the line as drawn. Today: road bridge (about 78 ft long on the modern map) on the bench. The gap is measured; that a railway bridge or trestle stood in it is inferred (the line had to cross here), with middling confidence. Its length and type are not known: the figure is the opening, not a bridge. No list or photograph has been matched to it. The lidar cannot show whether today's road bridge stands on the railway's abutments. Ends good to about 25 ft. The atlas's drawn line lay off the bench here and was moved onto the road's line on 1 Dec 2026.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-phantom-canyon-road",
+     "source:wilkins-fcc-1976"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:florence-and-cripple-creek",
+      "milepost": null
+     }
+    ],
+    "summary": "A place where the line crossed the creek in Phantom Canyon: a gap in the old grade 62 ft long and 23 ft deep, where the road now crosses on a bridge. What kind of railway bridge stood here is not known.",
+    "valid_from": 1894,
+    "valid_to": 1912,
+    "local": {
+     "ends": [
+      [
+       -105.125472,
+       38.533992
+      ],
+      [
+       -105.125509,
+       38.534161
+      ]
+     ],
+     "opening_ft": 62,
+     "height_ft": 23
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.112414,
+     38.543788
+    ]
+   },
+   "properties": {
+    "id": "place:fcc-high-line-gulch-bridge",
+    "name": "Bridge over a side gulch on the high line of 1896 (Florence and Cripple Creek)",
+    "grade": "inferred",
+    "error_ft": 25,
+    "kind": "bridge",
+    "basis": "Measured by a research helper on 1 December 2026 on the 1 m lidar, along the centreline of Phantom Canyon Road, which runs on the railway's bench: a gap in the bench 154 ft from bank to bank and up to 37 ft deep, about 14.1 miles from Florence along the line as drawn. Today: road bridge (about 117 ft long on the modern map), gulch 37 ft deep. The gap is measured; that a railway bridge or trestle stood in it is inferred (the line had to cross here), and it is fairly sure. Its length and type are not known: the figure is the opening, not a bridge. It is on the high line the railway built in 1896 after the flood of 1895; the opening is 72 ft at the stricter 6 ft test, so the bridge itself may have been much shorter than the gap. The lidar cannot show whether today's road bridge stands on the railway's abutments. Ends good to about 25 ft.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-phantom-canyon-road",
+     "source:wilkins-fcc-1976"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:florence-and-cripple-creek",
+      "milepost": null
+     }
+    ],
+    "summary": "A place where the line crossed a side gulch in Phantom Canyon: a gap in the old grade 154 ft long and 37 ft deep, where the road now crosses on a bridge. What kind of railway bridge stood here is not known.",
+    "valid_from": 1896,
+    "valid_to": 1912,
+    "local": {
+     "ends": [
+      [
+       -105.112559,
+       38.543609
+      ],
+      [
+       -105.112207,
+       38.543921
+      ]
+     ],
+     "opening_ft": 154,
+     "height_ft": 37
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.089933,
+     38.561528
+    ]
+   },
+   "properties": {
+    "id": "place:fcc-high-line-creek-crossing",
+    "name": "Creek crossing on the high line below Adelaide (Florence and Cripple Creek)",
+    "grade": "inferred",
+    "error_ft": 25,
+    "kind": "bridge",
+    "basis": "Measured by a research helper on 1 December 2026 on the 1 m lidar, along the centreline of Phantom Canyon Road, which runs on the railway's bench: a gap in the bench 125 ft from bank to bank and up to 23 ft deep, about 16.3 miles from Florence along the line as drawn. Today: road bridge (about 149 ft long on the modern map) in the gap. The gap is measured; that a railway bridge or trestle stood in it is inferred (the line had to cross here), and it is fairly sure. Its length and type are not known: the figure is the opening, not a bridge. A book of 1976 says the high line 'crossed to the east side of the creek' above Adelaide's old site (p. 80, as a helper read it), which fits this crossing. The lidar cannot show whether today's road bridge stands on the railway's abutments. Ends good to about 25 ft.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-phantom-canyon-road",
+     "source:wilkins-fcc-1976"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:florence-and-cripple-creek",
+      "milepost": null
+     }
+    ],
+    "summary": "A place where the line crossed the creek in Phantom Canyon: a gap in the old grade 125 ft long and 23 ft deep, where the road now crosses on a bridge. What kind of railway bridge stood here is not known.",
+    "valid_from": 1896,
+    "valid_to": 1912,
+    "local": {
+     "ends": [
+      [
+       -105.089882,
+       38.561364
+      ],
+      [
+       -105.089913,
+       38.561698
+      ]
+     ],
+     "opening_ft": 125,
+     "height_ft": 23
     }
    }
   },

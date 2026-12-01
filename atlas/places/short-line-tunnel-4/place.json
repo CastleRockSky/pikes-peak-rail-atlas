@@ -12,7 +12,7 @@
  ],
  "status": "reviewed",
  "contributor": "project",
- "updated": "2026-11-23",
+ "updated": "2026-12-01",
  "kind": "tunnel",
  "geometry": {
   "type": "Point",
@@ -33,7 +33,8 @@
   "The tunnel numbering: sources disagree on which tunnels survive and how they are numbered. No. 4 here rests on the length alone.",
   "Dates of the line (opened April 1901, abandoned about 1920 to 1922) are from secondary sources and need a primary one.",
   "The portals read off the lidar are about 440 ft apart, against 521 ft in the library caption and about 530 ft on the map trace; the approach cuts may hide the true portals.",
-  "The trestle carried from the photograph to the ground comes out about 500 ft long and up to 70 ft high, but its far end misses the grade by about 45 ft, so its course is good only to about 100 ft. A second photograph, or the trestle footings on the ground, would fix it.",
-  "The portal was taken as 16 ft wide and 19 ft from rail to crown to give the photograph its scale. That is an assumption, not a measurement; the bore still exists and could be measured."
+  "The trestle was re-measured on the lidar on 1 Dec 2026, along the railway's own line: about 330 ft long (280 to 370 ft) and about 71 ft high, its ends inferred. The earlier figure of about 500 ft, carried down from a photograph, is withdrawn. The trestle footings on the ground, or the railway's valuation sheet, would fix the length.",
+  "The portal was taken as 16 ft wide and 19 ft from rail to crown to give the photograph its scale. That is an assumption, not a measurement; the bore still exists and could be measured.",
+  "The camera station of McClure's photograph (MCC-83) needs solving again: it was fitted to a wrong line. The trestle's north end (where the rock ends) wants a look on the ground, and the railway's valuation sheet for this mile would give the bridge's lettered length."
  ]
 }

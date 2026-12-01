@@ -13,7 +13,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | Tunnel No. 4, the bore | 1901 to ? | measured | 40 ft |  |  |
 | North portal | 1901 to ? | measured | 35 ft | 1° |  |
 | South portal | 1901 to ? | measured | 35 ft | 181° |  |
-| Curved timber trestle at the south portal | 1901 to ? | inferred | 100 ft |  |  |
+| Curved timber trestle at the south portal (South Cheyenne Creek) | 1901 to ? | inferred | 30 ft |  |  |
 | Grade beyond the trestle | 1901 to ? | measured | 15 ft |  |  |
 
 ### What each rests on
@@ -21,8 +21,8 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 - **Tunnel No. 4, the bore** (measured): OpenStreetMap trace of the road through the tunnel; the road is on the railway grade.
 - **North portal** (measured): Where the grade enters the ridge on the shaded lidar.
 - **South portal** (measured): Where the grade enters the ridge on the shaded lidar.
-- **Curved timber trestle at the south portal** (inferred): Its line is the middle of the track in McClure's photograph (MCC-83), carried down each sight line from the solved camera to rail level. The camera is good only to about 150 ft, and the line shows it: the far end comes down about 45 ft short of the grade it must have joined and 17 ft in the air. So the course is good to perhaps 100 ft, and the length (about 500 ft) and height (up to about 70 ft) ...
-- **Grade beyond the trestle** (measured): The grade beyond the trestle's far end, traced on the shaded lidar (south-portal reading).
+- **Curved timber trestle at the south portal (South Cheyenne Creek)** (inferred): Re-measured on 1 December 2026 on the 1 m lidar, along the railway's own line. Out of the south portal the ground is at grade for about 120 ft, first in a rock notch and then on a flat the road now turns on; it then falls 43 ft in 50 ft. It is 70.5 ft below rail level at the deepest point on the line, and comes back to grade at the tip of a narrow embankment, 15 to 26 ft high, which today's road ...
+- **Grade beyond the trestle** (measured): The grade beyond the trestle's south end, redrawn on 1 December 2026: first the narrow embankment the road does not use, about 130 ft, then the road in a rock cut, both within 1 ft of a 3.69 per cent grade fitted on the 1 m lidar. The line held before was not a bench: it crossed the hollow 27 to 59 ft below the grade.
 
 ## Photographs
 
@@ -33,7 +33,7 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 
 | Photograph | Level | Looks | Lens | Status |
 |---|---|---|---|---|
-| Tunnel No. 4 and its trestle, from beside the track to the south-east | solved (inferred) | 327° | 51° | Solved, loosely. The camera stood beside the track about 430 ft east of the trestle, on the bank about 15 ft above the rails, looking north-west at the south portal 720 ... |
+| Tunnel No. 4 and its trestle, from beside the track to the south-east | pin (inferred) | 327° | 51° | Solved, loosely. The camera stood beside the track about 430 ft east of the trestle, on the bank about 15 ft above the rails, looking north-west at the south portal 720 ... |
 
 ## Maps and aerial photographs laid on the ground
 
@@ -47,5 +47,6 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 - The tunnel numbering: sources disagree on which tunnels survive and how they are numbered. No. 4 here rests on the length alone.
 - Dates of the line (opened April 1901, abandoned about 1920 to 1922) are from secondary sources and need a primary one.
 - The portals read off the lidar are about 440 ft apart, against 521 ft in the library caption and about 530 ft on the map trace; the approach cuts may hide the true portals.
-- The trestle carried from the photograph to the ground comes out about 500 ft long and up to 70 ft high, but its far end misses the grade by about 45 ft, so its course is good only to about 100 ft. A second photograph, or the trestle footings on the ground, would fix it.
+- The trestle was re-measured on the lidar on 1 Dec 2026, along the railway's own line: about 330 ft long (280 to 370 ft) and about 71 ft high, its ends inferred. The earlier figure of about 500 ft, carried down from a photograph, is withdrawn. The trestle footings on the ground, or the railway's valuation sheet, would fix the length.
 - The portal was taken as 16 ft wide and 19 ft from rail to crown to give the photograph its scale. That is an assumption, not a measurement; the bore still exists and could be measured.
+- The camera station of McClure's photograph (MCC-83) needs solving again: it was fitted to a wrong line. The trestle's north end (where the rock ends) wants a look on the ground, and the railway's valuation sheet for this mile would give the bridge's lettered length.
