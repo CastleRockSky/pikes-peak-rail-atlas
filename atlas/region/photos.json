@@ -11484,7 +11484,7 @@
   "status": "reviewed",
   "contributor": "project",
   "updated": "2026-12-01",
-  "notes": "Seen: looking along a curved timber trestle that hugs the foot of a cliff on the left, the creek in its bed to the right, rock walls and a spire above; a train stands on the grade beyond, in the middle distance. Framed bents show under the deck; guard rails inside the running rails; a water barrel platform at the deck's edge. Lettered on the plate: '426. NARROWS, PHANTOM CANON, ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' Which of the Narrows' crossings this is has not been settled.",
+  "notes": "Seen: looking along a curved timber trestle that hugs the foot of a cliff on the left, the creek in its bed to the right, rock walls and a spire above; a train stands on the grade beyond, in the middle distance. Framed bents show under the deck; guard rails inside the running rails; a water barrel platform at the deck's edge. Lettered on the plate: '426. NARROWS, PHANTOM CANON, ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' A skyline fit of 1 Dec 2026 puts it at the first of the Narrows' four crossings, with middling confidence.",
   "holder": "Denver Public Library, Western History Collection",
   "call_number": "MCC-426",
   "url": "https://digital.denverlibrary.org/nodes/view/1123209",
@@ -11498,7 +11498,9 @@
   "thumb": "img/collection/t/dpl-mcc-426.jpg",
   "w": 1779,
   "h": 2200,
-  "shows": [],
+  "shows": [
+   "place:fcc-narrows-crossing-1"
+  ],
   "topics": [
    "Florence and Cripple Creek",
    "trestle",
@@ -11510,7 +11512,15 @@
    "form": "photograph",
    "library": true,
    "library_batch": "2026-12-01-phantom-canyon",
-   "source_file": "research/library/phantom-canyon/dpl-mcc-426.jpg"
+   "source_file": "research/library/phantom-canyon/dpl-mcc-426.jpg",
+   "places": [
+    {
+     "place": "place:fcc-narrows-crossing-1",
+     "name": "The Narrows, creek crossing 1 of 4 (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "Captioned 'Narrows'; tied to this crossing by a skyline fit against the lidar, 1 December 2026 (a loose fit)."
+    }
+   ]
   }
  },
  {
@@ -11524,7 +11534,7 @@
   "status": "reviewed",
   "contributor": "project",
   "updated": "2026-12-01",
-  "notes": "Seen: a square granite pillar with one tall tree on its top; the track on a lower level crosses the creek's slot beside it on a timber trestle of framed bents two storeys high, standing on a dry-stone footing, and curves round into the foreground; a passenger train stands on an upper level of track on the hillside just behind. Lettered on the plate: '448. LONE TREE ROCK, PHANTOM CANON, F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' Two levels of track this close together mean the Loop above Wilbur; exactly where has not been settled.",
+  "notes": "Seen: a square granite pillar with one tall tree on its top; the track on a lower level crosses the creek's slot beside it on a timber trestle of framed bents two storeys high, standing on a dry-stone footing, and curves round into the foreground; a passenger train stands on the track beyond the trestle, higher in the picture. Lettered on the plate: '448. LONE TREE ROCK, PHANTOM CANON, F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' A camera fit of 1 Dec 2026 puts this at the creek crossing about a mile above Wilbur, looking south-south-west down the line: the train is on the same track, beyond the bridge, and not on a second level. Until that fit this note said the picture was at the Loop; that was the editor's mistake.",
   "holder": "Denver Public Library, Western History Collection",
   "call_number": "MCC-448",
   "url": "https://digital.denverlibrary.org/nodes/view/1123193",
@@ -11538,7 +11548,9 @@
   "thumb": "img/collection/t/dpl-mcc-448.jpg",
   "w": 2000,
   "h": 1601,
-  "shows": [],
+  "shows": [
+   "place:fcc-bridge-north-of-wilbur"
+  ],
   "topics": [
    "Florence and Cripple Creek",
    "trestle",
@@ -11550,7 +11562,15 @@
    "form": "photograph",
    "library": true,
    "library_batch": "2026-12-01-phantom-canyon",
-   "source_file": "research/library/phantom-canyon/dpl-mcc-448.jpg"
+   "source_file": "research/library/phantom-canyon/dpl-mcc-448.jpg",
+   "places": [
+    {
+     "place": "place:fcc-bridge-north-of-wilbur",
+     "name": "Lone Tree Rock bridge over Eightmile Creek, a mile north of Wilbur (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "Captioned 'Lone Tree Rock'; tied to this crossing by a camera fit against the lidar, 1 December 2026."
+    }
+   ]
   }
  },
  {
@@ -11564,7 +11584,7 @@
   "status": "reviewed",
   "contributor": "project",
   "updated": "2026-12-01",
-  "notes": "Seen: the same pillar and trestle as McClure's 448, from further down the creek: the timber trestle spans the slot between the pillar and the rocks on the left, the creek running out beneath it; a train steams on the upper level behind; four men and a push car's track in the foreground. Lettered on the plate: '425. LONE TREE ROCK, PHANTOM CANON, ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.'",
+  "notes": "Seen: the same pillar and trestle as McClure's 448, from further down the creek: the timber trestle spans the slot between the pillar and the rocks on the left, the creek running out beneath it; a train steams on the track beyond the trestle; four men and a push car's track in the foreground. Lettered on the plate: '425. LONE TREE ROCK, PHANTOM CANON, ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' Placed with 448 at the creek crossing about a mile above Wilbur (camera fit of 1 Dec 2026).",
   "holder": "Denver Public Library, Western History Collection",
   "call_number": "MCC-425",
   "url": "https://digital.denverlibrary.org/nodes/view/1123194",
@@ -11578,7 +11598,9 @@
   "thumb": "img/collection/t/dpl-mcc-425.jpg",
   "w": 1999,
   "h": 1613,
-  "shows": [],
+  "shows": [
+   "place:fcc-bridge-north-of-wilbur"
+  ],
   "topics": [
    "Florence and Cripple Creek",
    "trestle",
@@ -11590,7 +11612,15 @@
    "form": "photograph",
    "library": true,
    "library_batch": "2026-12-01-phantom-canyon",
-   "source_file": "research/library/phantom-canyon/dpl-mcc-425.jpg"
+   "source_file": "research/library/phantom-canyon/dpl-mcc-425.jpg",
+   "places": [
+    {
+     "place": "place:fcc-bridge-north-of-wilbur",
+     "name": "Lone Tree Rock bridge over Eightmile Creek, a mile north of Wilbur (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "Captioned 'Lone Tree Rock'; tied to this crossing by a camera fit against the lidar, 1 December 2026."
+    }
+   ]
   }
  },
  {
@@ -11619,7 +11649,9 @@
   "w": 2000,
   "h": 1611,
   "shows": [
-   "place:loop"
+   "place:loop",
+   "place:fcc-loop-bridge-a",
+   "place:fcc-loop-bridge-b"
   ],
   "topics": [
    "Florence and Cripple Creek",
@@ -11639,6 +11671,18 @@
      "name": "Loop",
      "how": "named",
      "note": "Captioned 'The Loop'. The horseshoe and its two low creek bridges are in view."
+    },
+    {
+     "place": "place:fcc-loop-bridge-a",
+     "name": "Lower creek bridge at the Loop (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "The lower of the two creek bridges in view, by a camera fit of 1 December 2026."
+    },
+    {
+     "place": "place:fcc-loop-bridge-b",
+     "name": "Upper creek bridge at the Loop (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "The upper of the two creek bridges in view."
     }
    ]
   }
@@ -11669,7 +11713,9 @@
   "w": 2000,
   "h": 1613,
   "shows": [
-   "place:loop"
+   "place:loop",
+   "place:fcc-loop-bridge-a",
+   "place:fcc-loop-bridge-b"
   ],
   "topics": [
    "Florence and Cripple Creek",
@@ -11689,6 +11735,18 @@
      "name": "Loop",
      "how": "named",
      "note": "Captioned 'The Loop'."
+    },
+    {
+     "place": "place:fcc-loop-bridge-a",
+     "name": "Lower creek bridge at the Loop (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "The lower of the two creek bridges in view, by a camera fit of 1 December 2026."
+    },
+    {
+     "place": "place:fcc-loop-bridge-b",
+     "name": "Upper creek bridge at the Loop (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "The upper of the two creek bridges in view."
     }
    ]
   }

@@ -241,12 +241,14 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 
 - Ore-loading trestle: ore house d on a 'trestle' from the south (1908, 1919): **inferred**. Sanborn panels are not fitted to the ground; placed at the mine. Not placed on its own: it is known only to be at this site; allow 150 ft.
 - Short line's planned crossing over the f&cc 'on the strong claim' (1900-01): **conjecture**. A research helper item 6, from the Victor Record via a research helper. Not placed on its own: it is known only to be at this site; allow 400 ft.
+- Tall frame on a dump, 150 ft from this point (about 38.711511, -105.137598): not reconciled: **conjecture**. Seen by a research helper on an aerial photograph of 2019 and on the lidar on 1 Dec 2026; not seen by the atlas's editor. A tall frame casting a long shadow on a dump, good to about 30 ft. It stands 150 ft from this mine's point, which is given as good to 50 ft from the mine's fitted Sanborn plans. Either the point is further off than stated or the frame stands over another shaft; which is not known. Reading the Strong's plan of 1908 against the lidar would settle it.
 
 **Indep. No.1 mine**
 
 - Trestle from ore house jj south across the midland terminal (1908, 1919): **inferred**. JJ is about 200 ft south of the shaft on the MT. Not placed on its own: it is known only to be at this site; allow 200 ft.
 - Trestle carrying the siding south from the coal house j (1908, 1919): **inferred**. Sanborn sheet 18 / sheet 9. Not placed on its own: it is known only to be at this site; allow 200 ft.
 - Trestle from ore house q south-east to breaker no. 1 (1908); 'ir.cl. conveyer on trestle' twice (1919): **inferred**. Between the shaft and the mill. Not placed on its own: it is known only to be at this site; allow 250 ft.
+- Headframe standing today (about 38.712893, -105.135513): **inferred**. Seen by a research helper on an aerial photograph of 2019 and on the lidar on 1 Dec 2026; not seen by the atlas's editor. A headframe casting a long shadow, 54 ft from this mine's point, which is inside the point's own margin; good to about 15 ft. Later accounts say the Independence's headframe was laid down, restored and set up again in 2017.
 
 **Indep. mill**
 
@@ -275,6 +277,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 
 - Ithaca tunnel portal: 'about 500 feet southwest of the ajax shaft, in the gulch between squaw and battle mountains' (professional paper 54 via a research helper): **inferred**. GNIS 1724700 'Ithaca Tunnel Mine' (via OSM, a research helper) lies 509 ft west-by-south of a research helper's Ajax, matching Professional Paper 54's 'about 500 feet' (direction west rather than south-west). a research helper saw a disagreement only because it had put the Ajax at the 1951 dump symbol; that dump is 40 m from the GNIS tunnel point and is INFERRED to be the Ithaca tunnel's dump, not the Ajax's. Not placed on its own: it is known only to be at this site; allow 200 ft.
 - Sidings north and south of the plant; overhead passageways (1908, 1919): **inferred**. Sanborn. Not placed on its own: it is known only to be at this site; allow 150 ft.
+- Tall frame on a large building on the pit's rim (about 38.715811, -105.142260): **inferred**. Seen by a research helper on an aerial photograph of 2019 and on the lidar on 1 Dec 2026; not seen by the atlas's editor. It stands 73 ft from this mine's point, inside the point's margin; good to about 30 ft. That it is the Ajax's headframe is inferred from where it stands alone.
 
 **Mohican mine**
 

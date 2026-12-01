@@ -160,7 +160,8 @@ Promise.all([get('atlas/region/lines.json', []), get('atlas/region/places.geojso
     layer.on('click', e => { L.DomEvent.stopPropagation(e); select(o); }); pins.push(o);
     if (p.local && p.local.ends) {          // a trestle, bridge or tunnel known by both ends: the span itself is drawn, with a tick at each end
       const e = p.local.ends.map(q => [q[1], q[0]]);
-      o.span = L.layerGroup([L.polyline(e, { color: '#fff', weight: 9, opacity: 0.9, interactive: false }), L.polyline(e, { color: PIN[p.kind] || PIN.other, weight: 5, opacity: 1, interactive: false }),
+      const c = p.local.line && p.local.line.length > 2 ? p.local.line.map(q => [q[1], q[0]]) : e;          // a curved span carries its own line along the railway; the ticks stay at the two ends
+      o.span = L.layerGroup([L.polyline(c, { color: '#fff', weight: 9, opacity: 0.9, interactive: false }), L.polyline(c, { color: PIN[p.kind] || PIN.other, weight: 5, opacity: 1, interactive: false }),
         ...e.map(q => L.circleMarker(q, { radius: 3, color: '#fff', weight: 1, fillColor: PIN[p.kind] || PIN.other, fillOpacity: 1, interactive: false }))]);
     }
   }

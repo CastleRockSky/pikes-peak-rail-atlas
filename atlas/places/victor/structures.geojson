@@ -10311,6 +10311,11 @@
       "name": "Short Line's planned crossing over the F&CC 'on the Strong claim' (1900-01)",
       "grade": "conjecture",
       "basis": "a research helper item 6, from the Victor Record via a research helper. Not placed on its own: it is known only to be at this site; allow 400 ft."
+     },
+     {
+      "name": "Tall frame on a dump, 150 ft from this point (about 38.711511, -105.137598): not reconciled",
+      "grade": "conjecture",
+      "basis": "Seen by a research helper on an aerial photograph of 2019 and on the lidar on 1 Dec 2026; not seen by the atlas's editor. A tall frame casting a long shadow on a dump, good to about 30 ft. It stands 150 ft from this mine's point, which is given as good to 50 ft from the mine's fitted Sanborn plans. Either the point is further off than stated or the frame stands over another shaft; which is not known. Reading the Strong's plan of 1908 against the lidar would settle it."
      }
     ]
    }
@@ -10360,6 +10365,11 @@
       "name": "Trestle from ore house Q south-east to Breaker No. 1 (1908); 'IR.CL. CONVEYER ON TRESTLE' twice (1919)",
       "grade": "inferred",
       "basis": "Between the shaft and the mill. Not placed on its own: it is known only to be at this site; allow 250 ft."
+     },
+     {
+      "name": "Headframe standing today (about 38.712893, -105.135513)",
+      "grade": "inferred",
+      "basis": "Seen by a research helper on an aerial photograph of 2019 and on the lidar on 1 Dec 2026; not seen by the atlas's editor. A headframe casting a long shadow, 54 ft from this mine's point, which is inside the point's own margin; good to about 15 ft. Later accounts say the Independence's headframe was laid down, restored and set up again in 2017."
      }
     ]
    }
@@ -10827,6 +10837,11 @@
       "name": "Sidings north and south of the plant; overhead passageways (1908, 1919)",
       "grade": "inferred",
       "basis": "Sanborn. Not placed on its own: it is known only to be at this site; allow 150 ft."
+     },
+     {
+      "name": "Tall frame on a large building on the pit's rim (about 38.715811, -105.142260)",
+      "grade": "inferred",
+      "basis": "Seen by a research helper on an aerial photograph of 2019 and on the lidar on 1 Dec 2026; not seen by the atlas's editor. It stands 73 ft from this mine's point, inside the point's margin; good to about 30 ft. That it is the Ajax's headframe is inferred from where it stands alone."
      }
     ]
    }
