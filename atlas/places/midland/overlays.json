@@ -4,32 +4,32 @@
   "name": "USGS Pikes Peak, 1:125,000, 1894",
   "valid_from": 1894,
   "valid_to": 1894,
-  "grade": "measured",
-  "error_ft": 400,
-  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_234096_1894_125000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place.",
+  "grade": "inferred",
+  "error_ft": 350,
+  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_234096_1894_125000.tif). One NAD27 shift for the whole district. Note of 1 Dec 2026: as first laid on the ground this map sat about 591 ft east and 210 ft south of where it belongs here (measured only roughly, against summits read by eye or a single stretch of railway; 1 check point). The overlay is moved by that amount. About 197 ft of error is left, besides the map's own drawing: at this scale a drawn line is about 200 ft wide.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "place": "place:midland",
   "kind": "usgs-topo",
   "date": "1894",
   "image": "img/places/midland/usgs-1894-125000.jpg",
   "bounds": [
    [
-    38.844826,
-    -105.178955
+    38.845402,
+    -105.181031
    ],
    [
-    38.87182,
-    -105.144347
+    38.872396,
+    -105.146423
    ]
   ],
   "fit": {
-   "method": "reprojection",
-   "note": "as published; the year is the edition in the file name, not the survey"
+   "method": "reprojection, then one shift measured at this place",
+   "note": "shift from research/victor/v32-checkpoints.json; first bounds [[38.844826, -105.178955], [38.87182, -105.144347]]"
   }
  },
  {
@@ -38,31 +38,31 @@
   "valid_from": 1901,
   "valid_to": 1901,
   "grade": "measured",
-  "error_ft": 400,
-  "basis": "Cut from the USGS scan (Pikes_Peak_402404_1901_62500.tif), placed by the sheet's four corner marks because the file's own georeference is wrong. One NAD27 shift for the whole district. Not checked against the ground at this place.",
+  "error_ft": 250,
+  "basis": "Cut from the USGS scan (Pikes_Peak_402404_1901_62500.tif), placed by the sheet's four corner marks because the file's own georeference is wrong. One NAD27 shift for the whole district. Note of 1 Dec 2026: as first laid on the ground this map sat about 627 ft east and 141 ft south of where it belongs here (measured against the railway's bench on the lidar; 1 check point). The overlay is moved by that amount. About 131 ft of error is left, besides the map's own drawing: at this scale a drawn line is about 200 ft wide.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "place": "place:midland",
   "kind": "usgs-topo",
   "date": "1901",
   "image": "img/places/midland/usgs-1901-125000.jpg",
   "bounds": [
    [
-    38.844826,
-    -105.178955
+    38.845213,
+    -105.181158
    ],
    [
-    38.87182,
-    -105.144347
+    38.872207,
+    -105.14655
    ]
   ],
   "fit": {
-   "method": "reprojection",
-   "note": "as published; the year is the edition in the file name, not the survey"
+   "method": "reprojection, then one shift measured at this place",
+   "note": "shift from research/victor/v32-checkpoints.json; first bounds [[38.844826, -105.178955], [38.87182, -105.144347]]"
   }
  },
  {

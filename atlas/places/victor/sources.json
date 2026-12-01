@@ -34,5 +34,68 @@
   "url": "https://en.wikipedia.org/wiki/Midland_Terminal_Railroad_Depot",
   "accessed": "2026-11-24",
   "quote": "[Atlas note, not the source's words: used only for coordinates, 38 42 45 N 105 08 25 W, which it does not cite; as reported by a search agent, the page itself not read here.]"
+ },
+ {
+  "id": "source:sanborn-victor-1896-1919",
+  "kind": "map",
+  "title": "Sanborn fire insurance maps of Victor, Colorado: all the town sheets of December 1896, August 1900, December 1908 and August 1919, as read by research helpers on 30 November 2026 (readings in research/victor/v1-buildings.json and v2-buildings.json; merged in v13-buildings-merged.json; each sheet fitted to the present street corners, 1.9 to 5.2 m RMS)",
+  "holder": "Library of Congress, Geography and Map Division (sanborn01085_001 to _004)",
+  "date": "1896-1919",
+  "accessed": "2026-11-30"
+ },
+ {
+  "id": "source:osm-buildings-victor",
+  "kind": "dataset",
+  "title": "OpenStreetMap: outlines of the buildings standing in Victor, each checked by a research helper on the air photograph of 13 September 2019 and matched to the Sanborn building by lot and block (research/victor/v4-buildings.json). Open Database Licence",
+  "holder": "OpenStreetMap contributors",
+  "accessed": "2026-11-30"
+ },
+ {
+  "id": "source:nrhp-victor-downtown-1985",
+  "kind": "register nomination (secondary)",
+  "title": "Victor Downtown Historic District, National Register of Historic Places nomination (Norgren, 1984; listed 1985), as read by a research helper: names, addresses, lots and building dates. Its dates are a later writer's and are labelled secondary wherever used",
+  "holder": "National Park Service",
+  "date": "1984",
+  "accessed": "2026-11-30"
+ },
+ {
+  "id": "source:victor-research-notes-2026",
+  "kind": "working notes",
+  "title": "Victor research notes of 30 November and 1 December 2026 (research/victor/: twenty helpers' reports on the Sanborn sheets, newspapers, photographs, railways and valuation maps; summarised in research/32-district-audit.md)",
+  "holder": "the project",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "source:usgs-rfl00519",
+  "kind": "photograph",
+  "title": "F. L. Ransome, 'Victor, from Evening Star Mountain', 3 October 1903: USGS Denver Library Photographic Collection rfl00519; published as plate VI-A of USGS Professional Paper 54 (1906)",
+  "author": "Ransome, Frederick Leslie",
+  "holder": "U.S. Geological Survey",
+  "url": "https://www.sciencebase.gov/catalog/item/51dda679e4b0f72b4471e701",
+  "date": "1903-10-03",
+  "accessed": "2026-12-01",
+  "quote": "Victor, from Evening Star Mountain, the shaft house of the Gold Coin mine is in the left foreground and the St. Patrick mine in the middle ground. Teller County, Colorado. October 3, 1903."
+ },
+ {
+  "id": "source:usgs-rfl00518",
+  "kind": "photograph",
+  "title": "F. L. Ransome, 'Battle Mountain mines from Evening Star Mountain', 1903: USGS Denver Library Photographic Collection rfl00518; published as plate VI-B of USGS Professional Paper 54 (1906)",
+  "author": "Ransome, Frederick Leslie",
+  "holder": "U.S. Geological Survey",
+  "url": "https://www.sciencebase.gov/catalog/item/51dda677e4b0f72b4471e6ff",
+  "date": "1903",
+  "accessed": "2026-12-01",
+  "quote": "Battle Mountain mines from Evening Star Mountain. Teller County, Colorado. 1903. Goldfield is in the distance with Big Bull and Pikes Peak on the skyline."
+ },
+ {
+  "id": "source:usgs-rfl00527",
+  "kind": "photograph",
+  "title": "F. L. Ransome, 'Vindicator and Lille mines from Battle Mountain', 1903 (the middle frame of a panorama with rfl00526 and rfl00528): USGS Denver Library Photographic Collection rfl00527",
+  "author": "Ransome, Frederick Leslie",
+  "holder": "U.S. Geological Survey",
+  "url": "https://www.sciencebase.gov/catalog/item/51dda681e4b0f72b4471e70b",
+  "date": "1903",
+  "accessed": "2026-12-01",
+  "quote": "Vindicator and Lille mines from Battle Mountain. Teller County, Colorado. 1903. Panorama with photos 526 and 528."
  }
 ]

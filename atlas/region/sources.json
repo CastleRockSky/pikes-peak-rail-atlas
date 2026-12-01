@@ -834,5 +834,55 @@
   "holder": "the atlas's own notes; the maps as named",
   "date": "1908-1929",
   "accessed": "2026-11-29"
+ },
+ {
+  "id": "source:cscc-valuation-sheets-7-8",
+  "kind": "map",
+  "title": "Colorado Springs and Cripple Creek District Railway, Interstate Commerce Commission valuation right-of-way and track maps, sheets 7 and 8 (Clyde to West Beaver Creek), about 1915 to 1920, 1 inch to 400 ft: bridges lettered with their numbers and the stations of their ends; read by research helpers on 30 November and 1 December 2026 (research/victor/v14-valuation-maps.md, v24-short-line-bridges.md)",
+  "holder": "National Archives, Record Group 134, catalogue items 100307019 and 100307021",
+  "url": "https://catalog.archives.gov/id/100307019",
+  "date": "1915-1920",
+  "accessed": "2026-12-01"
+ },
+ {
+  "id": "source:mt-valuation-sheets-9-11",
+  "kind": "map",
+  "title": "Midland Terminal Railroad, Interstate Commerce Commission valuation right-of-way and track maps, Valuation Section 1, sheets 9, 10 and 11 (Independence to Cripple Creek), about 1915 to 1920, 1 inch to 200 ft; main track traced and put on the ground by a research helper on 1 December 2026 (research/victor/v21-mt-valuation-centreline.md)",
+  "holder": "National Archives, Record Group 134 (bundle 645)",
+  "url": "https://catalog.archives.gov/",
+  "date": "1915-1920",
+  "accessed": "2026-12-01"
+ },
+ {
+  "id": "source:poverty-gulch-bench-study-2026-12-01",
+  "kind": "notes",
+  "title": "Study of the Short Line's grade and trestle in Poverty Gulch on the 1 m lidar, made for the atlas on 1 December 2026 (research/victor/v22-poverty-gulch.md, v22-grade.json, v22-map.png, v22-profile.png)",
+  "holder": "the project",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "source:district-lines-study-2026-12-01",
+  "kind": "notes",
+  "title": "Studies of the electric lines, the Golden Circle and the Short Line's Victor branch made for the atlas on 1 December 2026: traces on the USGS map of 1903, correctly placed, tested on the 1 m lidar, with the Sanborn sheets of Victor and the Victor newspapers (research/victor/v29-electric-and-branch.md, v23-portland-structures.md, v15-newspapers.md, v17-newspapers.md, v5-railways.md)",
+  "holder": "the project",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "source:cscc-valuation-sheets-2-5",
+  "kind": "map",
+  "title": "Colorado Springs and Cripple Creek District Railway, Interstate Commerce Commission valuation right-of-way and track maps, sheets 2 (Colorado Springs to Tunnel 1) and 5 (the Double Horseshoe to Heslin), about 1915 to 1920: bridges lettered with their numbers and stations; read by research helpers on 30 November and 1 December 2026 (research/victor/v39-short-line-all-bridges.md)",
+  "holder": "National Archives, Record Group 134 (sheet 2 is catalogue item 100307007)",
+  "url": "https://catalog.archives.gov/id/100307007",
+  "date": "1915-1920",
+  "accessed": "2026-12-01"
+ },
+ {
+  "id": "source:mt-valuation-sheets-2-8",
+  "kind": "map",
+  "title": "Midland Terminal Railroad, Interstate Commerce Commission valuation right-of-way and track maps, Valuation Section 1, sheets 2 to 8 (2.2 miles out of Divide to Bull Hill), about 1915 to 1920, 1 inch to 200 ft; traced and put on the ground by a research helper on 1 December 2026 (research/victor/v36-mt-valuation-divide-cameron.md)",
+  "holder": "National Archives, Record Group 134 (bundle 645)",
+  "url": "https://catalog.archives.gov/",
+  "date": "1915-1920",
+  "accessed": "2026-12-01"
  }
 ]

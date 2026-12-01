@@ -4,32 +4,32 @@
   "name": "USGS Pikes Peak, 1:125,000, 1894",
   "valid_from": 1894,
   "valid_to": 1894,
-  "grade": "measured",
-  "error_ft": 400,
-  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_234096_1894_125000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place.",
+  "grade": "inferred",
+  "error_ft": 300,
+  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_234096_1894_125000.tif). One NAD27 shift for the whole district. Note of 1 Dec 2026: as first laid on the ground this map sat about 541 ft east and 276 ft north of where it belongs here (measured only roughly, against summits read by eye or a single stretch of railway; 3 check points). The overlay is moved by that amount. About 164 ft of error is left, besides the map's own drawing: at this scale a drawn line is about 200 ft wide.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "place": "place:cripple-creek",
   "kind": "usgs-topo",
   "date": "1894",
   "image": "img/places/cripple-creek/usgs-1894-125000.jpg",
   "bounds": [
    [
-    38.733203,
-    -105.195577
+    38.732447,
+    -105.197477
    ],
    [
-    38.760197,
-    -105.161023
+    38.759441,
+    -105.162923
    ]
   ],
   "fit": {
-   "method": "reprojection",
-   "note": "as published; the year is the edition in the file name, not the survey"
+   "method": "reprojection, then one shift measured at this place",
+   "note": "shift from research/victor/v32-checkpoints.json; first bounds [[38.733203, -105.195577], [38.760197, -105.161023]]"
   }
  },
  {
@@ -37,32 +37,32 @@
   "name": "USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909)",
   "valid_from": 1901,
   "valid_to": 1901,
-  "grade": "measured",
+  "grade": "inferred",
   "error_ft": 400,
-  "basis": "Cut from the USGS scan (Pikes_Peak_402404_1901_62500.tif), placed by the sheet's four corner marks because the file's own georeference is wrong. One NAD27 shift for the whole district. Not checked against the ground at this place.",
+  "basis": "Cut from the USGS scan (Pikes_Peak_402404_1901_62500.tif), placed by the sheet's four corner marks because the file's own georeference is wrong. One NAD27 shift for the whole district. Note of 1 Dec 2026: as first laid on the ground this map sat about 525 ft east and 410 ft north of where it belongs here (measured only roughly, against summits read by eye or a single stretch of railway; 4 check points). The overlay is moved by that amount. About 246 ft of error is left, besides the map's own drawing: at this scale a drawn line is about 200 ft wide.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "place": "place:cripple-creek",
   "kind": "usgs-topo",
   "date": "1901",
   "image": "img/places/cripple-creek/usgs-1901-125000.jpg",
   "bounds": [
    [
-    38.733203,
-    -105.195577
+    38.732078,
+    -105.19742
    ],
    [
-    38.760197,
-    -105.161023
+    38.759072,
+    -105.162866
    ]
   ],
   "fit": {
-   "method": "reprojection",
-   "note": "as published; the year is the edition in the file name, not the survey"
+   "method": "reprojection, then one shift measured at this place",
+   "note": "shift from research/victor/v32-checkpoints.json; first bounds [[38.733203, -105.195577], [38.760197, -105.161023]]"
   }
  },
  {

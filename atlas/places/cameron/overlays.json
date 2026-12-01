@@ -4,15 +4,15 @@
   "name": "USGS Pikes Peak, 1:125,000, 1894",
   "valid_from": 1894,
   "valid_to": 1894,
-  "grade": "measured",
-  "error_ft": 400,
-  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_234096_1894_125000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place. Checked at Cameron against the 1 m lidar: the 1894 sheet has no railway here; it names Grassy Gulch, running from the head of the flat east to the creek.",
+  "grade": "inferred",
+  "error_ft": 700,
+  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_234096_1894_125000.tif). One NAD27 shift for the whole district. Checked at Cameron against the 1 m lidar: the 1894 sheet has no railway here; it names Grassy Gulch, running from the head of the flat east to the creek. Note of 1 Dec 2026: the same sheet measured at neighbouring places sits 500 to 700 ft east and up to 570 ft north of the ground, but nothing could be measured here, so the overlay is left where it was and its stated error is widened to 700 ft.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "place": "place:cameron",
   "kind": "usgs-topo",
   "date": "1894",
@@ -38,31 +38,31 @@
   "valid_from": 1901,
   "valid_to": 1901,
   "grade": "measured",
-  "error_ft": 400,
-  "basis": "Cut from the USGS scan (Pikes_Peak_402404_1901_62500.tif), placed by the sheet's four corner marks because the file's own georeference is wrong. One NAD27 shift for the whole district. Not checked against the ground at this place. Checked at Cameron against the 1 m lidar: the 1901 sheet draws the top of the Midland Terminal's loop within about 200 ft of the bank on the ground, but the line leaving the loop to the south-east about 500 ft east of the OpenStreetMap trace (that ground is under mine dumps and could not be checked). It draws one railway through the flat, with a second coming in from the east and stopping about 1.9 miles east of the loop, and it does not print the name Cameron.",
+  "error_ft": 200,
+  "basis": "Cut from the USGS scan (Pikes_Peak_402404_1901_62500.tif), placed by the sheet's four corner marks because the file's own georeference is wrong. One NAD27 shift for the whole district. Checked at Cameron against the 1 m lidar: the 1901 sheet draws the top of the Midland Terminal's loop within about 200 ft of the bank on the ground, but the line leaving the loop to the south-east about 500 ft east of the OpenStreetMap trace (that ground is under mine dumps and could not be checked). It draws one railway through the flat, with a second coming in from the east and stopping about 1.9 miles east of the loop, and it does not print the name Cameron. Note of 1 Dec 2026: as first laid on the ground this map sat about 413 ft east and 397 ft north of where it belongs here (measured against the railway's bench on the lidar; 7 check points). The overlay is moved by that amount. About 66 ft of error is left, besides the map's own drawing: at this scale a drawn line is about 200 ft wide.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "place": "place:cameron",
   "kind": "usgs-topo",
   "date": "1901",
   "image": "img/places/cameron/usgs-1901-125000.jpg",
   "bounds": [
    [
-    38.735203,
-    -105.149277
+    38.734114,
+    -105.150728
    ],
    [
-    38.762197,
-    -105.114723
+    38.761108,
+    -105.116174
    ]
   ],
   "fit": {
-   "method": "reprojection",
-   "note": "as published; the year is the edition in the file name, not the survey"
+   "method": "reprojection, then one shift measured at this place",
+   "note": "shift from research/victor/v32-checkpoints.json; first bounds [[38.735203, -105.149277], [38.762197, -105.114723]]"
   }
  },
  {

@@ -3,7 +3,7 @@
  "name": "Cripple Creek",
  "grade": "inferred",
  "error_ft": 1000,
- "basis": "The point lies on Bennett Avenue near Second Street, in the street grid that the USGS plate surveyed in 1894 and revised in 1902-1903 letters 'Cripple Creek'; that plate's streets fall on the present streets within about 15 m here (by eye against the 1 m lidar). It stands for the town, not for a station: the Midland Terminal depot is a separate record about 530 m east, at the end of Bennett Avenue.",
+ "basis": "The point lies on Bennett Avenue near Second Street, in the street grid that the USGS plate surveyed in 1894 and revised in 1902-1903 letters 'Cripple Creek'. (An earlier statement here, that the 1903 map's streets fall on the present streets within about 15 m, was wrong: as first placed that map lay about 760 ft out. Its placing was corrected on 1 Dec 2026; this point never rested on it.) It stands for the town, not for a station: the Midland Terminal depot is a separate record about 530 m east, at the end of Bennett Avenue.",
  "sources": [
   "source:sanborn-cripple-creek",
   "source:dpl-x-746-record",
@@ -16,7 +16,7 @@
  ],
  "status": "reviewed",
  "contributor": "project",
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "kind": "town",
  "on_lines": [
   {
@@ -54,7 +54,7 @@
   "tier": 2,
   "pages": [
    {
-    "title": "Photograph library: 14 library photographs of Cripple Creek",
+    "title": "Photograph library: 16 photographs of Cripple Creek",
     "href": "photos.html?place=cripple-creek"
    }
   ]

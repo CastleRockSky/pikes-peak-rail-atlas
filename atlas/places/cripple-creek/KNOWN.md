@@ -26,7 +26,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 
 ## Photographs
 
-14 records. By rights: licensed 10, link-only 4.
+16 records. By rights: licensed 12, link-only 4.
 Only `public-domain` and `licensed` images may be shown on a public site; the rest are linked to their holder or withheld.
 
 ## Camera stations
@@ -39,7 +39,7 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 
 | Layer | Date | Good to |
 |---|---|---|
-| USGS Pikes Peak, 1:125,000, 1894 | 1894 | 400 ft |
+| USGS Pikes Peak, 1:125,000, 1894 | 1894 | 300 ft |
 | USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909) | 1901 | 400 ft |
 | Shaded ground (1 m lidar) | 2026 | 5 ft |
 | Local relief (1 m lidar): banks, grades and foundations | 2026 | 5 ft |

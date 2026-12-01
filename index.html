@@ -91,7 +91,7 @@ if (location.protocol === 'file:') document.getElementById('warn').style.display
 const $ = id => document.getElementById(id);
 const get = (u, fb) => fetch(u, { cache: 'no-store' }).then(r => r.ok ? r.json() : fb).catch(() => fb);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const COLOUR = { 'line:colorado-midland': '#1d4ed8', 'line:midland-terminal': '#b91c1c', 'line:cs-and-cc-district': '#15803d', 'line:florence-and-cripple-creek': '#a16207', 'line:rio-grande-junction': '#7c3aed', 'line:manitou-and-pikes-peak': '#be185d' };
+const COLOUR = { 'line:colorado-midland': '#1d4ed8', 'line:midland-terminal': '#b91c1c', 'line:cs-and-cc-district': '#15803d', 'line:florence-and-cripple-creek': '#a16207', 'line:rio-grande-junction': '#7c3aed', 'line:manitou-and-pikes-peak': '#be185d', 'line:cripple-creek-district-high-line': '#0891b2', 'line:cripple-creek-district-low-line': '#0e7490', 'line:golden-circle': '#ea580c' };
 // how sure: shown by the stroke, never by colour (colour is the railway)
 const GRADE = { measured: { dash: null, what: 'Taken from the ground itself, a surveyed map or a photograph, and tested.' },
                 inferred: { dash: '10 6', what: 'Reasoned from evidence that bears on it but does not fix it directly.' },

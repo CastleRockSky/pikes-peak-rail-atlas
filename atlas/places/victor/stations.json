@@ -1,1 +1,1081 @@
-[]
+[
+ {
+  "id": "station:victor:usgs-rfl00519",
+  "name": "Ransome's view of Victor from Squaw (Evening Star) Mountain, 3 October 1903",
+  "grade": "inferred",
+  "basis": "Fitted by a research helper on 1 December 2026: the photograph's skyline (42 points) matched to the 1 m lidar and, beyond it, a 30 m terrain model, over a grid of camera positions on Squaw (Evening Star) and Battle mountains; the position along the line of view fixed by the near brow of the camera's own slope and checked against six mapped buildings. The atlas's editor looked at the skyline match and at the picture but did not re-run the fit. The skyline alone leaves the camera free for some 500 ft along the line of view; the brow and the buildings bring that to about 100 ft.",
+  "sources": [
+   "source:usgs-rfl00519",
+   "source:lidar-3dep",
+   "source:victor-research-notes-2026"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Ground under the camera 3,143 m (10,311 ft) on the present lidar, about 25 m east-north-east of the GNIS point for Evening Star Mountain and 15 m below the summit. Pitch is 0 with the horizon row at 623 of 3245 (cy = 30.8 per cent: a dropped front or a cropped plate); a tilt of about -9.5 degrees with cy 0 is nearly the same. Roll here follows atlas/tools/lib.py (sign opposite to the fit scripts). Focal length 5,967 px on the 4,614 px file. The skyline alone leaves the camera free along a line bearing about 150 degrees for some 150 m; the brow and the buildings place it to about 25 m. Written up in research/victor/v12-ransome-fit.md.",
+  "level": "solved",
+  "lat": 38.714768,
+  "lon": -105.146253,
+  "height_ft": 5.2,
+  "heading": 149.06,
+  "pitch": 0.0,
+  "roll": 0.64,
+  "fov": 42.28,
+  "cx": 0,
+  "cy": 30.8,
+  "position_error_ft": 100,
+  "heading_error_deg": 0.5,
+  "method": "skyline of the terrain matched to the photograph's traced skyline (scratch scripts v12/py/scan.py, fine.py, joint.py); position along the view from the near brow; buildings as a check",
+  "controls": [
+   {
+    "type": "skyline",
+    "px": [
+     [
+      0,
+      634
+     ],
+     [
+      100,
+      608
+     ],
+     [
+      200,
+      584
+     ],
+     [
+      300,
+      568
+     ],
+     [
+      400,
+      554
+     ],
+     [
+      500,
+      546
+     ],
+     [
+      600,
+      566
+     ],
+     [
+      700,
+      580
+     ],
+     [
+      800,
+      574
+     ],
+     [
+      900,
+      606
+     ],
+     [
+      1000,
+      666
+     ],
+     [
+      1100,
+      718
+     ],
+     [
+      1200,
+      758
+     ],
+     [
+      1300,
+      774
+     ],
+     [
+      1400,
+      794
+     ],
+     [
+      1500,
+      782
+     ],
+     [
+      1600,
+      796
+     ],
+     [
+      1700,
+      818
+     ],
+     [
+      1800,
+      818
+     ],
+     [
+      1900,
+      820
+     ],
+     [
+      2000,
+      826
+     ],
+     [
+      2100,
+      830
+     ],
+     [
+      2200,
+      832
+     ],
+     [
+      2300,
+      822
+     ],
+     [
+      2400,
+      830
+     ],
+     [
+      2500,
+      840
+     ],
+     [
+      2600,
+      846
+     ],
+     [
+      2700,
+      816
+     ],
+     [
+      2800,
+      822
+     ],
+     [
+      2900,
+      800
+     ],
+     [
+      3000,
+      814
+     ],
+     [
+      3100,
+      818
+     ],
+     [
+      3200,
+      826
+     ],
+     [
+      3300,
+      840
+     ],
+     [
+      3400,
+      842
+     ],
+     [
+      3500,
+      824
+     ],
+     [
+      3600,
+      810
+     ],
+     [
+      3700,
+      810
+     ],
+     [
+      3800,
+      804
+     ],
+     [
+      3900,
+      792
+     ],
+     [
+      4000,
+      776
+     ],
+     [
+      4100,
+      752
+     ]
+    ],
+    "note": "traced off the full-size USGS file; the timbered mountain at left (Brind Mountain) carries a 12 m tree allowance, the far hills 5 m"
+   },
+   {
+    "type": "ridge",
+    "px": [
+     [
+      1830,
+      3230
+     ],
+     [
+      1950,
+      3130
+     ],
+     [
+      2050,
+      3040
+     ],
+     [
+      2150,
+      2990
+     ],
+     [
+      2300,
+      2930
+     ],
+     [
+      2450,
+      2900
+     ],
+     [
+      2550,
+      2880
+     ],
+     [
+      2650,
+      2870
+     ],
+     [
+      2800,
+      2830
+     ],
+     [
+      2900,
+      2810
+     ],
+     [
+      3000,
+      2795
+     ],
+     [
+      3100,
+      2790
+     ],
+     [
+      3200,
+      2785
+     ]
+    ],
+    "reach_ft": 400,
+    "note": "brow of the camera's own slope against the town; fits to about 75 px rms only (1903 talus and today's lidar differ in detail)"
+   },
+   {
+    "type": "structure-point",
+    "name": "Garfield School (V2, Sanborn 1908)",
+    "px": [
+     3490,
+     2168
+    ],
+    "at": [
+     38.70821,
+     -105.143263
+    ],
+    "up_ft": 23,
+    "note": "roof centre read by eye; record's own error 20-40 ft; misfit about 100 px"
+   },
+   {
+    "type": "structure-point",
+    "name": "City Hotel (V2, Sanborn 1908)",
+    "px": [
+     2770,
+     2618
+    ],
+    "at": [
+     38.710385,
+     -105.143433
+    ],
+    "up_ft": 20,
+    "note": "roof centre read by eye; record's own error 20-40 ft; misfit about 100 px"
+   },
+   {
+    "type": "structure-point",
+    "name": "Gold Coin works, brick hoist/boiler house (V2 'gold-coin-shaft' complex point)",
+    "px": [
+     1000,
+     2560
+    ],
+    "at": [
+     38.711185,
+     -105.141923
+    ],
+    "up_ft": 20,
+    "note": "roof centre read by eye; record's own error 20-40 ft; misfit about 100 px"
+   }
+  ],
+  "photo": "photo:victor:usgs-rfl00519",
+  "place": "place:victor"
+ },
+ {
+  "id": "station:victor:dpl-x-62564",
+  "name": "Golden Circle steel tunnel at the Portland, first day of erecting the ribs (DPL X-62564), looking east at the Portland Gold Mining Co. (Burns) plant",
+  "grade": "inferred",
+  "basis": "Direction, lens and roll fitted by a research helper on 1 December 2026 to the far skyline, which is old ground, on the 1 m lidar (6.2 px; only 25 of 48 starts agree, so the direction is not certain by itself). The position is NOT from the skyline: it is estimated from the size of a lettered building or of the tunnel in the picture, and is good only to about 180 ft. The ground here has since been dug away or buried, so the camera cannot be stood on today's ground.",
+  "sources": [
+   "source:victor-research-notes-2026",
+   "source:lidar-3dep"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "From research/victor/v34-steel-tunnel.md and v34-stations.json. Entered at level 'direction': the heading is fitted, the standpoint estimated. cy is converted from the helper's 154.5 px on a picture 1,213 px high; its sign convention was not checked, and at level 'direction' only the heading and lens are relied on.",
+  "photo": "photo:victor:dpl-x-62564",
+  "place": "place:victor",
+  "level": "direction",
+  "lat": 38.716506,
+  "lon": -105.139884,
+  "height_ft": 5,
+  "heading": 98.96,
+  "pitch": 0.0,
+  "roll": -0.23,
+  "fov": 22.49,
+  "cx": 0,
+  "cy": 12.7,
+  "position_error_ft": 180,
+  "heading_error_deg": 4.0,
+  "method": "skyline fit for direction; building and figure scale for distance",
+  "controls": [
+   {
+    "type": "skyline",
+    "px": [
+     [
+      330,
+      292
+     ],
+     [
+      370,
+      281
+     ],
+     [
+      410,
+      270
+     ],
+     [
+      430,
+      267
+     ],
+     [
+      510,
+      263
+     ],
+     [
+      530,
+      261
+     ],
+     [
+      590,
+      254
+     ],
+     [
+      610,
+      255
+     ],
+     [
+      650,
+      254
+     ],
+     [
+      690,
+      253
+     ],
+     [
+      710,
+      254
+     ],
+     [
+      750,
+      253
+     ],
+     [
+      770,
+      251
+     ],
+     [
+      810,
+      253
+     ],
+     [
+      850,
+      251
+     ],
+     [
+      870,
+      253
+     ],
+     [
+      1130,
+      257
+     ],
+     [
+      1150,
+      260
+     ],
+     [
+      1190,
+      263
+     ],
+     [
+      1250,
+      266
+     ],
+     [
+      1290,
+      266
+     ],
+     [
+      1330,
+      269
+     ],
+     [
+      1370,
+      275
+     ],
+     [
+      1430,
+      277
+     ],
+     [
+      1470,
+      278
+     ],
+     [
+      1510,
+      276
+     ],
+     [
+      1550,
+      282
+     ],
+     [
+      1590,
+      285
+     ],
+     [
+      1630,
+      281
+     ],
+     [
+      1670,
+      283
+     ],
+     [
+      1710,
+      283
+     ],
+     [
+      1750,
+      281
+     ],
+     [
+      1790,
+      282
+     ],
+     [
+      1830,
+      283
+     ],
+     [
+      1870,
+      287
+     ],
+     [
+      1910,
+      294
+     ]
+    ],
+    "rms_px": 6.24,
+    "skyline_distance_km": [
+     2.0,
+     2.17
+    ]
+   }
+  ]
+ },
+ {
+  "id": "station:victor:dpl-x-62567",
+  "name": "Golden Circle steel tunnel at the Portland, the cut being dug under the waste trestle (DPL X-62567), looking south-east through the cut",
+  "grade": "inferred",
+  "basis": "Direction, lens and roll fitted by a research helper on 1 December 2026 to the far skyline, which is old ground, on the 1 m lidar (26 points through the cut, 5.9 px; agreed from 42 of 48 starts). The position is NOT from the skyline: it is estimated from the size of a lettered building or of the tunnel in the picture, and is good only to about 200 ft. The ground here has since been dug away or buried, so the camera cannot be stood on today's ground.",
+  "sources": [
+   "source:victor-research-notes-2026",
+   "source:lidar-3dep"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "From research/victor/v34-steel-tunnel.md and v34-stations.json. Entered at level 'direction': the heading is fitted, the standpoint estimated. cy is converted from the helper's -62.2 px on a picture 1,268 px high; its sign convention was not checked, and at level 'direction' only the heading and lens are relied on.",
+  "photo": "photo:victor:dpl-x-62567",
+  "place": "place:victor",
+  "level": "direction",
+  "lat": 38.716363,
+  "lon": -105.138964,
+  "height_ft": 5,
+  "heading": 135.42,
+  "pitch": 0.0,
+  "roll": 0.25,
+  "fov": 30.33,
+  "cx": 0,
+  "cy": -4.9,
+  "position_error_ft": 200,
+  "heading_error_deg": 2.5,
+  "method": "skyline fit for direction; position from the tunnel placing",
+  "controls": [
+   {
+    "type": "skyline",
+    "px": [
+     [
+      400,
+      543
+     ],
+     [
+      500,
+      573
+     ],
+     [
+      520,
+      574
+     ],
+     [
+      560,
+      567
+     ],
+     [
+      600,
+      567
+     ],
+     [
+      620,
+      560
+     ],
+     [
+      700,
+      551
+     ],
+     [
+      740,
+      545
+     ],
+     [
+      780,
+      538
+     ],
+     [
+      800,
+      530
+     ],
+     [
+      840,
+      518
+     ],
+     [
+      880,
+      510
+     ],
+     [
+      900,
+      504
+     ],
+     [
+      920,
+      501
+     ],
+     [
+      960,
+      492
+     ],
+     [
+      1200,
+      448
+     ],
+     [
+      1240,
+      437
+     ],
+     [
+      1280,
+      430
+     ],
+     [
+      1320,
+      427
+     ],
+     [
+      1360,
+      422
+     ],
+     [
+      1420,
+      419
+     ],
+     [
+      1510,
+      414
+     ],
+     [
+      1550,
+      424
+     ],
+     [
+      1600,
+      433
+     ],
+     [
+      1650,
+      441
+     ],
+     [
+      1690,
+      442
+     ]
+    ],
+    "rms_px": 5.86,
+    "skyline_distance_km": [
+     2.0,
+     3.25
+    ]
+   }
+  ]
+ },
+ {
+  "id": "station:victor:usgs-rfl00518",
+  "name": "Ransome's view of the Battle Mountain mines from Squaw (Evening Star) Mountain, 1903",
+  "grade": "inferred",
+  "basis": "Fitted by a research helper on 1 December 2026 on Squaw (Evening Star) Mountain, about 100 ft from the station of Ransome's companion view of Victor. The skyline alone did not fix the place (it fits to 21 px, and the best skyline-only station stood 115 ft too low); the Ajax and Portland shaft houses, placed from the map, settled it. The atlas's editor looked at the picture but did not re-run the fit. Position good to about 100 ft.",
+  "sources": [
+   "source:usgs-rfl00518",
+   "source:lidar-3dep",
+   "source:victor-research-notes-2026"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "From research/victor/v31-camera-fits.md and v31-stations.json.",
+  "photo": "photo:victor:usgs-rfl00518",
+  "place": "place:victor",
+  "level": "solved",
+  "lat": 38.714678,
+  "lon": -105.146138,
+  "height_ft": 5.2,
+  "heading": 75.85,
+  "pitch": 0.0,
+  "roll": 0.37,
+  "fov": 42.3,
+  "cx": 0,
+  "cy": 17.7,
+  "position_error_ft": 100,
+  "heading_error_deg": 0.8,
+  "method": "Skyline (35 points; far range 15 km on the 30 m model, near hill 2.7-3.0 km on the 1 m lidar) fitted over V12's 1,346 cached camera positions with V12's lens held (f 5,950 px +/- 3 per cent); the skyline alone leaves the station free along Squaw's east slope (best 15.2 px, 35 m lower than the summit), so the Ajax and Portland shaft houses (mine records, 110 and 150 ft) were added; with them the good positions lie within about 30 m of V12's station for rfl00519. Scripts v31/py/scan.py, joint.py.",
+  "controls": [
+   {
+    "type": "skyline",
+    "px": [
+     [
+      0,
+      814
+     ],
+     [
+      100,
+      834
+     ],
+     [
+      200,
+      832
+     ],
+     [
+      300,
+      812
+     ],
+     [
+      400,
+      806
+     ],
+     [
+      500,
+      816
+     ],
+     [
+      600,
+      814
+     ],
+     [
+      700,
+      834
+     ],
+     [
+      1000,
+      808
+     ],
+     [
+      1100,
+      802
+     ],
+     [
+      1200,
+      798
+     ],
+     [
+      1300,
+      814
+     ],
+     [
+      1400,
+      814
+     ],
+     [
+      1900,
+      994
+     ],
+     [
+      2000,
+      980
+     ],
+     [
+      2100,
+      968
+     ],
+     [
+      2200,
+      950
+     ],
+     [
+      2300,
+      932
+     ],
+     [
+      2400,
+      918
+     ],
+     [
+      2500,
+      904
+     ],
+     [
+      2600,
+      894
+     ],
+     [
+      2700,
+      880
+     ],
+     [
+      2800,
+      868
+     ],
+     [
+      2900,
+      850
+     ],
+     [
+      3000,
+      826
+     ],
+     [
+      3100,
+      810
+     ],
+     [
+      3200,
+      800
+     ],
+     [
+      3300,
+      780
+     ],
+     [
+      3400,
+      746
+     ],
+     [
+      3500,
+      712
+     ],
+     [
+      3600,
+      684
+     ],
+     [
+      3700,
+      666
+     ],
+     [
+      3800,
+      660
+     ],
+     [
+      3900,
+      660
+     ],
+     [
+      4000,
+      656
+     ]
+    ],
+    "note": "traced off the full file; 750-900 (smoke) and 1500-1850 (hazy far range) left out"
+   },
+   {
+    "type": "structure-point",
+    "name": "Ajax shaft house (mine record 38.71596, -105.1421; 110 ft)",
+    "px": [
+     1540,
+     1900
+    ],
+    "up_ft": 0,
+    "note": "check; misfit 89 px at the chosen station"
+   },
+   {
+    "type": "structure-point",
+    "name": "Portland No. 1 (Burns) lettered shaft house 'PORTLAND G.M.CO' (V6 38.716163, -105.137919)",
+    "px": [
+     2360,
+     1585
+    ],
+    "up_ft": 0,
+    "note": "check; misfit 69 px"
+   }
+  ]
+ },
+ {
+  "id": "station:victor:usgs-rfl00527",
+  "name": "Ransome's view north-north-east from Battle Mountain's east shoulder to Bull Hill, Independence and the Vindicator, 1903 (middle frame)",
+  "grade": "inferred",
+  "basis": "Fitted by a research helper on 1 December 2026 with the two other frames of the panorama, to one station on the east shoulder of Battle Mountain. The far skyline fits this frame to 2.8 px, but the skyline alone did not fix the station, because modern dumps now stand higher than the ground of 1903 beside it; it rests on two mapped mine buildings (the Golden Cycle and the Last Dollar), which are themselves good to 60 to 150 ft. The atlas's editor looked at the picture but did not re-run the fit. Position good to about 150 ft.",
+  "sources": [
+   "source:usgs-rfl00527",
+   "source:lidar-3dep",
+   "source:victor-research-notes-2026"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "From research/victor/v42-battle-mountain-views.md and v42-stations.json. The camera stood on ground that may since have changed. cy is the horizon's height above the picture's centre as a percentage of the picture's height (horizon row 1,406 of 3,259).",
+  "photo": "photo:victor:usgs-rfl00527",
+  "place": "place:victor",
+  "level": "solved",
+  "lat": 38.720416,
+  "lon": -105.133323,
+  "height_ft": 5.2,
+  "heading": 31.32,
+  "pitch": 0.0,
+  "roll": -0.11,
+  "fov": 42.1,
+  "cx": 0,
+  "cy": 6.8,
+  "position_error_ft": 150,
+  "heading_error_deg": 0.5,
+  "method": "Panorama of three frames from one station. (1) Heading of rfl00526 from its far skyline (the range 10-25 km east-north-east, 30 m model) and of rfl00527 from its far range (x 2300-4500); lidar nearer than 600 m ignored (modern pit and dumps). (2) The frames' spacing from tie points matched by eye in the overlaps (528/527: a stack and a headframe; 527/526: a lettered shaft house and an ore-bin tipple): 38.7 and 31.2 deg; the independent fits give 31.0 deg for 527-526 (tie misfit 8 px). (3) Position by resection: the Golden Cycle shaft house in 526 and the 'LAST DOLLAR' building in 528 give two bearings that cross at the station; skyline fits at six alternates 50 m away are as good or worse. Lens near Ransome's (V12): f 5,900 px. Scripts v42/py/pano3.py, final.py.",
+  "controls": [
+   {
+    "type": "skyline",
+    "px": [
+     [
+      200,
+      920
+     ],
+     [
+      300,
+      878
+     ],
+     [
+      400,
+      864
+     ],
+     [
+      500,
+      842
+     ],
+     [
+      600,
+      816
+     ],
+     [
+      700,
+      776
+     ],
+     [
+      800,
+      770
+     ],
+     [
+      900,
+      744
+     ],
+     [
+      1000,
+      724
+     ],
+     [
+      1100,
+      706
+     ],
+     [
+      1200,
+      700
+     ],
+     [
+      1300,
+      698
+     ],
+     [
+      1400,
+      698
+     ],
+     [
+      1500,
+      704
+     ],
+     [
+      1600,
+      724
+     ],
+     [
+      1700,
+      774
+     ],
+     [
+      1800,
+      800
+     ],
+     [
+      1900,
+      814
+     ],
+     [
+      2000,
+      850
+     ],
+     [
+      2100,
+      886
+     ],
+     [
+      2200,
+      922
+     ],
+     [
+      2300,
+      964
+     ],
+     [
+      2400,
+      990
+     ],
+     [
+      2500,
+      1008
+     ],
+     [
+      2600,
+      1022
+     ],
+     [
+      2700,
+      1056
+     ],
+     [
+      2800,
+      1074
+     ],
+     [
+      2900,
+      1076
+     ],
+     [
+      3000,
+      1038
+     ],
+     [
+      3100,
+      1040
+     ],
+     [
+      3200,
+      1028
+     ],
+     [
+      3300,
+      1020
+     ],
+     [
+      3400,
+      1058
+     ],
+     [
+      3500,
+      1052
+     ],
+     [
+      3600,
+      1034
+     ],
+     [
+      3700,
+      1034
+     ],
+     [
+      3800,
+      1050
+     ],
+     [
+      3900,
+      1050
+     ],
+     [
+      4000,
+      1022
+     ],
+     [
+      4100,
+      1032
+     ],
+     [
+      4200,
+      1060
+     ],
+     [
+      4300,
+      1092
+     ],
+     [
+      4400,
+      1130
+     ],
+     [
+      4500,
+      1144
+     ],
+     [
+      4600,
+      1130
+     ]
+    ],
+    "note": "traced off the full file (V31's trace.py, every 100 px; smoke, stacks and buildings left out); used: x 2300-4500 (far range) in the fit; x 700-2300 (Bull Hill) fits within 6 px as a check; x 200-600 lie 43-208 px BELOW today's ground (modern dumps) and are not used"
+   },
+   {
+    "type": "tie",
+    "note": "tie points with the neighbouring frame",
+    "px": [
+     [
+      4048,
+      1310,
+      "rfl00527"
+     ],
+     [
+      733,
+      1249,
+      "rfl00526"
+     ],
+     [
+      4100,
+      1975,
+      "rfl00527"
+     ],
+     [
+      777,
+      1898,
+      "rfl00526"
+     ]
+    ]
+   }
+  ]
+ }
+]

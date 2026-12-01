@@ -1,9 +1,9 @@
 {
  "id": "place:midland",
  "name": "Midland",
- "grade": "measured",
- "error_ft": 400,
- "basis": "The point is the OpenStreetMap hamlet named Midland. It falls within about 300 ft of the building symbols beside the name Midland on the 1894 and 1901 USGS sheets, so the settlement's position is taken as measured to the accuracy of those maps. The railway grade, plain on the 1 m lidar, passes about 700 ft to the north-east. Where the station itself stood is not established. Elevation is the 3DEP ground at the point.",
+ "grade": "inferred",
+ "error_ft": 1000,
+ "basis": "The point is the OpenStreetMap hamlet named Midland. It falls within about 300 ft of the building symbols beside the name Midland on the 1894 and 1901 USGS sheets, so the settlement's position is taken as measured to the accuracy of those maps. The railway grade, plain on the 1 m lidar, passes about 700 ft to the north-east. Where the station itself stood is not established. Elevation is the 3DEP ground at the point. Note of 1 Dec 2026: the two old sheets, as first laid on the ground, sat about 600 ft east of where they belong here. Put right, their building symbols lie about 960 ft west of this point, not within 300 ft, so the agreement that made this position 'measured' does not hold. The point is still the modern map's hamlet; where the settlement of the 1890s stood is good only to about 1,000 ft.",
  "sources": [
   "source:osm-railways",
   "source:usgs-pikes-peak-1894",
@@ -15,7 +15,7 @@
  ],
  "status": "reviewed",
  "contributor": "project",
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "kind": "stop",
  "on_lines": [
   {

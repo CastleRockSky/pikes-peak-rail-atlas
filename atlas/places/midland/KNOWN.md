@@ -10,13 +10,13 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 
 | Structure | Years | Position | Good to | Faces | Detailed model |
 |---|---|---|---|---|---|
-| Buildings at Midland as mapped in 1894 and 1901 | 1894 to ? | measured | 400 ft |  |  |
+| Buildings at Midland as mapped in 1894 and 1901 | 1894 to ? | inferred | 700 ft |  |  |
 | Railway grade through Midland, as it lies on the ground | 1893 to 1949 | measured | 15 ft |  |  |
 | Level bench on the inside of the bend (possible station ground) | 1893 to 1949 | measured | 20 ft |  |  |
 
 ### What each rests on
 
-- **Buildings at Midland as mapped in 1894 and 1901** (measured): The cluster of about six building symbols beside the name Midland on the 1901 edition of the USGS Pikes Peak sheet, west of the creek; the 1894 edition shows a similar cluster at the same spot. Read off the cut map, so good only to the map's accuracy. The symbols are a convention at this scale, not a count of buildings.
+- **Buildings at Midland as mapped in 1894 and 1901** (inferred): The cluster of about six building symbols beside the name Midland on the 1901 edition of the USGS Pikes Peak sheet, west of the creek; the 1894 edition shows a similar cluster at the same spot. Read off the cut map, so good only to the map's accuracy. The symbols are a convention at this scale, not a count of buildings. Note of 1 Dec 2026: the sheet, as first laid on the ground, sat about 630 ft ...
 - **Railway grade through Midland, as it lies on the ground** (measured): A broad, even bench on the 1 m lidar: it comes down the east side of the valley from the north, bends at Midland and runs south-east along the hillside on cut and fill. It follows the OpenStreetMap trace of the Midland Terminal and the railway drawn on the 1901 map, so it is taken to be the railway grade. Centre line read by eye. The years are the railway's, from secondary sources.
 - **Level bench on the inside of the bend (possible station ground)** (measured): On the 1 m lidar the grade widens at the bend into a level bench about 130 ft by 175 ft on its west side, the side toward the settlement, some 700 ft north-east of the mapped buildings. The bench is measured. That it was the station ground is a conjecture from its place and shape alone: no map, photograph or record seen so far shows a depot or siding here, and a modern drive now climbs to it, so ...
 
@@ -35,8 +35,8 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 
 | Layer | Date | Good to |
 |---|---|---|
-| USGS Pikes Peak, 1:125,000, 1894 | 1894 | 400 ft |
-| USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909) | 1901 | 400 ft |
+| USGS Pikes Peak, 1:125,000, 1894 | 1894 | 350 ft |
+| USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909) | 1901 | 250 ft |
 | Shaded ground (1 m lidar) | 2026 | 5 ft |
 | Local relief (1 m lidar): banks, grades and foundations | 2026 | 5 ft |
 

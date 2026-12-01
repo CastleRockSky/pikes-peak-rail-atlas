@@ -3,7 +3,7 @@
  "name": "Victor",
  "grade": "inferred",
  "error_ft": 1000,
- "basis": "The point is OpenStreetMap's for the present town, in the middle of the street grid that the USGS maps surveyed in 1894 and revised in 1902-1903 both letter 'Victor'; the 1903 map's streets fall on the present streets within about 15 m here (tested by eye against the 1 m lidar). It stands for the town, not for a station: the Midland Terminal's depot is a separate record, about 900 ft to the north.",
+ "basis": "The point is OpenStreetMap's for the present town, in the middle of the street grid that the USGS maps surveyed in 1894 and revised in 1902-1903 both letter 'Victor'. (An earlier statement here, that the 1903 map's streets fall on the present streets within about 15 m, was wrong: as first placed that map lay about 700 ft out. Its placing was corrected on 1 Dec 2026; this point never rested on it.) It stands for the town, not for a station: the Midland Terminal's depot is a separate record, about 900 ft to the north.",
  "sources": [
   "source:nrhp-84000899",
   "source:ppld-208-9902-record",
@@ -14,11 +14,17 @@
   "source:usgs-gf7-cripple-creek-special",
   "source:official-guide-timetables",
   "source:lidar-3dep",
-  "source:sanborn-victor-town-sheets"
+  "source:sanborn-victor-town-sheets",
+  "source:sanborn-victor-1896-1919",
+  "source:osm-buildings-victor",
+  "source:nrhp-victor-downtown-1985",
+  "source:victor-research-notes-2026",
+  "source:usgs-rfl00519",
+  "source:naip-air-photographs"
  ],
  "status": "reviewed",
  "contributor": "project",
- "updated": "2026-11-24",
+ "updated": "2026-12-01",
  "kind": "town",
  "on_lines": [
   {
@@ -34,7 +40,7 @@
    "milepost": 44.5
   }
  ],
- "summary": "Victor is the second town of the Cripple Creek district, on the south side of Battle Mountain. Three railways reached it. The Florence and Cripple Creek (3 ft gauge) lists it in its timetable of 2 June 1895, 5.7 miles before Cripple Creek. The Midland Terminal lists it in its timetable of 14 July 1895, 24 miles from Divide, and in every table read to March 1948; its brick depot at 4th Street and Granite Avenue is on the Sanborn sheets of 1900 and 1908, is photographed in the 1940s and was listed on the National Register in 1984. The Colorado Springs and Cripple Creek District (the Short Line) lists it in 1909, 44.5 miles from Colorado Springs, at the end of a branch from Cameron that Poor's Manual of 1902 gives as 5.13 miles. The Sanborn sheets of 1896, 1900 and 1908 show the Midland Terminal's main track passing the north-west corner of the town and its depot on a leg lettered 'Switchback', so that trains reversed to reach it (read from the lettering and the track plan); in December 1896 a freight car served as the depot, and the brick depot is on the sheet of August 1900. The Florence and Cripple Creek ran through the town south of Diamond Avenue to its own frame depot west of 3rd Street. Ten library photographs are held, of 1895 to about 1955.",
+ "summary": "Victor is the second town of the Cripple Creek district, on the south side of Battle Mountain. Three railways reached it. The Florence and Cripple Creek (3 ft gauge) lists it in its timetable of 2 June 1895, 5.7 miles before Cripple Creek. The Midland Terminal lists it in its timetable of 14 July 1895, 24 miles from Divide, and in every table read to March 1948; its brick depot at 4th Street and Granite Avenue is on the Sanborn sheets of 1900 and 1908, is photographed in the 1940s and was listed on the National Register in 1984. The Colorado Springs and Cripple Creek District (the Short Line) lists it in 1909, 44.5 miles from Colorado Springs, at the end of a branch from Cameron that Poor's Manual of 1902 gives as 5.13 miles. The Sanborn sheets of 1896, 1900 and 1908 show the Midland Terminal's main track passing the north-west corner of the town and its depot on a leg lettered 'Switchback', so that trains reversed to reach it (read from the lettering and the track plan); in December 1896 a freight car served as the depot, and the brick depot is on the sheet of August 1900. The Florence and Cripple Creek ran through the town south of Diamond Avenue to its own frame depot west of 3rd Street. 142 of the town's buildings are entered from the Sanborn sheets of 1896, 1900, 1908 and 1919, forty-two of them on the outline of a building or ruin that stands today; the rest are points, not outlines. 21 photographs are held, of 1895 to about 1955.",
  "geometry": {
   "type": "Point",
   "coordinates": [
@@ -50,13 +56,20 @@
   "The last 0.6 mile of the Short Line's branch into Victor is not traced, and where the Florence and Cripple Creek and the Midland Terminal's 'main track' went east of Sanborn sheet 3 is not read.",
   "'R. R. war in front of Strong mine' (1897): the library's explanation names a railway not yet built. What the event was is not established.",
   "Dates of the town itself (platting, incorporation, the fire of 1899) have not been researched: nothing about them is stated here.",
-  "Photographs: found by 13 searches at Denver and 5 at Pikes Peak, first page of results each; not exhaustive. Two (X-546, X-547) were made after 1930; the owner decided on 24 November 2026 to show them. Not fetched: Otto Perry's 'MT depot' of 1935 (OP-12767), whose place is not established; a 1974 view of a station on Phantom Canyon Road that the library places at Alta Vista, 5 miles south (PPLD 002-3279)."
+  "Photographs: found by 13 searches at Denver and 5 at Pikes Peak, first page of results each; not exhaustive. Two (X-546, X-547) were made after 1930; the owner decided on 24 November 2026 to show them. Not fetched: Otto Perry's 'MT depot' of 1935 (OP-12767), whose place is not established; a 1974 view of a station on Phantom Canyon Road that the library places at Alta Vista, 5 miles south (PPLD 002-3279).",
+  "Buildings (1 Dec 2026): 142 are entered from a table that research helpers merged from the four Sanborn editions. The editor has not re-read the sheets. Thirty-eight more are held back: nineteen with a caution (among them whether the Florence and Cripple Creek's depot was one building or two) and nineteen whose position or identity is in doubt. Most entries are points; outlines have still to be traced.",
+  "The electric railway's timber tunnel on North Fifth Street (Sanborn, August 1900): which company's line it served, and when it went, are not established.",
+  "Placed on 1 Dec 2026 from photographs: the Golden Circle's steel tunnel, beside the Portland No. 1 shaft, to about 200 ft. Not yet placed: its steel viaduct over the Midland Terminal (both known from Engineering News, 1898), the Short Line's girder bridge over the Florence and Cripple Creek east of town, and the Short Line's own depot at Second Street and Diamond Avenue (finished October 1902 by the newspapers; which corner is not settled).",
+  "Mines (1 Dec 2026): 41 mines, mills and samplers round the town are entered as points, most good to 80 to 150 ft; several lie outside Victor proper (Elkton, the Cresson, the Vindicator and others) and are kept here until those places are worked up. The ore trestles, tramways, inclines and spurs at them are listed under each mine but none is placed on its own: the Sanborn panels of the outlying mines have still to be fitted to the ground. Not settled: the Cresson (the 1903 shaft and the later works are 590 ft apart, both dug away); whether the numbers 266 and 268 on the 1903 map were read the right way round (Monument and Dillon, 220 ft apart); the Hull City shaft (400 ft).",
+  "Outlines (1 Dec 2026, night): 145 buildings now have outlines; 50 of the earlier points were more than their stated error from the building they stood for. Still points: two lumber yards and a wood yard (not single buildings) and the mines. Twenty-eight held-back buildings were not reached. Start years are still the first sheet that draws each building.",
+  "Depots: the Midland Terminal's brick depot was occupied in November 1897 and burned in August 1899; whether the building on the 1900 sheet reused its walls is not settled. The Florence and Cripple Creek's depot was very probably two buildings on one footing (inferred). A vacant building at the head of Second Street may be the Short Line's depot of 1902 (inferred, moderately likely).",
+  "The trestle at Fifth Street is settled (1 Dec 2026, night): the Sanborn sheets of 1896 and 1900 draw it, about 100 ft long, ending at the street, and the 1908 sheet does not. Open: whether it also spanned the street (160 ft), and which of two buried crossings east of the yard was the newspapers' 'trestle at the east end of the F. & C. C. yards'."
  ],
  "local": {
   "tier": 2,
   "pages": [
    {
-    "title": "Photograph library: 10 library photographs of Victor",
+    "title": "Photograph library: 21 photographs of Victor",
     "href": "photos.html?place=victor"
    }
   ]

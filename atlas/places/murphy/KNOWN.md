@@ -48,7 +48,7 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 | Layer | Date | Good to |
 |---|---|---|
 | USGS Pikes Peak, 1:125,000, 1894 | 1894 | 400 ft |
-| USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909) | 1901 | 400 ft |
+| USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909) | 1901 | 350 ft |
 | USGS Divide, 1:24,000, 1954 | 1954 | 40 ft |
 | USGS Divide, 1:24,000, 1994 | 1994 | 40 ft |
 | Shaded ground (1 m lidar) | 2026 | 5 ft |

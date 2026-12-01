@@ -6337,7 +6337,7 @@
    "places": [
     {
      "place": "place:sl-cathedral-park-trestle",
-     "name": "Cathedral Park trestle, Bison Creek (Short Line)",
+     "name": "Cathedral Park trestle, Bison Creek (Bridge 30A, Short Line)",
      "how": "named",
      "note": ""
     }
@@ -6485,13 +6485,13 @@
    "places": [
     {
      "place": "place:sl-twin-bridges-north",
-     "name": "Twin Bridges, north trestle, on the face above Stratton Park (Short Line)",
+     "name": "Twin Bridges, north trestle, on the face above Stratton Park (Bridge 5A, Short Line)",
      "how": "probable",
      "note": "Tied by working out the camera's place against the lidar, 28 November 2026."
     },
     {
      "place": "place:sl-twin-bridges-south",
-     "name": "Twin Bridges, south trestle, under the cliff above Stratton Park (Short Line)",
+     "name": "Twin Bridges, south trestle, under the cliff above Stratton Park (Bridge 6-A, Short Line)",
      "how": "probable",
      "note": "Tied by working out the camera's place against the lidar, 28 November 2026."
     }
@@ -6540,7 +6540,7 @@
    "places": [
     {
      "place": "place:sl-twin-bridges-north",
-     "name": "Twin Bridges, north trestle, on the face above Stratton Park (Short Line)",
+     "name": "Twin Bridges, north trestle, on the face above Stratton Park (Bridge 5A, Short Line)",
      "how": "probable",
      "note": "Tied by working out the camera's place against the lidar, 28 November 2026."
     }
@@ -6734,7 +6734,7 @@
    "places": [
     {
      "place": "place:sl-cathedral-park-trestle",
-     "name": "Cathedral Park trestle, Bison Creek (Short Line)",
+     "name": "Cathedral Park trestle, Bison Creek (Bridge 30A, Short Line)",
      "how": "named",
      "note": ""
     }
@@ -8168,7 +8168,7 @@
    "places": [
     {
      "place": "place:sl-cathedral-park-trestle",
-     "name": "Cathedral Park trestle, Bison Creek (Short Line)",
+     "name": "Cathedral Park trestle, Bison Creek (Bridge 30A, Short Line)",
      "how": "named",
      "note": ""
     }
@@ -8265,13 +8265,13 @@
    "places": [
     {
      "place": "place:sl-twin-bridges-north",
-     "name": "Twin Bridges, north trestle, on the face above Stratton Park (Short Line)",
+     "name": "Twin Bridges, north trestle, on the face above Stratton Park (Bridge 5A, Short Line)",
      "how": "probable",
      "note": "Tied by working out the camera's place against the lidar, 28 November 2026."
     },
     {
      "place": "place:sl-twin-bridges-south",
-     "name": "Twin Bridges, south trestle, under the cliff above Stratton Park (Short Line)",
+     "name": "Twin Bridges, south trestle, under the cliff above Stratton Park (Bridge 6-A, Short Line)",
      "how": "probable",
      "note": "Tied by working out the camera's place against the lidar, 28 November 2026."
     }
@@ -8320,7 +8320,7 @@
    "places": [
     {
      "place": "place:sl-cathedral-park-trestle",
-     "name": "Cathedral Park trestle, Bison Creek (Short Line)",
+     "name": "Cathedral Park trestle, Bison Creek (Bridge 30A, Short Line)",
      "how": "named",
      "note": ""
     }
@@ -10462,7 +10462,7 @@
    "places": [
     {
      "place": "place:sl-double-horseshoe-trestle",
-     "name": "Double Horseshoe trestle, Little Fountain Creek (Short Line; one of two)",
+     "name": "Double Horseshoe trestle, Little Fountain Creek (Bridge 19A, Short Line; one of two)",
      "how": "probable",
      "note": "Taken from the west end of this crossing by a fair fit of the view to the lidar; no camera fits at the creek's second crossing. The trestle's ends could not be read from it."
     }
@@ -10707,7 +10707,7 @@
    "places": [
     {
      "place": "place:sl-poverty-gulch-trestle",
-     "name": "Poverty Gulch trestle, Cripple Creek (Short Line): approximate site",
+     "name": "Poverty Gulch trestle, Cripple Creek (Short Line)",
      "how": "named",
      "note": "Named by the photographer's lettering on the print. The pin's place is approximate and comes from maps, not from this photograph: no camera could be fitted to it, the gulch being buried."
     }

@@ -35,7 +35,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "kind": "junction",
     "on_lines": [
      {
@@ -49,7 +49,7 @@
     ],
     "summary": "Cameron was a station and small town of the Cripple Creek district at the head of Grassy Gulch, where the Midland Terminal Railway, climbing south from Gillett, swung round a loop towards Bull Hill and Victor, and where the Colorado Springs and Cripple Creek District Railway (the Short Line) met it. The Midland Terminal's timetable of 14 July 1895 has no Cameron: it has Grassy, 19 miles from Divide, where Concord coaches met every train and took passengers to Cripple Creek 'in twenty minutes'. Its timetable of 26 September 1909 has Cameron Junction at 20 miles, and those of 1920 to 1948 have Cameron 46.6 miles from Colorado Springs, 5.3 beyond Gillett. The Short Line's timetable of 26 September 1909 lists Grassy and, 0.7 mile on, Cameron Junction, 39.5 miles from Colorado Springs; Poor's Manual of 1902 gives it a branch from Cameron to Victor of 5.13 miles. A book of 1903 says the Short Line's lines parted at Cameron: one to the right over Hoosier Pass to Cripple Creek, the other to the left through Pinnacle Park to Independence and Victor. Library catalogues and a web history, all secondary, say the place was first called Grassy (or Gassy), that a company bought the townsite in 1899 and laid out Cameron, and that the Woods Investment Company built Pinnacle Park beside it in 1900: a resort with a dancing pavilion, a merry-go-round and animal cages, lying on both sides of the two railways' parallel tracks with a footbridge between. The post office is listed from 10 April 1901 to 31 August 1909. A 1954 newspaper headline says only the bear pits remained. On the 1 m lidar the Midland Terminal's bench comes round the spur east of the flat and ends in a curved bank 5 to 7 ft high, the loop, at about 10,030 ft. A second bench runs beside it about 12 ft lower, and a third leaves the top of the loop westward at 10,040 ft; these fit the Short Line's line as OpenStreetMap traces it, but nothing on the ground says which railway built them. West and south of the loop the present gold mine's pits, roads and waste dumps have buried both lines. The Midland Terminal's depot of 1895, called Grassy, stood at the south-west corner of the loop: a photograph of it has been fitted to the ground, and the timetables' 5.3 miles from Gillett fall at the same spot. The town's streets and Pinnacle Park are drawn on a plat of 1900 but have not been laid on the ground, nor is it known whether the later Cameron station was that building. The Denver Public Library holds two Poley photographs of the stage at the Grassy depot of about 1895, views of Cameron and of Pinnacle Park of about 1900, and an Otto Perry view of a train near Cameron in February 1949; the Pikes Peak Library District holds a view of the park's footbridge. The Victor Heritage Society, a secondary source, posted in November 2026 a town plat dated 7 April 1900, seen here only as a small copy: it names the avenues (Touraine, Gillette, Hoosier, Cameron, Damon, Pinnacle and Acacia) and the streets (First to Fifth), draws the Midland Terminal's loop through the north-west blocks, and letters Pinnacle Park on a tract at the town's south-east corner with the railway running through it. The Society also showed photographs of August 2010, credited to Steven Veatch, of the park's stone bear dens still standing beside the mine's tailings, and an interpretive sign saying that two of the dens have since been rebuilt elsewhere.",
     "open_questions": [
-     "Grassy and Cameron: one spot or two? The catalogues and web history say Grassy was renamed Cameron. The Short Line's 1909 timetable lists both, 0.7 mile apart, so on that railway they were two stops. The Midland Terminal's 1895 table puts Grassy 4 miles past Gillett and its 1909 table puts Cameron Junction 6 miles past (whole miles, and the two tables do not agree on Gillett either: 15 and 14), which fits either the loop or a point up to a mile east of it. The Grassy depot of the 1895 photographs is now placed at the south-west corner of the loop (inferred, 250 ft; structure record), about 660 ft along the line from the junction, so on the Midland Terminal Grassy and Cameron were the same ground. The 1895 Special Map letters 'Grassy' over buildings about 1,970 ft east of the depot, probably the settlement. Still open: whether the Cameron station of 1900 to 1948 was the depot of 1895, and where the Short Line's Grassy of 1909 was.",
+     "Grassy and Cameron: one spot or two? The catalogues and web history say Grassy was renamed Cameron. The Short Line's 1909 timetable lists both, 0.7 mile apart, so on that railway they were two stops. The Midland Terminal's 1895 table puts Grassy 4 miles past Gillett and its 1909 table puts Cameron Junction 6 miles past (whole miles, and the two tables do not agree on Gillett either: 15 and 14), which fits either the loop or a point up to a mile east of it. The Grassy depot of the 1895 photographs is now placed at the south-west corner of the loop (inferred, 250 ft; structure record), about 660 ft along the line from the junction, so on the Midland Terminal Grassy and Cameron were the same ground. The 1895 Special Map letters 'Grassy' over buildings about 1,970 ft east of the depot, probably the settlement. Still open: whether the Cameron station of 1900 to 1948 was the depot of 1895, and where the Short Line's Grassy of 1909 was. Note of 1 Dec 2026: the group of buildings under the word 'Grassy' on the 1895 map lies about 1,450 ft east-south-east of the depot, not 1,970 ft east: the larger figure was that map's placing, which was about 650 ft east and 520 ft north of the ground. The map still draws no building at the depot.",
      "The position rests on timetable miles measured along an OpenStreetMap trace, and on printed altitudes. No map or plat naming Cameron has been seen. Western Mining History's map link (38.7467, -105.0991) is about 1.9 miles east; it gives no source. A plat, a mine map of about 1903, or the USGS sheet south of 38 45 N (not held) would settle it.",
      "How the two railways were joined: a crossing, a junction switch, or both; where the Short Line's Victor branch left; whether the two crests on the loop were two tracks. The ground does not show it. The 1903 book says the Short Line's Victor branch turned left at Cameron and ran through Pinnacle Park, so the branch and the park were on the south side, where the mine now is. Members of the public commenting on the Society's posts say the Short Line crossed the Midland Terminal on the level at the west edge of the town, had a wye at its east edge, and by 1904 had a second track running south-east beside the Midland Terminal through Pinnacle Park. These are unsourced claims: leads to test, not evidence.",
      "Which railway built the lower bench and the bench west of the loop. They are given to the Short Line on OpenStreetMap's tagging and a library caption.",
@@ -92,7 +92,7 @@
     "name": "Cripple Creek",
     "grade": "inferred",
     "error_ft": 1000,
-    "basis": "The point lies on Bennett Avenue near Second Street, in the street grid that the USGS plate surveyed in 1894 and revised in 1902-1903 letters 'Cripple Creek'; that plate's streets fall on the present streets within about 15 m here (by eye against the 1 m lidar). It stands for the town, not for a station: the Midland Terminal depot is a separate record about 530 m east, at the end of Bennett Avenue.",
+    "basis": "The point lies on Bennett Avenue near Second Street, in the street grid that the USGS plate surveyed in 1894 and revised in 1902-1903 letters 'Cripple Creek'. (An earlier statement here, that the 1903 map's streets fall on the present streets within about 15 m, was wrong: as first placed that map lay about 760 ft out. Its placing was corrected on 1 Dec 2026; this point never rested on it.) It stands for the town, not for a station: the Midland Terminal depot is a separate record about 530 m east, at the end of Bennett Avenue.",
     "sources": [
      "source:sanborn-cripple-creek",
      "source:dpl-x-746-record",
@@ -105,7 +105,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "kind": "town",
     "on_lines": [
      {
@@ -136,7 +136,7 @@
      "tier": 2,
      "pages": [
       {
-       "title": "Photograph library: 14 library photographs of Cripple Creek",
+       "title": "Photograph library: 16 photographs of Cripple Creek",
        "href": "photos.html?place=cripple-creek"
       }
      ]
@@ -340,9 +340,9 @@
    "properties": {
     "id": "place:midland",
     "name": "Midland",
-    "grade": "measured",
-    "error_ft": 400,
-    "basis": "The point is the OpenStreetMap hamlet named Midland. It falls within about 300 ft of the building symbols beside the name Midland on the 1894 and 1901 USGS sheets, so the settlement's position is taken as measured to the accuracy of those maps. The railway grade, plain on the 1 m lidar, passes about 700 ft to the north-east. Where the station itself stood is not established. Elevation is the 3DEP ground at the point.",
+    "grade": "inferred",
+    "error_ft": 1000,
+    "basis": "The point is the OpenStreetMap hamlet named Midland. It falls within about 300 ft of the building symbols beside the name Midland on the 1894 and 1901 USGS sheets, so the settlement's position is taken as measured to the accuracy of those maps. The railway grade, plain on the 1 m lidar, passes about 700 ft to the north-east. Where the station itself stood is not established. Elevation is the 3DEP ground at the point. Note of 1 Dec 2026: the two old sheets, as first laid on the ground, sat about 600 ft east of where they belong here. Put right, their building symbols lie about 960 ft west of this point, not within 300 ft, so the agreement that made this position 'measured' does not hold. The point is still the modern map's hamlet; where the settlement of the 1890s stood is good only to about 1,000 ft.",
     "sources": [
      "source:osm-railways",
      "source:usgs-pikes-peak-1894",
@@ -354,7 +354,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -492,7 +492,7 @@
     "name": "Victor",
     "grade": "inferred",
     "error_ft": 1000,
-    "basis": "The point is OpenStreetMap's for the present town, in the middle of the street grid that the USGS maps surveyed in 1894 and revised in 1902-1903 both letter 'Victor'; the 1903 map's streets fall on the present streets within about 15 m here (tested by eye against the 1 m lidar). It stands for the town, not for a station: the Midland Terminal's depot is a separate record, about 900 ft to the north.",
+    "basis": "The point is OpenStreetMap's for the present town, in the middle of the street grid that the USGS maps surveyed in 1894 and revised in 1902-1903 both letter 'Victor'. (An earlier statement here, that the 1903 map's streets fall on the present streets within about 15 m, was wrong: as first placed that map lay about 700 ft out. Its placing was corrected on 1 Dec 2026; this point never rested on it.) It stands for the town, not for a station: the Midland Terminal's depot is a separate record, about 900 ft to the north.",
     "sources": [
      "source:nrhp-84000899",
      "source:ppld-208-9902-record",
@@ -503,11 +503,17 @@
      "source:usgs-gf7-cripple-creek-special",
      "source:official-guide-timetables",
      "source:lidar-3dep",
-     "source:sanborn-victor-town-sheets"
+     "source:sanborn-victor-town-sheets",
+     "source:sanborn-victor-1896-1919",
+     "source:osm-buildings-victor",
+     "source:nrhp-victor-downtown-1985",
+     "source:victor-research-notes-2026",
+     "source:usgs-rfl00519",
+     "source:naip-air-photographs"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-12-01",
     "kind": "town",
     "on_lines": [
      {
@@ -523,7 +529,7 @@
       "milepost": 44.5
      }
     ],
-    "summary": "Victor is the second town of the Cripple Creek district, on the south side of Battle Mountain. Three railways reached it. The Florence and Cripple Creek (3 ft gauge) lists it in its timetable of 2 June 1895, 5.7 miles before Cripple Creek. The Midland Terminal lists it in its timetable of 14 July 1895, 24 miles from Divide, and in every table read to March 1948; its brick depot at 4th Street and Granite Avenue is on the Sanborn sheets of 1900 and 1908, is photographed in the 1940s and was listed on the National Register in 1984. The Colorado Springs and Cripple Creek District (the Short Line) lists it in 1909, 44.5 miles from Colorado Springs, at the end of a branch from Cameron that Poor's Manual of 1902 gives as 5.13 miles. The Sanborn sheets of 1896, 1900 and 1908 show the Midland Terminal's main track passing the north-west corner of the town and its depot on a leg lettered 'Switchback', so that trains reversed to reach it (read from the lettering and the track plan); in December 1896 a freight car served as the depot, and the brick depot is on the sheet of August 1900. The Florence and Cripple Creek ran through the town south of Diamond Avenue to its own frame depot west of 3rd Street. Ten library photographs are held, of 1895 to about 1955.",
+    "summary": "Victor is the second town of the Cripple Creek district, on the south side of Battle Mountain. Three railways reached it. The Florence and Cripple Creek (3 ft gauge) lists it in its timetable of 2 June 1895, 5.7 miles before Cripple Creek. The Midland Terminal lists it in its timetable of 14 July 1895, 24 miles from Divide, and in every table read to March 1948; its brick depot at 4th Street and Granite Avenue is on the Sanborn sheets of 1900 and 1908, is photographed in the 1940s and was listed on the National Register in 1984. The Colorado Springs and Cripple Creek District (the Short Line) lists it in 1909, 44.5 miles from Colorado Springs, at the end of a branch from Cameron that Poor's Manual of 1902 gives as 5.13 miles. The Sanborn sheets of 1896, 1900 and 1908 show the Midland Terminal's main track passing the north-west corner of the town and its depot on a leg lettered 'Switchback', so that trains reversed to reach it (read from the lettering and the track plan); in December 1896 a freight car served as the depot, and the brick depot is on the sheet of August 1900. The Florence and Cripple Creek ran through the town south of Diamond Avenue to its own frame depot west of 3rd Street. 142 of the town's buildings are entered from the Sanborn sheets of 1896, 1900, 1908 and 1919, forty-two of them on the outline of a building or ruin that stands today; the rest are points, not outlines. 21 photographs are held, of 1895 to about 1955.",
     "open_questions": [
      "Settled from the Sanborn sheets (24 Nov 2026): the brick depot's footprint and corner, and that it was built between December 1896 and August 1900, not in 1895. Whether it stands today has not been checked on the ground.",
      "Poley's 'Midland Terminal, Victor' (P-973, 1895-1899) shows a clapboarded frame station building. The Sanborn sheet of December 1896 shows NO Midland Terminal building in the town, only a freight car used as its depot at 5th and Granite, and the brick depot is there by August 1900. So P-973 is either a frame depot built and replaced between 1897 and 1900 (no sheet of those years was read), the Florence and Cripple Creek's depot (plain frame in 1896, iron clad by 1900) under a wrong title, or another place. Narrowed, not settled.",
@@ -532,13 +538,20 @@
      "The last 0.6 mile of the Short Line's branch into Victor is not traced, and where the Florence and Cripple Creek and the Midland Terminal's 'main track' went east of Sanborn sheet 3 is not read.",
      "'R. R. war in front of Strong mine' (1897): the library's explanation names a railway not yet built. What the event was is not established.",
      "Dates of the town itself (platting, incorporation, the fire of 1899) have not been researched: nothing about them is stated here.",
-     "Photographs: found by 13 searches at Denver and 5 at Pikes Peak, first page of results each; not exhaustive. Two (X-546, X-547) were made after 1930; the owner decided on 24 November 2026 to show them. Not fetched: Otto Perry's 'MT depot' of 1935 (OP-12767), whose place is not established; a 1974 view of a station on Phantom Canyon Road that the library places at Alta Vista, 5 miles south (PPLD 002-3279)."
+     "Photographs: found by 13 searches at Denver and 5 at Pikes Peak, first page of results each; not exhaustive. Two (X-546, X-547) were made after 1930; the owner decided on 24 November 2026 to show them. Not fetched: Otto Perry's 'MT depot' of 1935 (OP-12767), whose place is not established; a 1974 view of a station on Phantom Canyon Road that the library places at Alta Vista, 5 miles south (PPLD 002-3279).",
+     "Buildings (1 Dec 2026): 142 are entered from a table that research helpers merged from the four Sanborn editions. The editor has not re-read the sheets. Thirty-eight more are held back: nineteen with a caution (among them whether the Florence and Cripple Creek's depot was one building or two) and nineteen whose position or identity is in doubt. Most entries are points; outlines have still to be traced.",
+     "The electric railway's timber tunnel on North Fifth Street (Sanborn, August 1900): which company's line it served, and when it went, are not established.",
+     "Placed on 1 Dec 2026 from photographs: the Golden Circle's steel tunnel, beside the Portland No. 1 shaft, to about 200 ft. Not yet placed: its steel viaduct over the Midland Terminal (both known from Engineering News, 1898), the Short Line's girder bridge over the Florence and Cripple Creek east of town, and the Short Line's own depot at Second Street and Diamond Avenue (finished October 1902 by the newspapers; which corner is not settled).",
+     "Mines (1 Dec 2026): 41 mines, mills and samplers round the town are entered as points, most good to 80 to 150 ft; several lie outside Victor proper (Elkton, the Cresson, the Vindicator and others) and are kept here until those places are worked up. The ore trestles, tramways, inclines and spurs at them are listed under each mine but none is placed on its own: the Sanborn panels of the outlying mines have still to be fitted to the ground. Not settled: the Cresson (the 1903 shaft and the later works are 590 ft apart, both dug away); whether the numbers 266 and 268 on the 1903 map were read the right way round (Monument and Dillon, 220 ft apart); the Hull City shaft (400 ft).",
+     "Outlines (1 Dec 2026, night): 145 buildings now have outlines; 50 of the earlier points were more than their stated error from the building they stood for. Still points: two lumber yards and a wood yard (not single buildings) and the mines. Twenty-eight held-back buildings were not reached. Start years are still the first sheet that draws each building.",
+     "Depots: the Midland Terminal's brick depot was occupied in November 1897 and burned in August 1899; whether the building on the 1900 sheet reused its walls is not settled. The Florence and Cripple Creek's depot was very probably two buildings on one footing (inferred). A vacant building at the head of Second Street may be the Short Line's depot of 1902 (inferred, moderately likely).",
+     "The trestle at Fifth Street is settled (1 Dec 2026, night): the Sanborn sheets of 1896 and 1900 draw it, about 100 ft long, ending at the street, and the 1908 sheet does not. Open: whether it also spanned the street (160 ft), and which of two buried crossings east of the yard was the newspapers' 'trestle at the east end of the F. & C. C. yards'."
     ],
     "local": {
      "tier": 2,
      "pages": [
       {
-       "title": "Photograph library: 10 library photographs of Victor",
+       "title": "Photograph library: 21 photographs of Victor",
        "href": "photos.html?place=victor"
       }
      ]
@@ -572,7 +585,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -620,7 +633,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -669,7 +682,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -717,7 +730,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -765,7 +778,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -814,7 +827,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -863,7 +876,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -913,7 +926,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -962,7 +975,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1012,7 +1025,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1062,7 +1075,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1102,16 +1115,17 @@
     "valid_to": 1920,
     "grade": "measured",
     "error_ft": 10,
-    "basis": "OpenStreetMap way 99569089: a tunnel on the grade. Its length is the map trace's. The westernmost tunnel OpenStreetMap marks on the Short Line, and the ninth counting those found on the lidar east of it. No 1 m lidar is published here, so it has not been tested. The westernmost tunnel OpenStreetMap marks on the Short Line, about 1,700 ft west of the Clyde pin. The National Register nomination of 1999 says: 'Immediately west of Clyde the road enters Tunnel No. 9 (milepost 24.6), which is 268' long, curved, and heavily timbered', and its map labels the tunnel there. An interpretive sign at Clyde, photographed by the owner, says the same and gives about 245 ft and a restoration in 2010-11; the State Historical Fund lists a grant of $200,000 to Teller County for 'Short Line Tunnel #9 - Gold Camp Road Tunnel'. So this is No. 9, the last of the nine. The position is OpenStreetMap's: no 1 m lidar is published here, so it is not tested against the ground. The three lengths given (268 ft, 245 ft, and about 220 ft on the modern map) do not agree. All of this is from secondary sources. The nomination gives Tunnel No. 9 at milepost 24.6 from Point Sublime, 268 ft long. Portals read from the 1 m lidar (26 November 2026): 38.731923, -105.025383 and 38.731816, -105.026156, 225 ft apart along the bore, good to about 10 and 10 ft. Both faces sharp; road grade continuous through: consistent with the open, restored road tunnel the sign describes. A portal is taken where the ground has risen a portal's height above the grade, so the length reads 5 to 15 per cent short of a measured tunnel where the faces are sharp (research/structures/tunnels.md). A photo-guide of 1988 numbers this 'Tunnel #9' by its place along the road, in the same order as the atlas (secondary source; read on the page by me). It calls it 'the last of the nine tunnels that were built on The Short Line', timbered and bored on a curve, its west portal opening on Cathedral Park, and quotes Engineering News of 1902 for a total of 2,404 ft of tunnel on the line. The National Register's mileposts for the tunnels (1998) prove to be this book's car-mileage figures less 5.6 miles, so the Register and the book are one witness to the numbering, not two.",
+    "basis": "OpenStreetMap way 99569089: a tunnel on the grade. Its length is the map trace's. The westernmost tunnel OpenStreetMap marks on the Short Line, and the ninth counting those found on the lidar east of it. No 1 m lidar is published here, so it has not been tested. The westernmost tunnel OpenStreetMap marks on the Short Line, about 1,700 ft west of the Clyde pin. The National Register nomination of 1999 says: 'Immediately west of Clyde the road enters Tunnel No. 9 (milepost 24.6), which is 268' long, curved, and heavily timbered', and its map labels the tunnel there. An interpretive sign at Clyde, photographed by the owner, says the same and gives about 245 ft and a restoration in 2010-11; the State Historical Fund lists a grant of $200,000 to Teller County for 'Short Line Tunnel #9 - Gold Camp Road Tunnel'. So this is No. 9, the last of the nine. The position is OpenStreetMap's: no 1 m lidar is published here, so it is not tested against the ground. The three lengths given (268 ft, 245 ft, and about 220 ft on the modern map) do not agree. All of this is from secondary sources. The nomination gives Tunnel No. 9 at milepost 24.6 from Point Sublime, 268 ft long. Portals read from the 1 m lidar (26 November 2026): 38.731923, -105.025383 and 38.731816, -105.026156, 225 ft apart along the bore, good to about 10 and 10 ft. Both faces sharp; road grade continuous through: consistent with the open, restored road tunnel the sign describes. A portal is taken where the ground has risen a portal's height above the grade, so the length reads 5 to 15 per cent short of a measured tunnel where the faces are sharp (research/structures/tunnels.md). A photo-guide of 1988 numbers this 'Tunnel #9' by its place along the road, in the same order as the atlas (secondary source; read on the page by me). It calls it 'the last of the nine tunnels that were built on The Short Line', timbered and bored on a curve, its west portal opening on Cathedral Park, and quotes Engineering News of 1902 for a total of 2,404 ft of tunnel on the line. The National Register's mileposts for the tunnels (1998) prove to be this book's car-mileage figures less 5.6 miles, so the Register and the book are one witness to the numbering, not two. The railway's own valuation sheet 7 (about 1915 to 1920; National Archives 100307019) letters 'TUNNEL No 9.' with the stations of its ends, 1600+71.5 and 1603+39.5: 268.0 ft, the same as the Register's figure, which therefore very probably came from the railway's records. Both marks were read by the atlas's editor on an enlargement on 1 Dec 2026 (an earlier reading of the first as 1600+17.5, giving 322 ft, was a misreading). The present faces are 223 to 225 ft apart on the lidar. Why the tunnel is some 45 ft shorter today is not known: timber portal sets since removed, a cutting-back when the road was made or the tunnel restored, or the lidar reading short; the stationing suggests the difference is at the west end, but not firmly.",
     "sources": [
      "source:osm-railways",
      "source:nrhp-cscc-1999",
      "source:lidar-3dep",
-     "source:wolfe-gold-camp-road-1988"
+     "source:wolfe-gold-camp-road-1988",
+     "source:cscc-valuation-sheets-7-8"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1119,7 +1133,7 @@
       "milepost": null
      }
     ],
-    "summary": "Tunnel No. 9 of the Colorado Springs and Cripple Creek District Railway (the Short Line): 268 ft long by the National Register nomination of 1999, a secondary source. Not worked up.",
+    "summary": "Tunnel No. 9 of the Colorado Springs and Cripple Creek District Railway (the Short Line), west of Clyde: 268 ft long by the railway's own valuation sheet of about 1915 to 1920; its present faces are about 225 ft apart.",
     "local": {
      "ends": [
       [
@@ -1151,7 +1165,7 @@
     "valid_to": 1915,
     "grade": "measured",
     "error_ft": 10,
-    "basis": "OpenStreetMap way 525706316: a tunnel on the grade. Its length is the map trace's. On the 1 m lidar the route passes under cover here for about 230 ft (up to 139 ft of ground above the grade line), from 38.54731, -105.10516 to 38.54780, -105.10467: the portals, to about 30 ft; the length is of ground more than 16 ft above the grade, so approach cuttings are not counted (atlas/tools/find_tunnels.py). This tunnel was not on the line as first built: it was driven in 1896 for the 'high line' that replaced the first line on the canyon floor after the cloudburst of 30 July 1895. Newspapers of the time, read on the page images: 'A start has also been made on the north end of the tunnel at mile post 15. This tunnel will be 275 feet in length' (Colorado Daily Chieftain, 23 March 1896); a blast 'on the tunnel between Adelaide and McCourt' on the night of 9 April 1896 killed one man, P. McGinnis (Rocky Mountain News, 10 and 11 April 1896); the contractors 'have let daylight through the new tunnel near Adelaide' (Colorado Weekly Chieftain, 21 May 1896); and the high line opened on 27 June 1896. That the tunnel of those reports is this one is inferred: it is 14.8 miles from Florence by the survey's stationing, and the other tunnel is at 11.0. The railway's field notes of 1894 (Sumner's amended-route map) agree: near station 782 from Florence they go 1,800 ft round the creek's bend south of the spur, on the valley floor, where the road goes 970 ft through it. No grade round the bend survives on the lidar that can be told from the creek's own deposits. Length: 275 ft as planned in 1896; about 290 ft on the modern map; 230 ft under cover on the lidar; 215 ft in N. D. Holmes's guide (2013, secondary), who calls it Tunnel 2. No length as built has been found in a record of the time. Holmes dates its start to February 1894, which the newspapers contradict: that was the other tunnel. Portals read from the 1 m lidar (26 November 2026): 38.547305, -105.105164 and 38.547800, -105.104667, 230 ft apart along the bore, good to about 10 and 10 ft. Both faces sharp; road (phantom canyon road) runs through: consistent with an open road tunnel. A portal is taken where the ground has risen a portal's height above the grade, so the length reads 5 to 15 per cent short of a measured tunnel where the faces are sharp (research/structures/tunnels.md). This is the railway's Tunnel No. 2, on the high line of 1896 below Adelaide: Wilkins's book of 1976 (a later account, read on the page by a helper) shows a photograph of its south portal with a milepost reading 15, and gives the portal as 15 miles and about a hundred feet from Florence. Measured along the atlas's line the south portal is at mile 14.8, about 1,100 ft short of that; the mileposts in the lower canyon read about 0.2 mile above the measured line, which is not explained. The 1,100 ft is now explained (29 November 2026): the railway counted from the Denver and Rio Grande's depot at Florence, 0.274 mile before its own line began, and the posts on the high line seem to have been counted on from its south end; so measured, the south portal comes within about 260 ft of the milepost in the photograph. Inferred.",
+    "basis": "OpenStreetMap way 525706316: a tunnel on the grade. Its length is the map trace's. On the 1 m lidar the route passes under cover here for about 230 ft (up to 139 ft of ground above the grade line), from 38.54731, -105.10516 to 38.54780, -105.10467: the portals, to about 30 ft; the length is of ground more than 16 ft above the grade, so approach cuttings are not counted (atlas/tools/find_tunnels.py). This tunnel was not on the line as first built: it was driven in 1896 for the 'high line' that replaced the first line on the canyon floor after the cloudburst of 30 July 1895. Newspapers of the time, read on the page images: 'A start has also been made on the north end of the tunnel at mile post 15. This tunnel will be 275 feet in length' (Colorado Daily Chieftain, 23 March 1896); a blast 'on the tunnel between Adelaide and McCourt' on the night of 9 April 1896 killed one man, P. McGinnis (Rocky Mountain News, 10 and 11 April 1896); the contractors 'have let daylight through the new tunnel near Adelaide' (Colorado Weekly Chieftain, 21 May 1896); and the high line opened on 27 June 1896. That the tunnel of those reports is this one is inferred: it is 14.8 miles from Florence by the survey's stationing, and the other tunnel is at 11.0. The railway's field notes of 1894 (Sumner's amended-route map) agree: near station 782 from Florence they go 1,800 ft round the creek's bend south of the spur, on the valley floor, where the road goes 970 ft through it. No grade round the bend survives on the lidar that can be told from the creek's own deposits. Length: 275 ft as planned in 1896; about 290 ft on the modern map; 230 ft under cover on the lidar; 215 ft in N. D. Holmes's guide (2013, secondary), who calls it Tunnel 2. No length as built has been found in a record of the time. Holmes dates its start to February 1894, which the newspapers contradict: that was the other tunnel. Portals read from the 1 m lidar (26 November 2026): 38.547305, -105.105164 and 38.547800, -105.104667, 230 ft apart along the bore, good to about 10 and 10 ft. Both faces sharp; road (phantom canyon road) runs through: consistent with an open road tunnel. A portal is taken where the ground has risen a portal's height above the grade, so the length reads 5 to 15 per cent short of a measured tunnel where the faces are sharp (research/structures/tunnels.md). This is the railway's Tunnel No. 2, on the high line of 1896 below Adelaide: Wilkins's book of 1976 (a later account, read on the page by a helper) shows a photograph of its south portal with a milepost reading 15, and gives the portal as 15 miles and about a hundred feet from Florence. Measured along the atlas's line the south portal is at mile 14.8, about 1,100 ft short of that; the mileposts in the lower canyon read about 0.2 mile above the measured line, which is not explained. The 1,100 ft is now explained (29 November 2026): the railway counted from the Denver and Rio Grande's depot at Florence, 0.274 mile before its own line began, and the posts on the high line seem to have been counted on from its south end; so measured, the south portal comes within about 260 ft of the milepost in the photograph. Inferred. Re-measured on 1 Dec 2026 by a research helper: 249 ft between the two portal faces on the 1 m lidar, each face good to about 10 ft (the method reads 5 to 15 per cent short of a taped length). Lengths on record: 275 ft (evidence: Colorado Daily Chieftain 23 Mar 1896); 247 ft (secondary: Wilkins 1976, table (OCR snippet)); 215 ft (secondary: N. D. Holmes, RMRRC tour guide, 2013); 294 ft (modern map: OpenStreetMap way 525706316). Ground supports about 250-275 ft: 249 ft measured; Wilkins 247 and the 1896 plan 275 both fit; Holmes 215 is too short; OSM 294 is long (takes in the 39 ft north approach cut). Both tunnels are still open, with Phantom Canyon Road running through them; no third tunnel is on the ground or in print.",
     "sources": [
      "source:osm-railways",
      "source:lidar-3dep",
@@ -1163,7 +1177,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1175,15 +1189,15 @@
     "local": {
      "ends": [
       [
-       -105.105164,
-       38.547305
+       -105.10519,
+       38.547278
       ],
       [
-       -105.104667,
-       38.5478
+       -105.10465,
+       38.547816
       ]
      ],
-     "length_ft": 230
+     "length_ft": 249
     }
    }
   },
@@ -1203,7 +1217,7 @@
     "valid_to": 1915,
     "grade": "measured",
     "error_ft": 10,
-    "basis": "OpenStreetMap way 525717269: a tunnel on the grade. Its length is the map trace's. On the 1 m lidar the route passes under cover here for about 131 ft (up to 99 ft of ground above the grade line), from 38.51957, -105.12463 to 38.51959, -105.12509: the portals, to about 30 ft; the length is of ground more than 16 ft above the grade, so approach cuttings are not counted (atlas/tools/find_tunnels.py). This was the only tunnel on the line as first built. 'The 165-foot tunnel on the Florence and Cripple Creek railroad in Eight Mile canon, eleven miles from this city, was cut through the rock yesterday' (Rocky Mountain News, dated Florence 18 February 1894, read on the page image): so holed through on 17 February 1894. In the flood of 30 July 1895 'the water in the tunnel was 6 feet high' (Florence Chronicle, quoted in the Colorado Daily Chieftain, 3 August 1895). The railway's field notes of 1894 (Sumner's amended-route map), rebuilt and laid on the ground, pass 8 ft from this pin at survey station 584+73 from Florence, 11.0 miles out, which agrees with the newspaper's eleven miles. The notes mention no tunnel anywhere. Length: 165 ft in the newspaper of 1894; about 190 ft on the modern map; 131 ft under cover on the lidar; 314 ft in N. D. Holmes's guide (2013, secondary), who calls it Tunnel 1. Not settled. Portals read from the 1 m lidar (26 November 2026): 38.519567, -105.124594 and 38.519592, -105.125123, 151 ft apart along the bore, good to about 10 and 10 ft. Both faces sharp; road runs through: consistent with an open road tunnel. A portal is taken where the ground has risen a portal's height above the grade, so the length reads 5 to 15 per cent short of a measured tunnel where the faces are sharp (research/structures/tunnels.md). This is the railway's Tunnel No. 1: Wilkins's book of 1976 (a later account, read on the page by a helper) gives it as a 160 ft tunnel through a rocky shoulder, holed through about 24 February 1894, half filled with debris by the flood of 21 July 1912; the lidar reads 151 ft. It lies at mile 11.0 from Florence, some two miles above the canyon's mouth, though the book says 'just inside' the canyon. The mile from Florence given above is by the survey; the railway's own mile for the tunnel is 11.3, counted from the Denver and Rio Grande depot, 0.274 mile further back, and the middle of the bore falls within 20 ft of that (29 November 2026).",
+    "basis": "OpenStreetMap way 525717269: a tunnel on the grade. Its length is the map trace's. On the 1 m lidar the route passes under cover here for about 131 ft (up to 99 ft of ground above the grade line), from 38.51957, -105.12463 to 38.51959, -105.12509: the portals, to about 30 ft; the length is of ground more than 16 ft above the grade, so approach cuttings are not counted (atlas/tools/find_tunnels.py). This was the only tunnel on the line as first built. 'The 165-foot tunnel on the Florence and Cripple Creek railroad in Eight Mile canon, eleven miles from this city, was cut through the rock yesterday' (Rocky Mountain News, dated Florence 18 February 1894, read on the page image): so holed through on 17 February 1894. In the flood of 30 July 1895 'the water in the tunnel was 6 feet high' (Florence Chronicle, quoted in the Colorado Daily Chieftain, 3 August 1895). The railway's field notes of 1894 (Sumner's amended-route map), rebuilt and laid on the ground, pass 8 ft from this pin at survey station 584+73 from Florence, 11.0 miles out, which agrees with the newspaper's eleven miles. The notes mention no tunnel anywhere. Length: 165 ft in the newspaper of 1894; about 190 ft on the modern map; 131 ft under cover on the lidar; 314 ft in N. D. Holmes's guide (2013, secondary), who calls it Tunnel 1. Not settled. Portals read from the 1 m lidar (26 November 2026): 38.519567, -105.124594 and 38.519592, -105.125123, 151 ft apart along the bore, good to about 10 and 10 ft. Both faces sharp; road runs through: consistent with an open road tunnel. A portal is taken where the ground has risen a portal's height above the grade, so the length reads 5 to 15 per cent short of a measured tunnel where the faces are sharp (research/structures/tunnels.md). This is the railway's Tunnel No. 1: Wilkins's book of 1976 (a later account, read on the page by a helper) gives it as a 160 ft tunnel through a rocky shoulder, holed through about 24 February 1894, half filled with debris by the flood of 21 July 1912; the lidar reads 151 ft. It lies at mile 11.0 from Florence, some two miles above the canyon's mouth, though the book says 'just inside' the canyon. The mile from Florence given above is by the survey; the railway's own mile for the tunnel is 11.3, counted from the Denver and Rio Grande depot, 0.274 mile further back, and the middle of the bore falls within 20 ft of that (29 November 2026). Re-measured on 1 Dec 2026 by a research helper: 161 ft between the two portal faces on the 1 m lidar, each face good to about 10 ft (the method reads 5 to 15 per cent short of a taped length). Lengths on record: 165 ft (evidence: Rocky Mountain News 19 Feb 1894); 166 ft (secondary: Wilkins 1976, table (OCR snippet; its date not seen)); 160 ft (secondary: Wilkins 1976, text pp. 29, 34); 314 ft (secondary: N. D. Holmes, RMRRC tour guide, 2013); 188 ft (modern map: OpenStreetMap way 525717269 (modern map trace)). Ground supports 160-166 ft: 161 ft measured. Holmes 314 ft is contradicted (about twice the bore). OSM 188 ft probably takes in part of the 72 ft east approach cut. Both tunnels are still open, with Phantom Canyon Road running through them; no third tunnel is on the ground or in print.",
     "sources": [
      "source:osm-railways",
      "source:lidar-3dep",
@@ -1215,7 +1229,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1227,15 +1241,15 @@
     "local": {
      "ends": [
       [
-       -105.124594,
+       -105.124574,
        38.519567
       ],
       [
-       -105.125123,
-       38.519592
+       -105.125135,
+       38.519593
       ]
      ],
-     "length_ft": 151
+     "length_ft": 161
     }
    }
   },
@@ -1260,7 +1274,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "town",
     "on_lines": [
      {
@@ -1292,7 +1306,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "other",
     "on_lines": [
      {
@@ -1324,7 +1338,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "other",
     "on_lines": [
      {
@@ -1356,7 +1370,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "town",
     "on_lines": [
      {
@@ -1392,7 +1406,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "other",
     "on_lines": [
      {
@@ -1424,7 +1438,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -1456,7 +1470,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -1493,7 +1507,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -1526,7 +1540,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "town",
     "on_lines": [
      {
@@ -1562,7 +1576,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1608,7 +1622,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1655,7 +1669,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1850,17 +1864,18 @@
     "grade": "inferred",
     "error_ft": 20,
     "kind": "tunnel",
-    "basis": "The 1951 USGS map draws the road here through a tunnel symbol; the 1994 edition draws the road round the hill with no tunnel. On the 1 m lidar a dead-end cut runs north-east from the present car park to the foot of a hill, and a notch opens on the hill's far side at the same level, with about 108 ft of ground over the line between: taken to be the two portals, at 38.83466, -105.13725 and 38.83548, -105.13629, about 405 ft apart (the far one may have been cut back when the bypass was dug). On the ground: the owner's photographs of 3 July 2026, taken about 50 ft from the south-west portal, show a mouth faced with timber, half buried by heaps of spoil, at the head of a cut in red gravel. That it was the Midland Terminal's tunnel, used by Highway 67 as a one-lane tunnel until it was closed in 1993 or bypassed in 1994 after a partial collapse, is from secondary accounts that give no source; the name 'Little Ike Tunnel' is theirs and may be modern. E. J. Haley's 'Map of the Midland Terminal Railway' (Pikes Peak Library District, catalogued 1917-1921; it shows the line as it was after 1918, and when it was drawn is not stated) letters 'WATERS TUNNEL' against a short dashed stretch of the line just north-west of Waters station, and marks no other tunnel between Divide and Cripple Creek: so the railway-era name was Waters Tunnel. No date of building has been found: the railway reached Gillett in July 1894, so the tunnel is taken to be of that year. No timetable held mentions it. The atlas's traced route used to follow the highway's bypass here, up to about 170 ft from the bore; it now runs straight between the two portals. Portals read from the 1 m lidar (26 November 2026): 38.835456, -105.136322 and 38.834673, -105.137233, 385 ft apart along the bore, good to about 20 and 10 ft. South-west face sharp; north-east end rises over about 12 m (spoil, or the face cut back by the 1994 bypass, as the pin already suggests). A portal is taken where the ground has risen a portal's height above the grade, so the length reads 5 to 15 per cent short of a measured tunnel where the faces are sharp (research/structures/tunnels.md).",
+    "basis": "The 1951 USGS map draws the road here through a tunnel symbol; the 1994 edition draws the road round the hill with no tunnel. On the 1 m lidar a dead-end cut runs north-east from the present car park to the foot of a hill, and a notch opens on the hill's far side at the same level, with about 108 ft of ground over the line between: taken to be the two portals, at 38.83466, -105.13725 and 38.83548, -105.13629, about 405 ft apart (the far one may have been cut back when the bypass was dug). On the ground: the owner's photographs of 3 July 2026, taken about 50 ft from the south-west portal, show a mouth faced with timber, half buried by heaps of spoil, at the head of a cut in red gravel. That it was the Midland Terminal's tunnel, used by Highway 67 as a one-lane tunnel until it was closed in 1993 or bypassed in 1994 after a partial collapse, is from secondary accounts that give no source; the name 'Little Ike Tunnel' is theirs and may be modern. E. J. Haley's 'Map of the Midland Terminal Railway' (Pikes Peak Library District, catalogued 1917-1921; it shows the line as it was after 1918, and when it was drawn is not stated) letters 'WATERS TUNNEL' against a short dashed stretch of the line just north-west of Waters station, and marks no other tunnel between Divide and Cripple Creek: so the railway-era name was Waters Tunnel. No date of building has been found: the railway reached Gillett in July 1894, so the tunnel is taken to be of that year. No timetable held mentions it. The atlas's traced route used to follow the highway's bypass here, up to about 170 ft from the bore; it now runs straight between the two portals. Note of 1 Dec 2026: The railway's own valuation sheet 4 (about 1915 to 1920) letters 'TUNNEL 415'' between stations 526+60 and 530+75, with a curve beginning inside the bore, and a 'WATTERS' siding of 719 ft south of the south portal; both station marks were read at full size by a helper on 1 Dec 2026. The present faces are about 400 ft apart on the lidar, within 5 ft of the portal points held here. Portals read from the 1 m lidar (26 November 2026): 38.835456, -105.136322 and 38.834673, -105.137233, 385 ft apart along the bore, good to about 20 and 10 ft. South-west face sharp; north-east end rises over about 12 m (spoil, or the face cut back by the 1994 bypass, as the pin already suggests). A portal is taken where the ground has risen a portal's height above the grade, so the length reads 5 to 15 per cent short of a measured tunnel where the faces are sharp (research/structures/tunnels.md).",
     "sources": [
      "source:usgs-cripple-creek-north-1951",
      "source:lidar-3dep",
      "source:owner-field-photographs",
      "source:waters-tunnel-secondary",
-     "source:haley-mt-map"
+     "source:haley-mt-map",
+     "source:mt-valuation-sheets-2-8"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "valid_from": 1894,
     "on_lines": [
      {
@@ -2417,27 +2432,28 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.098632,
-     38.746413
+     -105.098795,
+     38.746567
     ]
    },
    "properties": {
     "id": "place:sl-west-beaver-creek-trestle",
     "name": "West Beaver Creek trestle (Trestle 36A, Short Line)",
     "grade": "inferred",
-    "error_ft": 20,
+    "error_ft": 30,
     "kind": "trestle",
-    "basis": "On the 1 m lidar the grade stops at 38.746554, -105.097863 and begins again at 38.746272, -105.099400, 545 ft apart, with the ground up to 81 ft below the grade line between them and nothing standing in the opening; the ends are where the ground comes back to the grade line, each good to about 20 ft (research/structures/bridges.md, br-sl-10). Low mounds stand on the valley floor under the line, which may be footings; not examined. Engineering News of 1 May 1902 (read on the page) calls the trestle over West Beaver Creek, two and a half miles east of Cameron, the longest and highest on the line, 500 ft long and 84 ft high, of timber on concrete piers, and says its piers were washed out in May 1901. That the opening here is that trestle is inferred from the creek's name, the distance from Cameron and the size; no map or photograph has been matched to it. The present road leaves the railway's line and goes round the head of the valley. Looked at again: the trestle ran crest to crest between benches with no approach fills, 486 ft against the 500 printed (a later writer gives 491); two low mounds 112 ft apart on the valley floor may be what is left of the concrete piers, not settled. No photograph of it has been found. A photo-guide of 1988 heads it 'Trestle 36A': damaged in the flood of 1901, repaired with temporary timbers, and damaged again in the flood of 1965 after the by-pass road was in use (read on the page by me; secondary). Its photograph shows cross-braced timber bents still standing in the 1980s. The book's road is on the by-pass here, so its mileage does not test this pin. The railway's bridge numbers appear to be the mile from Colorado Springs followed by a letter for the order within that mile: six known numbers (3-A, 8A, 9A, 9B, 13A, 36A) all fall at that mile on the atlas's line. An inference from those six; no list of the railway's bridges has been found. Colorado Springs newspapers of 20 and 22 May 1901 (machine text, not checked on the page) say the flood took out the middle bent and three of the concrete piers and stopped traffic for about two days.",
+    "basis": "On the 1 m lidar the grade stops at 38.746554, -105.097863 and begins again at 38.746272, -105.099400, 545 ft apart, with the ground up to 81 ft below the grade line between them and nothing standing in the opening; the ends are where the ground comes back to the grade line, each good to about 20 ft (research/structures/bridges.md, br-sl-10). Low mounds stand on the valley floor under the line, which may be footings; not examined. Engineering News of 1 May 1902 (read on the page) calls the trestle over West Beaver Creek, two and a half miles east of Cameron, the longest and highest on the line, 500 ft long and 84 ft high, of timber on concrete piers, and says its piers were washed out in May 1901. That the opening here is that trestle is inferred from the creek's name, the distance from Cameron and the size; no map or photograph has been matched to it. The present road leaves the railway's line and goes round the head of the valley. Looked at again: the trestle ran crest to crest between benches with no approach fills, 486 ft against the 500 printed (a later writer gives 491); two low mounds 112 ft apart on the valley floor may be what is left of the concrete piers, not settled. No photograph of it has been found. A photo-guide of 1988 heads it 'Trestle 36A': damaged in the flood of 1901, repaired with temporary timbers, and damaged again in the flood of 1965 after the by-pass road was in use (read on the page by me; secondary). Its photograph shows cross-braced timber bents still standing in the 1980s. The book's road is on the by-pass here, so its mileage does not test this pin. The railway's bridge numbers appear to be the mile from Colorado Springs followed by a letter for the order within that mile: six known numbers (3-A, 8A, 9A, 9B, 13A, 36A) all fall at that mile on the atlas's line. An inference from those six; no list of the railway's bridges has been found. Note of 1 Dec 2026: the railway's valuation sheet 8 (about 1915 to 1920) letters it 'BRIDGE No 36 A'; 'HB=1933+68.5'; 'H.B=1938+5?' (figures after the 5 under the M.T.RY. line; V14 and V24 both read 5x): about 486 ft between the stations of its ends (the last figures of the second are hidden under another line on the sheet). The gap in the grade on the lidar is 492 ft by one measure and 545 ft by the ends given here, so the bridge's own length is taken as about 486 ft and the longer figures as the gap. The pin is moved 73 ft onto the middle of the curved deck; before, it was the middle of a straight line between the ends. This confirms the number 36A from the railway's own sheet. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 486 ft (valuation sheet 8: HB 1933+68.5 to 1938+5? (a helper, a helper)); the hollow 548 ft; ends good to about 30 ft. an earlier scan's grade line failed here (fit 0.01-0.15: the road leaves the line), so its 6 ft opening and the \"beyond error\" finding are not reliable; the pin's ends are the crests. Colorado Springs newspapers of 20 and 22 May 1901 (machine text, not checked on the page) say the flood took out the middle bent and three of the concrete piers and stopped traffic for about two days.",
     "sources": [
      "source:lidar-3dep",
      "source:engineering-news-1902-short-line",
      "source:short-line-trestle-pictures",
      "source:wolfe-gold-camp-road-1988",
+     "source:cscc-valuation-sheets-7-8",
      "source:colorado-springs-gazette-1901-1909-short-line"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -2450,16 +2466,18 @@
     "local": {
      "ends": [
       [
-       -105.097863,
-       38.746554
+       -105.097939,
+       38.746581
       ],
       [
-       -105.0994,
-       38.746272
+       -105.099319,
+       38.746333
       ]
      ],
-     "length_ft": 545,
-     "height_ft": 81
+     "length_ft": 486,
+     "height_ft": 80,
+     "opening_ft": 548,
+     "bridge_number": "36A"
     }
    }
   },
@@ -2474,20 +2492,21 @@
    },
    "properties": {
     "id": "place:sl-bear-creek-trestle",
-    "name": "Bear Creek trestle (Short Line)",
+    "name": "Bear Creek trestle (Bridge 3-A, Short Line)",
     "grade": "inferred",
     "error_ft": 20,
     "kind": "trestle",
-    "basis": "On the 1 m lidar the grade stops at 38.821437, -104.890923 and begins again at 38.820643, -104.889939, 427 ft apart, with the ground up to 72 ft below the grade line between them and nothing standing in the opening; the ends are where the ground comes back to the grade line, each good to about 20 ft (research/structures/bridges.md, br-sl-02). The written lengths are shorter than the opening: 336 ft in the National Register form for the Gold Camp Road, citing a newspaper of 1900 (secondary), and 340 ft in newspapers of 1910 (headlines and machine text only). The same accounts, not read on the page, say it burned about 2 April 1910 and was rebuilt in wood, and was burned again on 14 May 1918. That this opening is that trestle is inferred from the creek's name. Looked at again: the bench ends are slumped, and where the ground is 25 ft below grade the span is 337 ft, which is the written length; so the trestle probably ended about 45 ft inside each crest. It was curved (a later account), it crossed over the Bear Creek Canyon road, and the USGS sheet of 1948 draws a bridge here. By an eyewitness's letter of 1941 this and the Silver Cascade bridge were the only two left in 1938. A later account (Westside Pioneer, 2014; secondary) calls this the railway's bridge 3-A, 60 ft high and 340 ft long. With the board '8A' photographed at mile board CS 8, that suggests bridges were numbered by the mile from Colorado Springs with a letter; inferred from two numbers only.",
+    "basis": "On the 1 m lidar the grade stops at 38.821437, -104.890923 and begins again at 38.820643, -104.889939, 427 ft apart, with the ground up to 72 ft below the grade line between them and nothing standing in the opening; the ends are where the ground comes back to the grade line, each good to about 20 ft (research/structures/bridges.md, br-sl-02). The written lengths are shorter than the opening: 336 ft in the National Register form for the Gold Camp Road, citing a newspaper of 1900 (secondary), and 340 ft in newspapers of 1910 (headlines and machine text only). The same accounts, not read on the page, say it burned about 2 April 1910 and was rebuilt in wood, and was burned again on 14 May 1918. That this opening is that trestle is inferred from the creek's name. Looked at again: the bench ends are slumped, and where the ground is 25 ft below grade the span is 337 ft, which is the written length; so the trestle probably ended about 45 ft inside each crest. It was curved (a later account), it crossed over the Bear Creek Canyon road, and the USGS sheet of 1948 draws a bridge here. By an eyewitness's letter of 1941 this and the Silver Cascade bridge were the only two left in 1938. Note of 1 Dec 2026: the railway's valuation sheet 2 letters this bridge 3-A; it letters no end stations, so the length here is still the gap in the grade. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 338 ft (secondary: 336 ft, NR nomination (Sladek 1998), stated by the writer (the Evening Telegraph passage quoted after it gives no length); 340 ft, McFarland 2014 and a 1910 news item (OCR); the lidar's 25 ft depth gives 341 ft); the hollow 420 ft; ends good to about 20 ft. The ground is 25 ft below grade over 341 ft, the written length; the bench ends beyond are slumped approach fill. The 427 ft given before was the hollow or a one-sided measure. A later account (Westside Pioneer, 2014; secondary) calls this the railway's bridge 3-A, 60 ft high and 340 ft long. With the board '8A' photographed at mile board CS 8, that suggests bridges were numbered by the mile from Colorado Springs with a letter; inferred from two numbers only.",
     "sources": [
      "source:lidar-3dep",
      "source:nrhp-cscc-1999",
      "source:short-line-trestle-pictures",
+     "source:cscc-valuation-sheets-2-5",
      "source:westside-pioneer-2014-cobweb-corners"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -2500,16 +2519,18 @@
     "local": {
      "ends": [
       [
-       -104.890923,
-       38.821437
+       -104.890872,
+       38.821298
       ],
       [
-       -104.889939,
-       38.820643
+       -104.890063,
+       38.820666
       ]
      ],
-     "length_ft": 427,
-     "height_ft": 72
+     "length_ft": 338,
+     "height_ft": 72,
+     "bridge_number": "3-A",
+     "opening_ft": 420
     }
    }
   },
@@ -3090,9 +3111,9 @@
     "id": "place:sl-silver-cascade-trestle",
     "name": "Silver Cascade trestle (Trestle 9B), at Tunnel 3 (Short Line)",
     "grade": "inferred",
-    "error_ft": 60,
+    "error_ft": 25,
     "kind": "trestle",
-    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 22 ft below the railway's grade line; it is below grade for 253 ft, between 38.786046, -104.906743 and 38.785752, -104.906028, and 15 ft or more below it for about 200 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. About ten photographs show one trestle running straight out of a portal of Tunnel 3 onto bare rock directly above Silver Cascade Falls, of about seven bents and about 40 ft at the deep end. On the lidar it is the south-east portal that opens onto a bare rock bowl falling 50 to 65 ft within 130 ft; the north-west portal opens onto a plain bench. So the trestle began at the south-east portal face (measured, 15 ft) and ran to where the pad ends (inferred, 60 ft). A library caption says 'west portal', which the ground does not bear out, and another says 'over North Cheyenne Creek': it crosses a side gulch. The fill pad hides the floor, so the lidar's 22 ft is less than the photographs' height. Firmly identified. The ends are good to about 60 ft (research/structures/shortline-trestles.md, site sl-t-10). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. A photo-guide of 1988 heads it 'Trestle 9B': 'This trestle was 60 feet in height and it was 215 feet long', spanning the south fork of North Cheyenne Creek at Silver Cascade Falls, with Tunnel 3's east portal opening on to it (read on the page by me; a secondary source, and it does not say where the figures come from). Its mileage falls 74 ft from this pin. The railway's bridge numbers appear to be the mile from Colorado Springs followed by a letter for the order within that mile: six known numbers (3-A, 8A, 9A, 9B, 13A, 36A) all fall at that mile on the atlas's line. An inference from those six; no list of the railway's bridges has been found. A further photograph, from across the canyon: W. E. Hook's plate 3004 of 1904 (Colorado Springs Pioneers Museum 79-94-12; looked at by the atlas's editor), taken from the track in a rock cut, shows a timber trestle on the line's far side of North Cheyenne Canyon. For some time it could not be placed. A helper tried a camera every 66 ft along the whole line and fitted the best: the cut at route mile 5.22, looking south-west, with the far skyline fitting to 3 parts in 660 of the picture's width (good) and the near track to 9; the next best places anywhere on the line fit twice as badly. Carried down their sight lines, the deck's ends fall 3 ft and 34 ft from the ends given here. So the plate shows this trestle, which is inferred, and is an independent check on its place. Read from that distance the deck is about 290 ft long (250 to 370), longer than the 200 ft given here from the lidar opening and the 215 ft of the photo-guide; not settled, and the length here is not changed. Stewarts' photograph of 1924 (Pikes Peak Library District 013-6572; looked at by the atlas's editor) shows a motor car on the trestle in the highway years, with plank railings, the tunnel mouth at its far end and the falls beside it: it was still timber then. The fit was made by a helper and its picture looked at by the atlas's editor; it was not run a second time.",
+    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 22 ft below the railway's grade line; it is below grade for 253 ft, between 38.786046, -104.906743 and 38.785752, -104.906028, and 15 ft or more below it for about 200 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. About ten photographs show one trestle running straight out of a portal of Tunnel 3 onto bare rock directly above Silver Cascade Falls, of about seven bents and about 40 ft at the deep end. On the lidar it is the south-east portal that opens onto a bare rock bowl falling 50 to 65 ft within 130 ft; the north-west portal opens onto a plain bench. So the trestle began at the south-east portal face (measured, 15 ft) and ran to where the pad ends (inferred, 60 ft). A library caption says 'west portal', which the ground does not bear out, and another says 'over North Cheyenne Creek': it crosses a side gulch. The fill pad hides the floor, so the lidar's 22 ft is less than the photographs' height. Firmly identified. The ends are good to about 60 ft (research/structures/shortline-trestles.md, site sl-t-10). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. A photo-guide of 1988 heads it 'Trestle 9B': 'This trestle was 60 feet in height and it was 215 feet long', spanning the south fork of North Cheyenne Creek at Silver Cascade Falls, with Tunnel 3's east portal opening on to it (read on the page by me; a secondary source, and it does not say where the figures come from). Its mileage falls 74 ft from this pin. The railway's bridge numbers appear to be the mile from Colorado Springs followed by a letter for the order within that mile: six known numbers (3-A, 8A, 9A, 9B, 13A, 36A) all fall at that mile on the atlas's line. An inference from those six; no list of the railway's bridges has been found. A further photograph, from across the canyon: W. E. Hook's plate 3004 of 1904 (Colorado Springs Pioneers Museum 79-94-12; looked at by the atlas's editor), taken from the track in a rock cut, shows a timber trestle on the line's far side of North Cheyenne Canyon. For some time it could not be placed. A helper tried a camera every 66 ft along the whole line and fitted the best: the cut at route mile 5.22, looking south-west, with the far skyline fitting to 3 parts in 660 of the picture's width (good) and the near track to 9; the next best places anywhere on the line fit twice as badly. Carried down their sight lines, the deck's ends fall 3 ft and 34 ft from the ends given here. So the plate shows this trestle, which is inferred, and is an independent check on its place. Read from that distance the deck is about 290 ft long (250 to 370), longer than the 200 ft given here from the lidar opening and the 215 ft of the photo-guide; not settled, and the length here is not changed. Stewarts' photograph of 1924 (Pikes Peak Library District 013-6572; looked at by the atlas's editor) shows a motor car on the trestle in the highway years, with plank railings, the tunnel mouth at its far end and the falls beside it: it was still timber then. The fit was made by a helper and its picture looked at by the atlas's editor; it was not run a second time. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 215 ft (Wolfe 1988 (215 ft, SECONDARY); lidar portal to the end of the rock rim 223 ft); the hollow None ft; ends good to about 25 ft. Measured by hand with a grade fitted either side of Tunnel 3 (3.15%, 92% of points within 1 m): the portal face at 15357 and the rock rim to 15425. The railway's number, 9B: SECONDARY (Wolfe 1988).",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-pictures",
@@ -3102,7 +3123,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3115,17 +3136,18 @@
     "local": {
      "ends": [
       [
-       -104.906743,
-       38.786046
+       -104.906715,
+       38.786011
       ],
       [
-       -104.906028,
-       38.785752
+       -104.906075,
+       38.785754
       ]
      ],
-     "length_ft": 200,
-     "height_ft": 22,
-     "opening_ft": 253
+     "length_ft": 215,
+     "height_ft": 35,
+     "opening_ft": 253,
+     "bridge_number": "9B"
     }
    }
   },
@@ -3142,9 +3164,9 @@
     "id": "place:sl-trestle-8a",
     "name": "Trestle 8A, at mile board CS 8 (Short Line)",
     "grade": "inferred",
-    "error_ft": 50,
+    "error_ft": 45,
     "kind": "trestle",
-    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 68 ft below the railway's grade line; it is below grade for 420 ft, between 38.791490, -104.897387 and 38.790606, -104.898251, and 15 ft or more below it for about 322 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. A photograph of the time (Harlan; Pikes Peak Library District 402-109) shows a curved trestle with guard rails over a deep gulch, the bridge board '8A' and the mile board 'CS 8' legible, and the High Drive road meeting the track at its upper end. This is the first deep gulch up the line from Tunnel 2, 8.05 miles from the Denver and Rio Grande depot by the atlas's line, and the High Drive joins the road just above it on the USGS sheet of 1948. Well identified; that bridges were numbered by the mile is a guess from this one board. The ends are good to about 50 ft (research/structures/shortline-trestles.md, site sl-t-08). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. The railway's bridge numbers appear to be the mile from Colorado Springs followed by a letter for the order within that mile: six known numbers (3-A, 8A, 9A, 9B, 13A, 36A) all fall at that mile on the atlas's line. An inference from those six; no list of the railway's bridges has been found.",
+    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 68 ft below the railway's grade line; it is below grade for 420 ft, between 38.791490, -104.897387 and 38.790606, -104.898251, and 15 ft or more below it for about 322 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. A photograph of the time (Harlan; Pikes Peak Library District 402-109) shows a curved trestle with guard rails over a deep gulch, the bridge board '8A' and the mile board 'CS 8' legible, and the High Drive road meeting the track at its upper end. This is the first deep gulch up the line from Tunnel 2, 8.05 miles from the Denver and Rio Grande depot by the atlas's line, and the High Drive joins the road just above it on the USGS sheet of 1948. Well identified; that bridges were numbered by the mile is a guess from this one board. The ends are good to about 50 ft (research/structures/shortline-trestles.md, site sl-t-08). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. The railway's bridge numbers appear to be the mile from Colorado Springs followed by a letter for the order within that mile: six known numbers (3-A, 8A, 9A, 9B, 13A, 36A) all fall at that mile on the atlas's line. An inference from those six; no list of the railway's bridges has been found. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 295 ft (inferred: ground 15-25 ft below grade (the depth at which the lettered bridges of sheets 2, 5, 7, 8 end), range 260-330 ft; no written length); the hollow 371 ft; ends good to about 45 ft. The 420 ft was a one-sided measure on a curve; the both-sides test (243 ft) is too short because the uphill side is a flat of trapped silt behind the road fill. The railway's number, 8A: SECONDARY/evidence (board legible in Harlan PPLD 402-109). The 322 ft given before was the hollow or a one-sided measure.",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-pictures",
@@ -3153,7 +3175,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-27",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3166,17 +3188,18 @@
     "local": {
      "ends": [
       [
-       -104.897387,
-       38.79149
+       -104.897483,
+       38.791427
       ],
       [
-       -104.898251,
-       38.790606
+       -104.898173,
+       38.790842
       ]
      ],
-     "length_ft": 322,
-     "height_ft": 68,
-     "opening_ft": 420
+     "length_ft": 295,
+     "height_ft": 60,
+     "opening_ft": 371,
+     "bridge_number": "8A"
     }
    }
   },
@@ -3191,19 +3214,20 @@
    },
    "properties": {
     "id": "place:sl-tunnel-1-high-trestle",
-    "name": "High trestle at Tunnel 1 (Short Line)",
+    "name": "High trestle at Tunnel 1 (Bridge 6-C, Short Line)",
     "grade": "inferred",
-    "error_ft": 50,
+    "error_ft": 35,
     "kind": "trestle",
-    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 50 ft below the railway's grade line; it is below grade for 453 ft, between 38.798800, -104.883196 and 38.798822, -104.884658, and 15 ft or more below it for about 262 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. The Rocky Mountain News of 28 March 1901 prints an engraving captioned 'Tunnel No. 1 and High Trestle': a high curved trestle running into a portal of Tunnel 1. This hollow is beside that tunnel and the fill in it now stands about 50 ft high, where Engineering News says the largest fill on the line in 1902 was 50 ft high and 300 ft long. Identified from the engraving and the height of the fill: good, not certain. The ends are good to about 50 ft (research/structures/shortline-trestles.md, site sl-t-05). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest.",
+    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 50 ft below the railway's grade line; it is below grade for 453 ft, between 38.798800, -104.883196 and 38.798822, -104.884658, and 15 ft or more below it for about 262 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. The Rocky Mountain News of 28 March 1901 prints an engraving captioned 'Tunnel No. 1 and High Trestle': a high curved trestle running into a portal of Tunnel 1. This hollow is beside that tunnel and the fill in it now stands about 50 ft high, where Engineering News says the largest fill on the line in 1902 was 50 ft high and 300 ft long. Identified from the engraving and the height of the fill: good, not certain. The ends are good to about 50 ft (research/structures/shortline-trestles.md, site sl-t-05). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. Note of 1 Dec 2026: the railway's valuation sheet 2 letters this bridge 6-C, its upper end at 358+29.6, with 'TUNNEL No.1' '325'' just beyond. Its lower end is not lettered; the pin's west end agrees with the lettered station within 23 ft. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 240 ft (inferred: upper end lettered 358+29.6, re-tied to Tunnel 1's west portal on the lidar (110 ft before the sheet's 359+40); lower end where the ground is 20-25 ft below grade); the hollow 348 ft; ends good to about 35 ft. The sheet's upper end tied to the portal falls 15 m beyond the hollow, where only the downhill side is low: the bridge ended on a side-hill at the abutment. The 262 ft given before was the hollow or a one-sided measure.",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-pictures",
-     "source:engineering-news-1902-short-line"
+     "source:engineering-news-1902-short-line",
+     "source:cscc-valuation-sheets-2-5"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3216,17 +3240,18 @@
     "local": {
      "ends": [
       [
-       -104.883196,
-       38.7988
+       -104.883848,
+       38.799008
       ],
       [
-       -104.884658,
-       38.798822
+       -104.884631,
+       38.798842
       ]
      ],
-     "length_ft": 262,
+     "length_ft": 240,
      "height_ft": 50,
-     "opening_ft": 453
+     "opening_ft": 348,
+     "bridge_number": "6-C"
     }
    }
   },
@@ -3241,21 +3266,22 @@
    },
    "properties": {
     "id": "place:sl-cathedral-park-trestle",
-    "name": "Cathedral Park trestle, Bison Creek (Short Line)",
+    "name": "Cathedral Park trestle, Bison Creek (Bridge 30A, Short Line)",
     "grade": "inferred",
-    "error_ft": 120,
+    "error_ft": 25,
     "kind": "trestle",
-    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 57 ft below the railway's grade line; it is below grade for 755 ft, between 38.735487, -105.031260 and 38.734793, -105.033437, and 15 ft or more below it for about 413 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. Photographs (McClure and others) show a curved trestle of nine or ten bents at Cathedral Park, and a later account puts a trestle over Bison Creek just past Tunnel 9, since filled. The hollow here, just beyond Tunnel 9, is below grade for 755 ft, far more than nine or ten 20 ft spans: the trestle (about 180 to 200 ft by the photographs) stood somewhere within it, with fills either side, and its own ends are not fixed. The ends given are those of the whole hollow. The place is firmly identified; the trestle's ends within it are not. The ends are good to about 50 ft (research/structures/shortline-trestles.md, site sl-t-37). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. A photo-guide of 1988 shows the bridge over Bison Creek here then and now, filled by the 1980s (the helper's reading); its mileage falls 460 ft from this pin. Photographs worked out against the lidar (28 November 2026): H. S. Poley's view from the floor of the park (Denver Public Library P-394), its camera fixed by the Cathedral Rocks towers and the bench of the track along their foot, shows the trestle side-on, and the point where its deck meets the eastern fill falls at 38.735576, -105.032385; W. H. Jackson's 'Cathedral Park near Clyde' of 1901 (Library of Congress LC-D4-13784), worked out separately from the other end, puts that same deck end within 15 ft of it. So Poley's 'straight' trestle and the curved Cathedral Park trestle are one structure, and it stood in the western half of this hollow, the eastern half being fill. The east end is good to about 50 ft. The west end, 38.735112, -105.033153, comes from the Jackson plate alone, whose fit is poor because today's road leaves the railway's curve there: the deck so mapped is 277 ft against the 180 to 200 ft of nine or ten bents, so the west end may be 60 to 100 ft too far west, and it is good only to about 120 ft. The ends given are now the photographs'; the length is the bents'. An earlier trial with McClure's MCC-119 had put the deck in the eastern half; that fit was poor and is set aside. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. Caution (26 November 2026): the height given here was read from a fitted grade line since found to stand 10 ft or more above the road hereabouts, so it is probably too great by about that much. Not re-measured.",
+    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 57 ft below the railway's grade line; it is below grade for 755 ft, between 38.735487, -105.031260 and 38.734793, -105.033437, and 15 ft or more below it for about 413 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. Photographs (McClure and others) show a curved trestle of nine or ten bents at Cathedral Park, and a later account puts a trestle over Bison Creek just past Tunnel 9, since filled. The hollow here, just beyond Tunnel 9, is below grade for 755 ft, far more than nine or ten 20 ft spans: the trestle (about 180 to 200 ft by the photographs) stood somewhere within it, with fills either side, and its own ends are not fixed. The ends given are those of the whole hollow. The place is firmly identified; the trestle's ends within it are not. The ends are good to about 50 ft (research/structures/shortline-trestles.md, site sl-t-37). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. A photo-guide of 1988 shows the bridge over Bison Creek here then and now, filled by the 1980s (the helper's reading); its mileage falls 460 ft from this pin. Photographs worked out against the lidar (28 November 2026): H. S. Poley's view from the floor of the park (Denver Public Library P-394), its camera fixed by the Cathedral Rocks towers and the bench of the track along their foot, shows the trestle side-on, and the point where its deck meets the eastern fill falls at 38.735576, -105.032385; W. H. Jackson's 'Cathedral Park near Clyde' of 1901 (Library of Congress LC-D4-13784), worked out separately from the other end, puts that same deck end within 15 ft of it. So Poley's 'straight' trestle and the curved Cathedral Park trestle are one structure, and it stood in the western half of this hollow, the eastern half being fill. The east end is good to about 50 ft. The west end, 38.735112, -105.033153, comes from the Jackson plate alone, whose fit is poor because today's road leaves the railway's curve there: the deck so mapped is 277 ft against the 180 to 200 ft of nine or ten bents, so the west end may be 60 to 100 ft too far west, and it is good only to about 120 ft. The ends given are now the photographs'; the length is the bents'. An earlier trial with McClure's MCC-119 had put the deck in the eastern half; that fit was poor and is set aside. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. Note of 1 Dec 2026: the railway's valuation sheet 7 (about 1915 to 1920) letters this bridge 'BRIDGE 30 A'; 'HB=1628+37.9'; 'HB=1631+13.9'; creek lettered 'BISON CREEK.', on 'BISON CREEK.': 276.0 ft between the stations of its ends. Carried onto the line by the stationing (see the Short Line's other numbered bridges), those ends fall 8 to 14 ft from the ends worked out from the photographs, and the centre 22 ft from this pin. So the length is 276 ft, not the 200 ft given before, the west end is no longer in doubt, and the ends are now the sheet's, good to about 25 ft along the line. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 276 ft (valuation sheet 7 (unchanged)); the hollow 384 ft; ends good to about 25 ft. The 755 ft figure is from the first pass's one-sided test; local.opening_ft (384) is already right. (The 755 ft mentioned earlier in this note was a mis-measure of the hollow; it is 384 ft long, of which the bridge took 276.) Caution (26 November 2026): the height given here was read from a fitted grade line since found to stand 10 ft or more above the road hereabouts, so it is probably too great by about that much. Not re-measured.",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-pictures",
      "source:engineering-news-1902-short-line",
      "source:wolfe-gold-camp-road-1988",
-     "source:short-line-trestle-photo-match"
+     "source:short-line-trestle-photo-match",
+     "source:cscc-valuation-sheets-7-8"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3268,17 +3294,18 @@
     "local": {
      "ends": [
       [
-       -105.032385,
-       38.735576
+       -105.032407,
+       38.735573
       ],
       [
-       -105.033153,
-       38.735112
+       -105.03316,
+       38.735105
       ]
      ],
-     "length_ft": 200,
+     "length_ft": 276,
      "height_ft": 57,
-     "opening_ft": 755
+     "opening_ft": 384,
+     "bridge_number": "30A"
     }
    }
   },
@@ -3293,22 +3320,23 @@
    },
    "properties": {
     "id": "place:sl-double-horseshoe-trestle",
-    "name": "Double Horseshoe trestle, Little Fountain Creek (Short Line; one of two)",
+    "name": "Double Horseshoe trestle, Little Fountain Creek (Bridge 19A, Short Line; one of two)",
     "grade": "inferred",
-    "error_ft": 50,
+    "error_ft": 35,
     "kind": "trestle",
-    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 62 ft below the railway's grade line; it is below grade for 755 ft, between 38.731871, -104.934418 and 38.730488, -104.936368, and 15 ft or more below it for about 558 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. The National Register form for the road (a later account) says two trestles at the Double Horseshoe on Little Fountain Creek are buried in the present fills. This is the largest fill there, up to 62 ft high over the creek, higher than any fill the railway had in 1902 by Engineering News. Which of the two trestles it is, and where the other was, is not known; no photograph has been matched. Probable, from the fill's height and the later account. The ends are good to about 50 ft (research/structures/shortline-trestles.md, site sl-t-19). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. A photo-guide of 1988 prints A. J. Harlan's early photograph of the Double Horseshoe and says it 'shows the two trestles that spanned the creek'; a second photograph shows two timber trestles, and the text speaks of 'the filled-in trestle' as the place to stop (read on the page by me). So there were two trestles here, and one at least was filled; its mileage falls 100 ft from this pin. The creek's second crossing, about 0.4 mile further up the line, is pinned separately as a conjectured site of the other trestle (28 November 2026). The first photograph of this trestle known to the atlas: A. J. Harlan's 'Looking Towards The Devil's Slide' of about 1902 (Pikes Peak Library District 402-99; looked at by the atlas's editor), taken beside the track on a fill, shows the line curving left onto a tall timber trestle of three or more storeys, with a wagon road below. A helper fitted the view to the lidar from the west end of this crossing, looking east-north-east at a hill with two rock tops (the fit is fair, not good: 15 parts in 1,000 on the skyline); along the creek's second crossing, half a mile on, no camera fits. So the photograph is of this trestle, which is inferred. The trestle is seen nearly end-on and its ends could not be read: the place where fill meets timber came out anywhere from the pinned west end to 400 ft short of it. The ends given are still those of the lidar opening. The library's large copy of Harlan's photograph (4,000 pixels across; looked at by the atlas's editor) shows more: the trestle is on a curve, of three storeys, with water barrels along the deck, and loose fill lies banked over its nearest bents where the camera stands. That may be the end of the approach fill or the start of filling the trestle in; the photograph does not say which. A second attempt to fix the camera did no better than the first, and the place where fill meets timber could not be measured (it moved by 250 ft between neighbouring fits). The ends given are still those of the lidar opening.",
+    "basis": "The road crosses this hollow on a fill. On the 1 m lidar the natural ground beside the road lies up to 62 ft below the railway's grade line; it is below grade for 755 ft, between 38.731871, -104.934418 and 38.730488, -104.936368, and 15 ft or more below it for about 558 ft, which is the likelier length of a trestle. The lidar cannot tell a trestle later buried in fill from a fill the railway built. The National Register form for the road (a later account) says two trestles at the Double Horseshoe on Little Fountain Creek are buried in the present fills. This is the largest fill there, up to 62 ft high over the creek, higher than any fill the railway had in 1902 by Engineering News. Which of the two trestles it is, and where the other was, is not known; no photograph has been matched. Probable, from the fill's height and the later account. The ends are good to about 50 ft (research/structures/shortline-trestles.md, site sl-t-19). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. A photo-guide of 1988 prints A. J. Harlan's early photograph of the Double Horseshoe and says it 'shows the two trestles that spanned the creek'; a second photograph shows two timber trestles, and the text speaks of 'the filled-in trestle' as the place to stop (read on the page by me). So there were two trestles here, and one at least was filled; its mileage falls 100 ft from this pin. The creek's second crossing, about 0.4 mile further up the line, is pinned separately as a conjectured site of the other trestle (28 November 2026). The first photograph of this trestle known to the atlas: A. J. Harlan's 'Looking Towards The Devil's Slide' of about 1902 (Pikes Peak Library District 402-99; looked at by the atlas's editor), taken beside the track on a fill, shows the line curving left onto a tall timber trestle of three or more storeys, with a wagon road below. A helper fitted the view to the lidar from the west end of this crossing, looking east-north-east at a hill with two rock tops (the fit is fair, not good: 15 parts in 1,000 on the skyline); along the creek's second crossing, half a mile on, no camera fits. So the photograph is of this trestle, which is inferred. The trestle is seen nearly end-on and its ends could not be read: the place where fill meets timber came out anywhere from the pinned west end to 400 ft short of it. The ends given are still those of the lidar opening. The library's large copy of Harlan's photograph (4,000 pixels across; looked at by the atlas's editor) shows more: the trestle is on a curve, of three storeys, with water barrels along the deck, and loose fill lies banked over its nearest bents where the camera stands. That may be the end of the approach fill or the start of filling the trestle in; the photograph does not say which. A second attempt to fix the camera did no better than the first, and the place where fill meets timber could not be measured (it moved by 250 ft between neighbouring fits). The ends given are still those of the lidar opening. Note of 1 Dec 2026: the railway's valuation sheet 5 letters 'BRIDGE 19 A' between 1036+21 and 1040+21: 400 ft. The longer figures given before (558 ft, and 755 ft) are the hollow, most of which was fill; the bridge was 400 ft. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 400 ft (valuation sheet 5: BRIDGE 19 A, 1036+21 to 1040+21); the hollow 551 ft; ends good to about 35 ft. A 400 ft bridge fits the hollow where the ground is 23-25 ft below grade (as at 3-A, 29A, 30A), and 20A, independently, needs the same 25-50 ft shift of the stations.",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-pictures",
      "source:engineering-news-1902-short-line",
      "source:wolfe-gold-camp-road-1988",
      "source:short-line-trestle-photographs-2",
-     "source:short-line-trestle-photographs-3"
+     "source:short-line-trestle-photographs-3",
+     "source:cscc-valuation-sheets-2-5"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3321,17 +3349,18 @@
     "local": {
      "ends": [
       [
-       -104.934418,
-       38.731871
+       -104.93486,
+       38.731635
       ],
       [
-       -104.936368,
-       38.730488
+       -104.935826,
+       38.730839
       ]
      ],
-     "length_ft": 558,
-     "height_ft": 62,
-     "opening_ft": 755
+     "length_ft": 400,
+     "height_ft": 57,
+     "opening_ft": 551,
+     "bridge_number": "19A"
     }
    }
   },
@@ -3350,7 +3379,7 @@
     "grade": "inferred",
     "error_ft": 60,
     "kind": "trestle",
-    "basis": "On the 1 m lidar the railway's grade stops at 38.735456, -104.911086 and begins again at 38.735466, -104.911684, 171 ft apart, with the ground up to 42 ft below the grade line between them; the ground is 15 ft or more below grade for about 125 ft, the likelier length of the trestle itself. Nothing stands in the opening. The railway's line here is itself inferred (the loop redrawn on 26 November 2026), so the ends rest on that line. Photographs catalogued as the Rock Creek trestle show seven to nine bents in two storeys under a crag, which is 140 to 180 ft and 35 to 45 ft high: the opening here fits. A photograph also shows a small railway bridge over the stage road beside Tunnel 7's west portal; whether that is this structure or another is not settled. Moderately well identified; good only to about 60 ft because the line is inferred. The ends are good to about 60 ft (research/structures/shortline-trestles.md, site sl-t-16). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. McClure's photographs titled 'Duffield Loop' (Denver Public Library MCC-85, MCC-107) probably show this loop and this trestle: MCC-85's skyline, worked out against the lidar, puts its camera on the loop below Tunnel 7, and no loop exists on the line west of Duffield. Conjecture: MCC-107 itself would not solve (28 November 2026). The Cripple Creek stage road (today's Old Stage Road) passes through this gap: on the 1 m lidar the road is at 8,962 ft and the railway's banks end at 8,997 and 9,007 ft, so the road went about 44 ft under the track. It is the only place near Tunnel No. 7 where the road passes under the railway, so the photograph catalogued as a railway bridge over the stage road by the tunnel's west portal is very likely this trestle (inferred).",
+    "basis": "On the 1 m lidar the railway's grade stops at 38.735456, -104.911086 and begins again at 38.735466, -104.911684, 171 ft apart, with the ground up to 42 ft below the grade line between them; the ground is 15 ft or more below grade for about 125 ft, the likelier length of the trestle itself. Nothing stands in the opening. The railway's line here is itself inferred (the loop redrawn on 26 November 2026), so the ends rest on that line. Photographs catalogued as the Rock Creek trestle show seven to nine bents in two storeys under a crag, which is 140 to 180 ft and 35 to 45 ft high: the opening here fits. A photograph also shows a small railway bridge over the stage road beside Tunnel 7's west portal; whether that is this structure or another is not settled. Moderately well identified; good only to about 60 ft because the line is inferred. The ends are good to about 60 ft (research/structures/shortline-trestles.md, site sl-t-16). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. McClure's photographs titled 'Duffield Loop' (Denver Public Library MCC-85, MCC-107) probably show this loop and this trestle: MCC-85's skyline, worked out against the lidar, puts its camera on the loop below Tunnel 7, and no loop exists on the line west of Duffield. Conjecture: MCC-107 itself would not solve (28 November 2026). Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 140 ft (photographs: seven to nine bents, two storeys (140-180 ft); lidar 131 ft at 15 ft below grade); the hollow 157 ft; ends good to about 60 ft. Both the ground and the photographs give 130-180 ft; the line here is itself inferred, so the 60 ft error stays. The railway's number, 16A: INFERRED, fair (mile rule; only a culvert-sized dip earlier in mile 16; a weak side-hill candidate at mile 16.19-16.22). The Cripple Creek stage road (today's Old Stage Road) passes through this gap: on the 1 m lidar the road is at 8,962 ft and the railway's banks end at 8,997 and 9,007 ft, so the road went about 44 ft under the track. It is the only place near Tunnel No. 7 where the road passes under the railway, so the photograph catalogued as a railway bridge over the stage road by the tunnel's west portal is very likely this trestle (inferred).",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-pictures",
@@ -3359,7 +3388,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3372,17 +3401,18 @@
     "local": {
      "ends": [
       [
-       -104.911086,
+       -104.911135,
        38.735456
       ],
       [
-       -104.911684,
-       38.735466
+       -104.911629,
+       38.735461
       ]
      ],
-     "length_ft": 125,
+     "length_ft": 140,
      "height_ft": 42,
-     "opening_ft": 171
+     "opening_ft": 157,
+     "bridge_number": "16A"
     }
    }
   },
@@ -3452,7 +3482,7 @@
     "grade": "inferred",
     "error_ft": 60,
     "kind": "trestle",
-    "basis": "On the 1 m lidar the railway's grade stops at 38.742693, -104.905902 and begins again at 38.741878, -104.905159, 387 ft apart, with the ground up to 78 ft below the grade line between them; the ground is 15 ft or more below grade for about 259 ft, the likelier length of the trestle itself. Nothing stands in the opening. The drawn line crosses a deep gulch obliquely between a plain bench at one end and a short fill face at the other, while the road goes round the head. The ends are good to about 20 ft (research/structures/shortline-trestles.md, site sl-t-13). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. Photographs now matched to it (28 November 2026): McClure's 'three elevations of track' (Denver Public Library MCC-81; MCC-1911 and Pikes Peak Library District 402-106 are the same view) shows a long fill running from a tunnel portal to a trestle on the middle level. The camera's place worked out from the skyline, the portal and the track makes the tunnel Tunnel 6's west portal, and the point where the fill meets the trestle falls on this opening's east end. A second photograph from the trail to St. Peter's Dome (MCC-116), worked out separately and less well, puts the trestle at the same place and shows four or five tiers of bracing: a tall trestle, as the 78 ft measured here wants, not the 'short, low' one it was taken for in the distant views, where trees hide its lower part. The hollow next down the line (site sl-t-12) shows in MCC-81 as an earth fill. How the photographs were used: the place the camera stood was worked out by comparing the photograph's skyline and the line of the track with views drawn from the lidar, the trestle itself left out of the working; on the one trestle already fixed where this was tried and worked (Trestle 8A) it came within about 60 ft, and on another (Cathedral Park) only within about 100 ft. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. A third photograph (28 November 2026): McClure's 'East from Tunnel No. 8' (Denver Public Library MCC-76), long taken for a separate 'trestle below Tunnel 8', is this trestle seen from the south. The camera's place, on the knoll about 300 ft west of Tunnel 8's west portal, was worked out from St. Peter's Dome, the far ridges and the track on two levels; the point where the track leaves the pale fill for the deck falls at 38.742253, -104.905776, which is 164 ft inside the western edge of the opening measured on the lidar. So the western 160 ft or so of the opening was fill and the trestle about 220 ft long. The west end is now the photograph's, good to about 60 ft; the east end is good to about 40 ft. The deck points fall 45 to 65 ft south-west of the straight line between the ends: the deck curved down the gulch, as the photograph shows, or the fit is out by that much; not settled. A newspaper notice of 5 May 1909 says about 100 ft of a 'long trestle on the Short Line, near St. Peters dome' burned; this is the likeliest one, which is an inference. A further photograph: W. H. Jackson's 'Towards Duffield's from St. Peter's' of about 1900 (Library of Congress LC-D4-13790) shows the long fill running from a tunnel portal to this trestle, straight, of two storeys and about nine bents. Worked out against the lidar by a helper, its east end falls 37 ft from the east end given here. A stereograph of 1927 by the Keystone View Company, 'N. W. to St. Peter's Dome on the Corley Mountain Highway' (Library of Congress), shows a motor car on a curved timber road trestle with railings, the Dome above. Worked against the lidar by a helper, two camera places fit equally and only fairly (about 5 parts in 660 on the skyline); in the slightly better one the camera stands on the deck at this trestle's east end and the deck's far end falls 36 ft from the west end given here, and in both the next hollow to the north-west is plain road on a fill beyond the deck. So the picture is probably of this trestle, which would mean it still stood in timber in 1927: inferred, and fair rather than good.",
+    "basis": "On the 1 m lidar the railway's grade stops at 38.742693, -104.905902 and begins again at 38.741878, -104.905159, 387 ft apart, with the ground up to 78 ft below the grade line between them; the ground is 15 ft or more below grade for about 259 ft, the likelier length of the trestle itself. Nothing stands in the opening. The drawn line crosses a deep gulch obliquely between a plain bench at one end and a short fill face at the other, while the road goes round the head. The ends are good to about 20 ft (research/structures/shortline-trestles.md, site sl-t-13). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, every one of 20 ft spans; it does not list them. By an eyewitness's letter of 1941 only two were left by 1938, the road builders having filled or by-passed the rest. Photographs now matched to it (28 November 2026): McClure's 'three elevations of track' (Denver Public Library MCC-81; MCC-1911 and Pikes Peak Library District 402-106 are the same view) shows a long fill running from a tunnel portal to a trestle on the middle level. The camera's place worked out from the skyline, the portal and the track makes the tunnel Tunnel 6's west portal, and the point where the fill meets the trestle falls on this opening's east end. A second photograph from the trail to St. Peter's Dome (MCC-116), worked out separately and less well, puts the trestle at the same place and shows four or five tiers of bracing: a tall trestle, as the 78 ft measured here wants, not the 'short, low' one it was taken for in the distant views, where trees hide its lower part. The hollow next down the line (site sl-t-12) shows in MCC-81 as an earth fill. How the photographs were used: the place the camera stood was worked out by comparing the photograph's skyline and the line of the track with views drawn from the lidar, the trestle itself left out of the working; on the one trestle already fixed where this was tried and worked (Trestle 8A) it came within about 60 ft, and on another (Cathedral Park) only within about 100 ft. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. A third photograph (28 November 2026): McClure's 'East from Tunnel No. 8' (Denver Public Library MCC-76), long taken for a separate 'trestle below Tunnel 8', is this trestle seen from the south. The camera's place, on the knoll about 300 ft west of Tunnel 8's west portal, was worked out from St. Peter's Dome, the far ridges and the track on two levels; the point where the track leaves the pale fill for the deck falls at 38.742253, -104.905776, which is 164 ft inside the western edge of the opening measured on the lidar. So the western 160 ft or so of the opening was fill and the trestle about 220 ft long. The west end is now the photograph's, good to about 60 ft; the east end is good to about 40 ft. The deck points fall 45 to 65 ft south-west of the straight line between the ends: the deck curved down the gulch, as the photograph shows, or the fit is out by that much; not settled. A newspaper notice of 5 May 1909 says about 100 ft of a 'long trestle on the Short Line, near St. Peters dome' burned; this is the likeliest one, which is an inference. A further photograph: W. H. Jackson's 'Towards Duffield's from St. Peter's' of about 1900 (Library of Congress LC-D4-13790) shows the long fill running from a tunnel portal to this trestle, straight, of two storeys and about nine bents. Worked out against the lidar by a helper, its east end falls 37 ft from the east end given here. A stereograph of 1927 by the Keystone View Company, 'N. W. to St. Peter's Dome on the Corley Mountain Highway' (Library of Congress), shows a motor car on a curved timber road trestle with railings, the Dome above. Worked against the lidar by a helper, two camera places fit equally and only fairly (about 5 parts in 660 on the skyline); in the slightly better one the camera stands on the deck at this trestle's east end and the deck's far end falls 36 ft from the west end given here, and in both the next hollow to the north-west is plain road on a fill beyond the deck. So the picture is probably of this trestle, which would mean it still stood in timber in 1927: inferred, and fair rather than good. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 220 ft (photographs (MCC-76 west end, Jackson LC-D4-13790 east end), as the pin); the hollow 367 ft; ends good to about 60 ft. The 145 ft between the opening west end and the pin is the photographs' fill on a side slope where the drawn line leaves the bench; an earlier scan test misleading there. The railway's number, 15A: INFERRED, fair (mile rule; the only hollow earlier in mile 15, sl-t-12 / an earlier scan strip 11, shows as an earth fill in McClure MCC-81).",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-pictures",
@@ -3463,7 +3493,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3476,17 +3506,18 @@
     "local": {
      "ends": [
       [
-       -104.905776,
-       38.742253
+       -104.905723,
+       38.74228
       ],
       [
-       -104.905159,
-       38.741878
+       -104.905154,
+       38.741877
       ]
      ],
      "length_ft": 220,
      "height_ft": 78,
-     "opening_ft": 387
+     "opening_ft": 367,
+     "bridge_number": "15A"
     }
    }
   },
@@ -3631,7 +3662,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "on_lines": [],
     "summary": "Where an abandoned road bench coming up the valley from the east runs into the foot of the railway's embankment at the Summit loop and stops, 55 to 60 ft below the track.",
     "valid_from": 1892
@@ -4927,34 +4958,22 @@
    },
    "properties": {
     "id": "place:mt-trestle-over-short-line",
-    "name": "Midland Terminal trestle over the Short Line, near Calf Mountain (about here; not located)",
+    "name": "Supposed Midland Terminal trestle over the Short Line near Calf Mountain (not borne out by either railway's own maps)",
     "grade": "conjecture",
     "error_ft": 800,
     "kind": "trestle",
-    "basis": "A photo-guide of 1988 photographs the broken bents of a Midland Terminal trestle that carried that line over the Short Line (the helper's reading; secondary). The pin is where the atlas's two lines run closest, 120 to 400 ft apart, near the book's mileage; the trestle itself was not found on the lidar. Conjecture, good to about 800 ft.",
+    "basis": "A photo-guide of 1988 photographs the broken bents of a Midland Terminal trestle that carried that line over the Short Line (the helper's reading; secondary). The pin is where the atlas's two lines run closest, 120 to 400 ft apart, near the book's mileage; the trestle itself was not found on the lidar. Conjecture, good to about 800 ft. Note of 1 Dec 2026: the Short Line's valuation sheet 8 draws the 'M.T.RY.' running beside the Short Line on its north side here, 37 to 105 ft away, to the sheet's west edge, and draws no crossing; the point given sits by chance on the Short Line's own Bridge 37A, now pinned separately. So the crossing lay further west, on sheet 9, which the National Archives' catalogue would not serve. Whether the 'broken bents' the guide of 1988 photographed were this crossing or Bridge 37A is not known. Left where it was, a guess. (A block of lengths copied into this record from the West Beaver trestle by mistake has been taken out.) Further note of 1 Dec 2026: the Midland Terminal's own valuation sheets 7 and 8 draw its line unbroken from Cameron to West Beaver, with no bridge and no crossing of the Short Line except the level crossing at Cameron; on the ground its line stays 50 to 350 ft north of the Short Line all the way. So neither railway's maps show a trestle carrying one over the other here. What the lidar does show at this draw is a Midland Terminal FILL, 116 ft long and 24 ft deep, 75 to 105 ft north of the Short Line's Bridge 37A (about 38.743059, -105.107247). The 'broken bents' the guide of 1988 photographed were very probably Bridge 37A's, or those of an earlier Midland Terminal trestle later filled; which is a guess. This pin should be read as a doubt, not a place.",
     "sources": [
      "source:wolfe-gold-camp-road-1988",
-     "source:lidar-3dep"
+     "source:lidar-3dep",
+     "source:cscc-valuation-sheets-7-8",
+     "source:mt-valuation-sheets-2-8"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-27",
+    "updated": "2026-12-01",
     "on_lines": [],
-    "summary": "Where the Midland Terminal crossed above the Short Line on a timber trestle. A guide of 1988 photographs its wrecked bents; the spot has not been found.",
-    "local": {
-     "ends": [
-      [
-       -105.097863,
-       38.746554
-      ],
-      [
-       -105.0994,
-       38.746272
-      ]
-     ],
-     "length_ft": 545,
-     "height_ft": 81
-    }
+    "summary": "A guide of 1988 photographs broken trestle bents here and takes them for a Midland Terminal trestle over the Short Line. Neither railway's own maps show such a crossing; the two lines run side by side. Kept as a doubt."
    }
   },
   {
@@ -5050,20 +5069,21 @@
    },
    "properties": {
     "id": "place:sl-twin-bridges-north",
-    "name": "Twin Bridges, north trestle, on the face above Stratton Park (Short Line)",
+    "name": "Twin Bridges, north trestle, on the face above Stratton Park (Bridge 5A, Short Line)",
     "grade": "inferred",
-    "error_ft": 50,
+    "error_ft": 40,
     "kind": "trestle",
-    "basis": "Three photographs, each worked out separately, put a trestle at this hollow: 'Climbing the Foothills near Broadmoor' (Pikes Peak Library District 001-2515, the right-hand of its two trestles), McClure's 'Stratton Park' (Denver Public Library MCC-813) and his view from near Point Sublime (MCC-886), where the crag beside the trestle is the rock spur the line cuts through just to the south. In 001-2515 the two trestles stand either side of that spur, as the two hollows do on the lidar. The road crosses here on a fill 171 ft long at grade, the natural ground 40 to 53 ft below it (the floor under the fill is interpolated; research/structures/shortline-trestles-2.md, site sl-t-04). The lidar alone cannot tell a buried trestle from a railway fill: the photographs carry the identification. McClure's relief map letters 'Twin Bridges' between Bear Creek and Point Sublime, and Wolfe's guide of 1988 has a photograph so titled; that these two are the Twin Bridges is an inference. The ends are good to about 50 ft. MCC-886 had been taken for the low trestle at Point Sublime; it shows this one. How the photographs were used: the place the camera stood was worked out by comparing the photograph's skyline and the line of the track with views drawn from the lidar, the trestle itself left out of the working; on the one trestle already fixed where this was tried and worked (Trestle 8A) it came within about 60 ft, and on another (Cathedral Park) only within about 100 ft. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them.",
+    "basis": "Three photographs, each worked out separately, put a trestle at this hollow: 'Climbing the Foothills near Broadmoor' (Pikes Peak Library District 001-2515, the right-hand of its two trestles), McClure's 'Stratton Park' (Denver Public Library MCC-813) and his view from near Point Sublime (MCC-886), where the crag beside the trestle is the rock spur the line cuts through just to the south. In 001-2515 the two trestles stand either side of that spur, as the two hollows do on the lidar. The road crosses here on a fill 171 ft long at grade, the natural ground 40 to 53 ft below it (the floor under the fill is interpolated; research/structures/shortline-trestles-2.md, site sl-t-04). The lidar alone cannot tell a buried trestle from a railway fill: the photographs carry the identification. McClure's relief map letters 'Twin Bridges' between Bear Creek and Point Sublime, and Wolfe's guide of 1988 has a photograph so titled; that these two are the Twin Bridges is an inference. The ends are good to about 50 ft. MCC-886 had been taken for the low trestle at Point Sublime; it shows this one. How the photographs were used: the place the camera stood was worked out by comparing the photograph's skyline and the line of the track with views drawn from the lidar, the trestle itself left out of the working; on the one trestle already fixed where this was tried and worked (Trestle 8A) it came within about 60 ft, and on another (Cathedral Park) only within about 100 ft. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them. Note of 1 Dec 2026: the railway's valuation sheet 2 letters 'BRIDGE \"5A\"' on the 16 degree curve here; no end stations are lettered. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 205 ft (inferred: Bridge 5A bar on sheet 2 measured at the sheet's own scale (6-A bar = 253.5 ft): about 200-215 ft); the hollow 240 ft; ends good to about 40 ft. On the 16 degree curve one side sample lies over the inside of the curve, so the both-sides test shortens the hollow; the pin is within its error of the hollow by the other measures.",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-photo-match",
      "source:short-line-trestle-pictures",
-     "source:engineering-news-1902-short-line"
+     "source:engineering-news-1902-short-line",
+     "source:cscc-valuation-sheets-2-5"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -5076,17 +5096,18 @@
     "local": {
      "ends": [
       [
-       -104.876775,
-       38.797458
+       -104.876776,
+       38.797388
       ],
       [
-       -104.876606,
-       38.796816
+       -104.876623,
+       38.796842
       ]
      ],
-     "length_ft": 200,
+     "length_ft": 205,
      "height_ft": 47,
-     "opening_ft": 171
+     "opening_ft": 240,
+     "bridge_number": "5A"
     }
    }
   },
@@ -5101,20 +5122,21 @@
    },
    "properties": {
     "id": "place:sl-twin-bridges-south",
-    "name": "Twin Bridges, south trestle, under the cliff above Stratton Park (Short Line)",
+    "name": "Twin Bridges, south trestle, under the cliff above Stratton Park (Bridge 6-A, Short Line)",
     "grade": "inferred",
     "error_ft": 60,
     "kind": "trestle",
-    "basis": "In 'Climbing the Foothills near Broadmoor' (Pikes Peak Library District 001-2515) a train stands on a trestle of seven or eight bents, about 160 to 180 ft, to the left of a rock spur, with the other trestle to the right of it; the camera's place worked out from the skyline and the track puts this trestle here, between the spur the line cuts through and a cliff 75 to 90 ft high beside the road. McClure's 'Stratton Park' (Denver Public Library MCC-813), worked out separately, shows a trestle at the same place. Against it: on the lidar the road here crosses only a dip of 14 to 17 ft, 95 ft long, so the ground does not bear out a trestle of that length and height where the road now runs. The trestle may have stood a little outside the road, across the gully the road now rounds: not established. Its height, 25 to 40 ft, is inferred and not measured. It was on no earlier list of trestle sites. How the photographs were used: the place the camera stood was worked out by comparing the photograph's skyline and the line of the track with views drawn from the lidar, the trestle itself left out of the working; on the one trestle already fixed where this was tried and worked (Trestle 8A) it came within about 60 ft, and on another (Cathedral Park) only within about 100 ft. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them. Carried further on 28 November 2026, on the ground alone: today's road kinks west into the head of the gully between route miles 3.10 and 3.165, and a gently curved line joining the road's own direction at each end (bowed about 16 ft east of the straight chord, radius about 800 ft) crosses the gully 30 to 65 ft east of the road, where the lidar ground is up to 39 ft below grade, 15 ft or more below it for 138 ft, and 166 ft between the points 6 ft deep. That is the trestle the photographs show, seven or eight bents and 25 to 40 ft high, so the ends are now given on that line and not on the road. Lines bowed between 10 and 26 ft give 152 to 185 ft and 35 to 45 ft high, and move the ends 10 to 30 ft: good to about 60 ft. This rests on the shape of the ground; no photograph was worked again against the new line, and earth spilled from the road could make the ground outside it look shallower than it was. A second photograph of a trestle under a cliff (Pikes Peak Library District 013-420) would not solve and neither bears this out nor moves it (research/structures/sl4a-photo-match.md).",
+    "basis": "In 'Climbing the Foothills near Broadmoor' (Pikes Peak Library District 001-2515) a train stands on a trestle of seven or eight bents, about 160 to 180 ft, to the left of a rock spur, with the other trestle to the right of it; the camera's place worked out from the skyline and the track puts this trestle here, between the spur the line cuts through and a cliff 75 to 90 ft high beside the road. McClure's 'Stratton Park' (Denver Public Library MCC-813), worked out separately, shows a trestle at the same place. Against it: on the lidar the road here crosses only a dip of 14 to 17 ft, 95 ft long, so the ground does not bear out a trestle of that length and height where the road now runs. The trestle may have stood a little outside the road, across the gully the road now rounds: not established. Its height, 25 to 40 ft, is inferred and not measured. It was on no earlier list of trestle sites. How the photographs were used: the place the camera stood was worked out by comparing the photograph's skyline and the line of the track with views drawn from the lidar, the trestle itself left out of the working; on the one trestle already fixed where this was tried and worked (Trestle 8A) it came within about 60 ft, and on another (Cathedral Park) only within about 100 ft. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them. Carried further on 28 November 2026, on the ground alone: today's road kinks west into the head of the gully between route miles 3.10 and 3.165, and a gently curved line joining the road's own direction at each end (bowed about 16 ft east of the straight chord, radius about 800 ft) crosses the gully 30 to 65 ft east of the road, where the lidar ground is up to 39 ft below grade, 15 ft or more below it for 138 ft, and 166 ft between the points 6 ft deep. That is the trestle the photographs show, seven or eight bents and 25 to 40 ft high, so the ends are now given on that line and not on the road. Lines bowed between 10 and 26 ft give 152 to 185 ft and 35 to 45 ft high, and move the ends 10 to 30 ft: good to about 60 ft. This rests on the shape of the ground; no photograph was worked again against the new line, and earth spilled from the road could make the ground outside it look shallower than it was. A second photograph of a trestle under a cliff (Pikes Peak Library District 013-420) would not solve and neither bears this out nor moves it (research/structures/sl4a-photo-match.md). Note of 1 Dec 2026: the railway's valuation sheet 2 letters this bridge 6-A, between H.B. 319+15.7 and H.B. 321+69.2: 253.5 ft, not the 166 ft given before. It ran along the cliff face, so it leaves no hollow in the grade; the ends are now the sheet's stations carried onto the line, good to about 60 ft. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it.",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-photo-match",
      "source:short-line-trestle-pictures",
-     "source:engineering-news-1902-short-line"
+     "source:engineering-news-1902-short-line",
+     "source:cscc-valuation-sheets-2-5"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -5127,16 +5149,18 @@
     "local": {
      "ends": [
       [
-       -104.875909,
-       38.796144
+       -104.875952,
+       38.79584
       ],
       [
-       -104.875666,
-       38.795731
+       -104.875596,
+       38.795293
       ]
      ],
-     "length_ft": 166,
-     "height_ft": 39
+     "length_ft": 254,
+     "height_ft": 39,
+     "opening_ft": 166,
+     "bridge_number": "6-A"
     }
    }
   },
@@ -5151,20 +5175,21 @@
    },
    "properties": {
     "id": "place:sl-trestle-below-sublime-section-house",
-    "name": "Trestle between Tunnels 1 and 2, below the Sublime section house (Short Line)",
+    "name": "Trestle between Tunnels 1 and 2, below the Sublime section house (Bridge 7-A, Short Line)",
     "grade": "inferred",
-    "error_ft": 120,
+    "error_ft": 60,
     "kind": "trestle",
-    "basis": "Wolfe's guide of 1988 prints a photograph, 'Sublime Section House (Then)', taken from above Tunnel 1, with a trestle in the middle distance (a secondary source for the caption; the photograph itself is of the railway's time). The camera's place worked out from the skyline falls on top of Tunnel 1, as the book says, and the trestle on the only gully the line crosses between the tunnel and a quarter of a mile beyond. The road crosses that gully on a fill 223 ft long at grade with the natural ground 32 to 48 ft below (research/structures/shortline-trestles-2.md, site sl-t-06). The identification rests on this one picture, a coarse printed halftone cropped by the book, and two poorer fits of it fell on hillside with no gully and were set aside on the ground's evidence, not the picture's: so it is good only to about 120 ft, and weaker than the Twin Bridges. How the photographs were used: the place the camera stood was worked out by comparing the photograph's skyline and the line of the track with views drawn from the lidar, the trestle itself left out of the working; on the one trestle already fixed where this was tried and worked (Trestle 8A) it came within about 60 ft, and on another (Cathedral Park) only within about 100 ft. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them.",
+    "basis": "Wolfe's guide of 1988 prints a photograph, 'Sublime Section House (Then)', taken from above Tunnel 1, with a trestle in the middle distance (a secondary source for the caption; the photograph itself is of the railway's time). The camera's place worked out from the skyline falls on top of Tunnel 1, as the book says, and the trestle on the only gully the line crosses between the tunnel and a quarter of a mile beyond. The road crosses that gully on a fill 223 ft long at grade with the natural ground 32 to 48 ft below (research/structures/shortline-trestles-2.md, site sl-t-06). The identification rests on this one picture, a coarse printed halftone cropped by the book, and two poorer fits of it fell on hillside with no gully and were set aside on the ground's evidence, not the picture's: so it is good only to about 120 ft, and weaker than the Twin Bridges. How the photographs were used: the place the camera stood was worked out by comparing the photograph's skyline and the line of the track with views drawn from the lidar, the trestle itself left out of the working; on the one trestle already fixed where this was tried and worked (Trestle 8A) it came within about 60 ft, and on another (Cathedral Park) only within about 100 ft. The fits were made by a helper and the pictures of them looked at by the atlas's editor; the fits were not run a second time. Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them. Note of 1 Dec 2026: the railway's valuation sheet 2 letters this bridge 7-A, between 370+69.2 and 372+25.7: 156.5 ft, beside a 'SECTION HOUSE' and 'BUNK HOUSE'. Placed by the stations alone it falls within 20 ft of the hollow here, so the pin is good to about 60 ft, not 120. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it.",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-photo-match",
      "source:short-line-trestle-pictures",
-     "source:engineering-news-1902-short-line"
+     "source:engineering-news-1902-short-line",
+     "source:cscc-valuation-sheets-2-5"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -5185,9 +5210,10 @@
        38.796188
       ]
      ],
-     "length_ft": 200,
+     "length_ft": 157,
      "height_ft": 40,
-     "opening_ft": 223
+     "opening_ft": 223,
+     "bridge_number": "7-A"
     }
    }
   },
@@ -5202,20 +5228,21 @@
    },
    "properties": {
     "id": "place:sl-double-horseshoe-second-crossing",
-    "name": "Double Horseshoe: second crossing of Little Fountain Creek, perhaps the second trestle (Short Line)",
-    "grade": "conjecture",
+    "name": "Double Horseshoe: second crossing of Little Fountain Creek, perhaps the second trestle (Bridge 20A, Short Line)",
+    "grade": "inferred",
     "error_ft": 80,
     "kind": "trestle",
-    "basis": "On the 1 m lidar the line crosses Little Fountain Creek twice in the Double Horseshoe: at the large fill already pinned, and again here, about route mile 17.20 to 17.25 on the far side of a crag-covered hill, where the road stands on a fill with the lowest ground 25 to 28 ft below it. Earlier readings of the lidar missed this opening. Wolfe's guide of 1988 (a later account) speaks of two trestles that spanned the creek, and the National Register form says two trestles lie buried in the fills. That a trestle stood here is conjecture: a fill of this depth could be the railway's own, and the photographs tried (a plate in Wolfe's guide; McClure's MCC-87) would not solve. The other place once suggested for the second trestle, at the Summit wye, has nothing to support it. The ends given are those of the opening in the fill, good to about 80 ft (research/structures/sl4b-photo-match.md). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them.",
+    "basis": "On the 1 m lidar the line crosses Little Fountain Creek twice in the Double Horseshoe: at the large fill already pinned, and again here, about route mile 17.20 to 17.25 on the far side of a crag-covered hill, where the road stands on a fill with the lowest ground 25 to 28 ft below it. Earlier readings of the lidar missed this opening. Wolfe's guide of 1988 (a later account) speaks of two trestles that spanned the creek, and the National Register form says two trestles lie buried in the fills. That a trestle stood here is conjecture: a fill of this depth could be the railway's own, and the photographs tried (a plate in Wolfe's guide; McClure's MCC-87) would not solve. The other place once suggested for the second trestle, at the Summit wye, has nothing to support it. The ends given are those of the opening in the fill, good to about 80 ft (research/structures/sl4b-photo-match.md). Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them. Note of 1 Dec 2026: the railway's valuation sheet 5 letters 'BRIDGE 20A' between 1060+86 and 1062+86: 200 ft. Placed by the stations alone it falls wholly inside the hollow here, so this was the second trestle of the Double Horseshoe: no longer a guess. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it.",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-photo-match",
      "source:wolfe-gold-camp-road-1988",
-     "source:engineering-news-1902-short-line"
+     "source:engineering-news-1902-short-line",
+     "source:cscc-valuation-sheets-2-5"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -5237,7 +5264,9 @@
       ]
      ],
      "height_ft": 27,
-     "opening_ft": 295
+     "opening_ft": 295,
+     "length_ft": 200,
+     "bridge_number": "20A"
     }
    }
   },
@@ -5502,7 +5531,7 @@
     "grade": "inferred",
     "error_ft": 80,
     "kind": "trestle",
-    "basis": "W. E. Hook's photograph of 1904, lettered on the plate 'Point Sublime looking west' (Colorado Springs Pioneers Museum 79-94-7; looked at by the atlas's editor), shows a one-storey timber trestle of about five bents on a curve, with a rock outcrop standing over the track just beyond it. A helper worked out where the camera stood from the far ridges and from the track on both sides of the trestle, the trestle itself left out: about 60 ft south-east of the line at route mile 3.21 and a little above the rail, fitting the skyline to 3 parts in 660 of the picture's width and the track to 4. Carried down their sight lines, the deck's two ends fall on the drawn line at the points given, route miles 3.22 to 3.24, and the outcrop falls on a rock knob that the lidar shows 25 ft north of the road there, rising 22 to 34 ft above it. Two views from the floor of North Cheyenne Canyon, Hook's (Pioneers Museum 79-94-3, also Colorado College, Hook slide A05) and L. C. McClure's (Pioneers Museum A74-83-13), show the same trestle at the head of a pale chute between two crags; fitted separately on the skyline alone, where neither camera can be fixed by itself, they put the deck within 50 to 100 ft of the same place. The Detroit company's panorama 'From Point Sublime' of about 1901 (Library of Congress) shows a timber deck with water barrels running to a rock knob, from a camera worked out on the nose just to the north: very probably the same trestle, though its deck could not be carried to the ground. The length, about 115 ft, is the deck as mapped, and could be from 100 to 160 ft; five or six bents of 20 ft would be 100 to 120 ft. The height is 10 to 20 ft at the outer posts, judged from the photograph; the lidar shows no hollow here, only a bench, which is why three searches of the lidar missed it and why an earlier guess put this trestle a quarter mile west, at route mile 3.46 (that place fits the photograph four times worse). Whether the deck stood exactly on today's road or as much as 16 ft outside it cannot be told. The ends are good to about 80 ft. The Pioneers Museum's copies are small and lettered across with the museum's name, which limits the fit; they are study copies and are not shown here. The fits were made by a helper and the pictures of them looked at by the atlas's editor; they were not run a second time. Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them. The Rocky Mountain News of 28 March 1901 printed an engraving of a low trestle at Point Sublime, which has not been seen by the atlas. A further view, not used for the position: L. C. McClure's 'Near Point Sublime - the Cripple Creek trip' (Denver Public Library MCC-1914; looked at by the atlas's editor), taken from the canyon road, shows a train on a short deck at the head of a pale chute between two crags, as Hook's view from the creek does. The print is heavily retouched, the train and the chute apparently painted, and a helper could not fit a camera to it; it agrees with the setting and measures nothing.",
+    "basis": "W. E. Hook's photograph of 1904, lettered on the plate 'Point Sublime looking west' (Colorado Springs Pioneers Museum 79-94-7; looked at by the atlas's editor), shows a one-storey timber trestle of about five bents on a curve, with a rock outcrop standing over the track just beyond it. A helper worked out where the camera stood from the far ridges and from the track on both sides of the trestle, the trestle itself left out: about 60 ft south-east of the line at route mile 3.21 and a little above the rail, fitting the skyline to 3 parts in 660 of the picture's width and the track to 4. Carried down their sight lines, the deck's two ends fall on the drawn line at the points given, route miles 3.22 to 3.24, and the outcrop falls on a rock knob that the lidar shows 25 ft north of the road there, rising 22 to 34 ft above it. Two views from the floor of North Cheyenne Canyon, Hook's (Pioneers Museum 79-94-3, also Colorado College, Hook slide A05) and L. C. McClure's (Pioneers Museum A74-83-13), show the same trestle at the head of a pale chute between two crags; fitted separately on the skyline alone, where neither camera can be fixed by itself, they put the deck within 50 to 100 ft of the same place. The Detroit company's panorama 'From Point Sublime' of about 1901 (Library of Congress) shows a timber deck with water barrels running to a rock knob, from a camera worked out on the nose just to the north: very probably the same trestle, though its deck could not be carried to the ground. The length, about 115 ft, is the deck as mapped, and could be from 100 to 160 ft; five or six bents of 20 ft would be 100 to 120 ft. The height is 10 to 20 ft at the outer posts, judged from the photograph; the lidar shows no hollow here, only a bench, which is why three searches of the lidar missed it and why an earlier guess put this trestle a quarter mile west, at route mile 3.46 (that place fits the photograph four times worse). Whether the deck stood exactly on today's road or as much as 16 ft outside it cannot be told. The ends are good to about 80 ft. The Pioneers Museum's copies are small and lettered across with the museum's name, which limits the fit; they are study copies and are not shown here. The fits were made by a helper and the pictures of them looked at by the atlas's editor; they were not run a second time. Engineering News of 1 May 1902 counts 31 timber trestles on the line, 6,456 ft in all, of 20 ft spans; it does not list them. The Rocky Mountain News of 28 March 1901 printed an engraving of a low trestle at Point Sublime, which has not been seen by the atlas. A further view, not used for the position: L. C. McClure's 'Near Point Sublime - the Cripple Creek trip' (Denver Public Library MCC-1914; looked at by the atlas's editor), taken from the canyon road, shows a train on a short deck at the head of a pale chute between two crags, as Hook's view from the creek does. The print is heavily retouched, the train and the chute apparently painted, and a helper could not fit a camera to it; it agrees with the setting and measures nothing. Re-measured on 1 Dec 2026 by a research helper, the grade fitted by hand on the benches either side: the bridge about 117 ft (inferred: sheet 2 letters 324+68 (P.C.C. 14 deg) at the lower end of the 6-B bar and 325+85 at its upper end: 117 ft; the bar scales 120-125 ft; the photograph 100-160 ft); the hollow None ft; ends good to about 80 ft. Sheet 2, read again at full resolution, letters 324+68 and 325+85 at the two ends of the 6-B bar; that is 117 ft, the photograph's length, and the only cliff shelf on the loop is under the pin. The railway's number, 6-B: INFERRED, good (the only bridge sheet 2 letters between 6-A and 6-C; same length; the ground shows a cliff shelf at the pin and a wide flat at the stationed place).",
     "sources": [
      "source:lidar-3dep",
      "source:short-line-trestle-photographs-2",
@@ -5512,7 +5541,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -5525,16 +5554,17 @@
     "local": {
      "ends": [
       [
-       -104.875916,
-       38.794928
+       -104.875914,
+       38.794929
       ],
       [
-       -104.876286,
+       -104.876284,
        38.794785
       ]
      ],
-     "length_ft": 115,
-     "height_ft": 15
+     "length_ft": 117,
+     "height_ft": 15,
+     "bridge_number": "6-B"
     }
    }
   },
@@ -5543,38 +5573,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.161252,
-     38.750512
+     -105.163407,
+     38.749062
     ]
    },
    "properties": {
     "id": "place:sl-poverty-gulch-trestle",
-    "name": "Poverty Gulch trestle, Cripple Creek (Short Line): approximate site",
-    "grade": "conjecture",
-    "error_ft": 1000,
+    "name": "Poverty Gulch trestle, Cripple Creek (Short Line)",
+    "grade": "inferred",
+    "error_ft": 50,
     "kind": "trestle",
-    "basis": "Engineering News of 1 May 1902 calls the trestle across Poverty Gulch, 'in the northeast part' of Cripple Creek, the largest on the line, 400 ft long and 70 ft high, and says the line crosses the gulch again further up on a horseshoe loop. A. J. Harlan's photograph of about 1901, lettered 'Poverty Gulch Bridge. C.S.&C.C.Ry.' (Pikes Peak Library District 402-100; looked at by the atlas's editor on the library's page), shows a tall timber deck trestle on a strong curve across a bare gulch, with an electric line under trolley poles passing below its near end. A helper counted 17 to 19 bents on it, which at spans of 20 ft agrees with 400 ft. The place is from maps only. On the USGS district map surveyed in 1894 and revised in 1902-1903 (Professional Paper 54, plate 1) the line lettered for the railway runs up the south-east side of the gulch, turns north and goes round a horseshoe; the stream drawn on the USGS sheets of 1951 crosses that line here. The point given is the middle of 400 ft laid along the map's line and centred on that stream: conjecture. It was first given as good to about 330 ft (100 m); that is widened to 1,000 ft for the reason given at the end. The trestle very probably stood within a box of about 590 by 750 ft round it (latitude 38.74958 to 38.75165, longitude -105.16227 to -105.16019), which is inferred. It could not be placed from the photograph. The 1 m lidar shows flat fill at 2,983 to 2,990 m along the map's line where the photograph shows a gulch some 70 ft deep, and an open pit 300 to 1,000 ft to the south-east; the ground the trestle stood on is buried. A helper tried cameras at 625 standpoints: the best matched the skyline closely, but the view rendered from it shows a slope and the modern pit wall, not the gulch, and every fit was rejected (pictures looked at by the atlas's editor; not run a second time). No deck ends, curve or height are given for that reason. One disagreement is not resolved: beyond the far end of the trestle the line in the photograph bends left, while the map's line bends right for a camera looking up the gulch. A second view (History Colorado 2022.57.13494, T. J. Hileman, 1909, lettered 'Short Line Trestle') has been seen only as a thumbnail. The second crossing further up the gulch is not pinned. A second attempt, on the library's full-size file and with the filled reach of the gulch rebuilt as a smooth surface (good to about 25 ft in height, itself conjecture), also placed nothing. Its best camera, fitted on the surviving hill crest alone, matches that crest closely (under 2 parts in 660 of the picture's width) and comes out the same from three of four starts: it stands at about 38.7491, -105.1651 looking north-east up the gulch. But the deck that camera implies lies at or below the ground, never the 70 ft above it that Engineering News gives, so the fit is rejected and the trestle is not moved. It does point to a different site, on the lower reach of the gulch about 1,000 ft west-south-west of the point given here, on the line the map does not letter; and in the photograph the line beyond the trestle's far end runs left to a sharp bend, which the map's line does not do for a camera looking that way. Either the trestle did not stand at the map's crossing or the map's line is wrong there; this is not settled, and the error given covers both sites. The helper counted 18 to 19 bents on the full-size file. Old stereo air photographs, the mine's own survey of the ground before mining, Hileman's view of 1909 at full size, or the railway's valuation map would settle it.",
+    "basis": "Engineering News of 1 May 1902 calls the trestle across Poverty Gulch, 'in the northeast part' of Cripple Creek, the largest on the line, 400 ft long and 70 ft high. A. J. Harlan's photograph of about 1901, lettered 'Poverty Gulch Bridge. C.S.&C.C.Ry.' (Pikes Peak Library District 402-100; looked at by the atlas's editor on the library's page), shows a tall timber deck trestle on a curve with an electric line passing under one end; a helper counted 18 to 19 bents. The place is from the ground (1 Dec 2026): the railway's bench is found on the 1 m lidar for 1.2 miles from the edge of the town, climbing at 3.2 to 3.9 per cent, and it is broken once, here. South end: where a narrow approach fill ends, at 38.748494, -105.163549, good to about 50 ft (the lidar puts the fill's end and the photograph the deck's end 50 to 100 ft apart, and the point is taken between them). North end: 38.749630, -105.163264, good to about 35 ft; it rests on the photograph and on the bench of the horseshoe, which begins 125 ft beyond it at the right level, the short fill between having gone. The two are about 430 ft apart (it could be 360 to 470), bearing 11 degrees east of north, against the 400 ft printed. The grade line is 57 ft above today's gulch floor against the 70 ft printed; the difference is taken to be later fill or wash on the floor, which is an inference. The point given is the middle of the straight line between the ends; the deck curved, by how much is not measured. The bench is measured; that it is this railway's, and that the gap is the trestle, are inferred from the gradient, the single gap of the right size and the line the USGS map of 1903 letters for the railway, which, correctly placed, runs along the bench and crosses within 140 ft of this point. A helper's camera fitted to Harlan's photograph stands on the north wall of the gulch (about 38.750523, -105.162610) looking south-south-west down it, so that the near end in the picture is the north end; that fit is only fair and used this grade as its railway, so it supports the place without proving it. History: the atlas first put the trestle 810 ft to the north-east, on that map's line as then laid on the ground, and wrote that the site was buried under mine fill; the map had been laid about 725 ft out of place, and the gulch here is open. Earlier camera fits, which assumed the photographer looked up the gulch, are withdrawn. A second view (History Colorado 2022.57.13494, T. J. Hileman, 1909) has not been seen at full size and would test this. Re-measured on 1 Dec 2026 by a second helper with a hand-fitted grade: the deep part of the gulch (20 to 25 ft below the grade) runs about 407 ft, close to the 400 ft printed; its ends lie about 55 to 70 ft north of the ends given here, which rest partly on the photograph. Not changed; the difference is inside the stated error at the south end and just outside it at the north.",
     "sources": [
      "source:poverty-gulch-trestle-study",
      "source:engineering-news-1902-short-line",
      "source:usgs-pp54-plate1",
-     "source:lidar-3dep"
+     "source:lidar-3dep",
+     "source:poverty-gulch-bench-study-2026-12-01"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
       "milepost": null
      }
     ],
-    "summary": "The largest trestle on the Short Line: a tall timber trestle on a strong curve across Poverty Gulch, at the north-east corner of Cripple Creek. Engineering News (1902, a printed source of the time) gives it as 400 ft long and 70 ft high. The gulch has since been filled by mining and the site is buried; the place marked is approximate, good only to about 1,000 ft, and the trestle's ends are not known.",
+    "summary": "The largest trestle on the Short Line: a tall timber trestle on a curve across Poverty Gulch, at the north-east corner of Cripple Creek. Engineering News (1902) gives it as 400 ft long and 70 ft high. The railway's bench survives on both sides of the gulch and stops at each end of the gap: about 430 ft between the two ends as found, and 57 ft from the grade to today's gulch floor. The ends are good to about 35 to 50 ft.",
     "valid_from": 1901,
     "valid_to": 1920,
     "local": {
-     "length_ft": 400,
-     "height_ft": 70
+     "ends": [
+      [
+       -105.163549,
+       38.748494
+      ],
+      [
+       -105.163264,
+       38.74963
+      ]
+     ],
+     "length_ft": 430,
+     "height_ft": 57,
+     "printed_length_ft": 400,
+     "printed_height_ft": 70
     }
    }
   },
@@ -5593,7 +5636,7 @@
     "grade": "inferred",
     "error_ft": 250,
     "kind": "stop",
-    "basis": "A photograph lettered by its maker 'Cripple Creek stage at Grassy, Midland Terminal Railway' (Denver Public Library P-252, about 1895) shows the depot with an engine and car behind a stage coach, a bare hill behind and a timbered one beyond. The skyline of the 1 m lidar was matched to the photograph's from about a thousand positions within half a mile, looking every way: one small group of positions fits, to about one pixel over 30 points, and the direction of the sun in the picture agrees with that group alone. That puts the camera at 38.74907, -105.13533, at the south-west corner of the railway's loop, looking east-north-east, good to about 200 ft; the farther hill is Cow Mountain. The depot stands 160 to 250 ft in front of the camera, a distance judged from the assumed sizes of a window, a coach wheel and a horse, with its long side running about north and south and the track just west of it. The point given is the depot's middle: inferred, good to about 250 ft. A modern pit now covers the track and half the site, and nothing of the depot shows on the lidar. The point lies about 590 ft from the atlas's point for Cameron, inside that point's own error, so the railhead of 1895 stood on Cameron's ground; the Official Guide tables print Grassy for the Midland Terminal in 1895 and Cameron from 1900. Until 29 November 2026 this pin stood about 1,970 ft to the east, on a group of buildings under the word 'Grassy' on the USGS Cripple Creek Special Map (surveyed 1894, printed May 1895); that group was probably the settlement on the stage road and not the depot, which is conjecture, and the map draws no building at the depot's spot, perhaps because its survey is earlier than the depot. The years given are those of the map and the tables, not of opening and closing. A second view of the depot (P-671) could not be fitted. The fit was made by a helper; the atlas's editor looked at its overlay and plan and did not re-run the numbers.",
+    "basis": "A photograph lettered by its maker 'Cripple Creek stage at Grassy, Midland Terminal Railway' (Denver Public Library P-252, about 1895) shows the depot with an engine and car behind a stage coach, a bare hill behind and a timbered one beyond. The skyline of the 1 m lidar was matched to the photograph's from about a thousand positions within half a mile, looking every way: one small group of positions fits, to about one pixel over 30 points, and the direction of the sun in the picture agrees with that group alone. That puts the camera at 38.74907, -105.13533, at the south-west corner of the railway's loop, looking east-north-east, good to about 200 ft; the farther hill is Cow Mountain. The depot stands 160 to 250 ft in front of the camera, a distance judged from the assumed sizes of a window, a coach wheel and a horse, with its long side running about north and south and the track just west of it. The point given is the depot's middle: inferred, good to about 250 ft. A modern pit now covers the track and half the site, and nothing of the depot shows on the lidar. The point lies about 590 ft from the atlas's point for Cameron, inside that point's own error, so the railhead of 1895 stood on Cameron's ground; the Official Guide tables print Grassy for the Midland Terminal in 1895 and Cameron from 1900. Until 29 November 2026 this pin stood about 1,970 ft to the east, on a group of buildings under the word 'Grassy' on the USGS Cripple Creek Special Map (surveyed 1894, printed May 1895); that group was probably the settlement on the stage road and not the depot, which is conjecture, and the map draws no building at the depot's spot, perhaps because its survey is earlier than the depot. The years given are those of the map and the tables, not of opening and closing. A second view of the depot (P-671) could not be fitted. The fit was made by a helper; the atlas's editor looked at its overlay and plan and did not re-run the numbers. Note of 1 Dec 2026: the group of buildings under the word 'Grassy' on the 1895 map lies about 1,450 ft east-south-east of the depot, not 1,970 ft east: the larger figure was that map's placing, which was about 650 ft east and 520 ft north of the ground. The map still draws no building at the depot.",
     "sources": [
      "source:grassy-depot-camera-fit-2026-11-29",
      "source:lidar-3dep",
@@ -5602,7 +5645,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:midland-terminal",
@@ -5872,7 +5915,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "on_lines": [
      {
       "line": "line:colorado-midland",
@@ -6149,6 +6192,504 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.020461,
+     38.724463
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-29a",
+    "name": "Bridge 29A, east of Clyde (Short Line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 7 (about 1915 to 1920) letters it 'BRIDGE 29A'; 'HB=1537+56.5'; 'HB 1539+95.1', between the stations 1537+56.5 and 1539+95.1: 238.6 ft. The stations were chained along the atlas's line from two tie points (Tunnel 9's east face and the east end of the West Beaver gap); ten bridges placed that way fall on hollows in the grade on the 1 m lidar, 29 ft rms. That is why the place is inferred and not measured: the hollow is measured, and that this bridge spanned it rests on the stationing. On the lidar the hollow there is 331 ft long and the ground lies up to 42 ft below the grade line (good to about 5 ft). Today: Gold Camp Road crosses on a fill at grade (road within 4 ft of the grade line); no opening. Culvert not seen on the 1 m lidar. The ends given are the lettered stations carried onto the line, good to about 40 ft along it and 15 ft across. The sheet does not say whether it was timber or steel; the kind is taken as a trestle from the railway's other bridges. The year 1901 is the line's opening, not a date for this bridge; the sheet shows it standing about 1915 to 1920.",
+    "sources": [
+     "source:cscc-valuation-sheets-7-8",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 29.1
+     }
+    ],
+    "summary": "A bridge of the Short Line, 239 ft long by the railway's own valuation sheet and about 42 ft high where it crossed a hollow now filled for Gold Camp Road. Placed by the sheet's stations on the lidar, good to about 40 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -105.020129,
+       38.724263
+      ],
+      [
+       -105.020825,
+       38.724618
+      ]
+     ],
+     "length_ft": 239,
+     "height_ft": 42,
+     "opening_ft": 331,
+     "bridge_number": "29A"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.019991,
+     38.733326
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-29b",
+    "name": "Bridge 29B, on the loop at Clyde (Short Line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 7 (about 1915 to 1920) letters it 'BRIDGE 29B'; 'H.B= 1580+10.5'; 'HB= 1581+19.4'; beside it '1579+68.5 PCC 10°', between the stations 1580+10.5 and 1581+19.4: 108.9 ft. The stations were chained along the atlas's line from two tie points (Tunnel 9's east face and the east end of the West Beaver gap); ten bridges placed that way fall on hollows in the grade on the 1 m lidar, 29 ft rms. That is why the place is inferred and not measured: the hollow is measured, and that this bridge spanned it rests on the stationing. On the lidar the hollow there is 210 ft long and the ground lies up to 23 ft below the grade line (good to about 5 ft). Today: Road on a fill at grade on the Clyde loop; no opening. The ends given are the lettered stations carried onto the line, good to about 40 ft along it and 15 ft across. The sheet does not say whether it was timber or steel; the kind is taken as a trestle from the railway's other bridges. The year 1901 is the line's opening, not a date for this bridge; the sheet shows it standing about 1915 to 1920.",
+    "sources": [
+     "source:cscc-valuation-sheets-7-8",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 29.9
+     }
+    ],
+    "summary": "A bridge of the Short Line, 109 ft long by the railway's own valuation sheet and about 23 ft high where it crossed a hollow now filled for Gold Camp Road. Placed by the sheet's stations on the lidar, good to about 40 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -105.019908,
+       38.733191
+      ],
+      [
+       -105.020073,
+       38.733461
+      ]
+     ],
+     "length_ft": 109,
+     "height_ft": 23,
+     "opening_ft": 210,
+     "bridge_number": "29B"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.036515,
+     38.728122
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-31a",
+    "name": "Bridge 31A, west of Cathedral Park (Short Line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 7 (about 1915 to 1920) letters it 'BRIDGE 31A'; 'HB=1670+52.9'; 'HB=1672+31.4' (last figure written like an 'A'; read as 4), between the stations 1670+52.9 and 1672+31.4: 178.5 ft. The stations were chained along the atlas's line from two tie points (Tunnel 9's east face and the east end of the West Beaver gap); ten bridges placed that way fall on hollows in the grade on the 1 m lidar, 29 ft rms. That is why the place is inferred and not measured: the hollow is measured, and that this bridge spanned it rests on the stationing. On the lidar the hollow there is 226 ft long and the ground lies up to 33 ft below the grade line (good to about 5 ft). Today: Road on a fill at grade. The ends given are the lettered stations carried onto the line, good to about 40 ft along it and 15 ft across. The sheet does not say whether it was timber or steel; the kind is taken as a trestle from the railway's other bridges. The year 1901 is the line's opening, not a date for this bridge; the sheet shows it standing about 1915 to 1920.",
+    "sources": [
+     "source:cscc-valuation-sheets-7-8",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 31.7
+     }
+    ],
+    "summary": "A bridge of the Short Line, 178 ft long by the railway's own valuation sheet and about 33 ft high where it crossed a hollow now filled for Gold Camp Road. Placed by the sheet's stations on the lidar, good to about 40 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -105.036257,
+       38.72826
+      ],
+      [
+       -105.036756,
+       38.727966
+      ]
+     ],
+     "length_ft": 178,
+     "height_ft": 33,
+     "opening_ft": 226,
+     "bridge_number": "31A"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.043523,
+     38.723172
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-32a",
+    "name": "Bridge 32A (Short Line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 7 (about 1915 to 1920) letters it 'BRIDGE 32A'; 'HB=1708+58.2'; 'HB=1709+97', between the stations 1708+58.2 and 1709+97.0: 138.8 ft. The stations were chained along the atlas's line from two tie points (Tunnel 9's east face and the east end of the West Beaver gap); ten bridges placed that way fall on hollows in the grade on the 1 m lidar, 29 ft rms. That is why the place is inferred and not measured: the hollow is measured, and that this bridge spanned it rests on the stationing. On the lidar the hollow there is 52 ft long and the ground lies up to 18 ft below the grade line (good to about 5 ft). Today: Side-hill crossing of a shallow draw: the uphill side is only 1-8 ft below grade, the downhill side falls 45-48 ft. The road dips 4-5 ft below the grade line for about 138 ft, the bridge's lettered length. Low trestle later replaced by a low fill (inferred). The ends given are the lettered stations carried onto the line, good to about 40 ft along it and 15 ft across. The sheet does not say whether it was timber or steel; the kind is taken as a trestle from the railway's other bridges. The year 1901 is the line's opening, not a date for this bridge; the sheet shows it standing about 1915 to 1920.",
+    "sources": [
+     "source:cscc-valuation-sheets-7-8",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 32.4
+     }
+    ],
+    "summary": "A bridge of the Short Line, 139 ft long by the railway's own valuation sheet and about 18 ft high where it crossed a hollow now filled for Gold Camp Road. Placed by the sheet's stations on the lidar, good to about 40 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -105.04328,
+       38.723171
+      ],
+      [
+       -105.043765,
+       38.723194
+      ]
+     ],
+     "length_ft": 139,
+     "height_ft": 18,
+     "opening_ft": 52,
+     "bridge_number": "32A"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.052427,
+     38.72664
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-33a",
+    "name": "Bridge at mile 33, unnumbered on the sheet, probably 33A (Short Line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 7 (about 1915 to 1920) letters it shaded bar, no number; '1742+50=H.B.'; 'HB=1744+16.3'; the word 'TUNNEL' with an arrow to a small filled square (a claim feature) south of the bar, among 'DISC. SHAFT' and 'CABIN', between the stations 1742+50.0 and 1744+16.3: 166.3 ft. The stations were chained along the atlas's line from two tie points (Tunnel 9's east face and the east end of the West Beaver gap); ten bridges placed that way fall on hollows in the grade on the 1 m lidar, 29 ft rms. That is why the place is inferred and not measured: the hollow is measured, and that this bridge spanned it rests on the stationing. On the lidar the hollow there is 331 ft long and the ground lies up to 37 ft below the grade line (good to about 5 ft). Today: Road on a fill at grade. The ends given are the lettered stations carried onto the line, good to about 40 ft along it and 15 ft across. The sheet does not say whether it was timber or steel; the kind is taken as a trestle from the railway's other bridges. The year 1901 is the line's opening, not a date for this bridge; the sheet shows it standing about 1915 to 1920. The sheet gives this one no number: 33A is inferred from its place between 32A and 33B, the numbers being the mile from Colorado Springs and a letter.",
+    "sources": [
+     "source:cscc-valuation-sheets-7-8",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 33.0
+     }
+    ],
+    "summary": "A bridge of the Short Line, 166 ft long by the railway's own valuation sheet and about 37 ft high where it crossed a hollow now filled for Gold Camp Road. Placed by the sheet's stations on the lidar, good to about 40 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -105.052149,
+       38.726582
+      ],
+      [
+       -105.052717,
+       38.726637
+      ]
+     ],
+     "length_ft": 166,
+     "height_ft": 37,
+     "opening_ft": 331,
+     "bridge_number": "none lettered (33A inferred)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.056085,
+     38.729378
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-33b",
+    "name": "Bridge 33B (Short Line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 7 (about 1915 to 1920) letters it 'BRIDGE 33 B.'; 'H.B.=1763+78.5'; 'H.B =1766+14.5', between the stations 1763+78.5 and 1766+14.5: 236.0 ft. The stations were chained along the atlas's line from two tie points (Tunnel 9's east face and the east end of the West Beaver gap); ten bridges placed that way fall on hollows in the grade on the 1 m lidar, 29 ft rms. That is why the place is inferred and not measured: the hollow is measured, and that this bridge spanned it rests on the stationing. On the lidar the hollow there is 400 ft long and the ground lies up to 35 ft below the grade line (good to about 5 ft). Today: Road on a fill at grade. The ends given are the lettered stations carried onto the line, good to about 40 ft along it and 15 ft across. The sheet does not say whether it was timber or steel; the kind is taken as a trestle from the railway's other bridges. The year 1901 is the line's opening, not a date for this bridge; the sheet shows it standing about 1915 to 1920.",
+    "sources": [
+     "source:cscc-valuation-sheets-7-8",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 33.4
+     }
+    ],
+    "summary": "A bridge of the Short Line, 236 ft long by the railway's own valuation sheet and about 35 ft high where it crossed a hollow now filled for Gold Camp Road. Placed by the sheet's stations on the lidar, good to about 40 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -105.05574,
+       38.729214
+      ],
+      [
+       -105.056483,
+       38.729466
+      ]
+     ],
+     "length_ft": 236,
+     "height_ft": 35,
+     "opening_ft": 400,
+     "bridge_number": "33B"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.081379,
+     38.744754
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-35a",
+    "name": "Bridge 35A (Short Line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 8 (about 1915 to 1920) letters it 'BRIDGE 35A'; 'H.B=1872+53.4'; 'HB=1873+90.4', between the stations 1872+53.4 and 1873+90.4: 137.0 ft. The stations were chained along the atlas's line from two tie points (Tunnel 9's east face and the east end of the West Beaver gap); ten bridges placed that way fall on hollows in the grade on the 1 m lidar, 29 ft rms. That is why the place is inferred and not measured: the hollow is measured, and that this bridge spanned it rests on the stationing. On the lidar the hollow there is 174 ft long and the ground lies up to 31 ft below the grade line (good to about 5 ft). Today: Road on a side-hill fill at grade. The ends given are the lettered stations carried onto the line, good to about 40 ft along it and 15 ft across. The sheet does not say whether it was timber or steel; the kind is taken as a trestle from the railway's other bridges. The year 1901 is the line's opening, not a date for this bridge; the sheet shows it standing about 1915 to 1920.",
+    "sources": [
+     "source:cscc-valuation-sheets-7-8",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 35.5
+     }
+    ],
+    "summary": "A bridge of the Short Line, 137 ft long by the railway's own valuation sheet and about 31 ft high where it crossed a hollow now filled for Gold Camp Road. Placed by the sheet's stations on the lidar, good to about 40 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -105.081149,
+       38.744701
+      ],
+      [
+       -105.081619,
+       38.744765
+      ]
+     ],
+     "length_ft": 137,
+     "height_ft": 31,
+     "opening_ft": 174,
+     "bridge_number": "35A"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.106908,
+     38.743028
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-37a",
+    "name": "Bridge 37A, near Calf Mountain (Short Line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 8 (about 1915 to 1920) letters it 'BRIDGE 37A'; 'H.B.=1975+26.4' (lettered 'HB' above the figure); '1977+18.8' (last figure not certain), between the stations 1975+26.4 and 1977+18.8: 192.4 ft. The stations were chained along the atlas's line from two tie points (Tunnel 9's east face and the east end of the West Beaver gap); ten bridges placed that way fall on hollows in the grade on the 1 m lidar, 29 ft rms. That is why the place is inferred and not measured: the hollow is measured, and that this bridge spanned it rests on the stationing. On the lidar the hollow there is 151 ft long and the ground lies up to 26 ft below the grade line (good to about 5 ft). Today: Road on a side-hill fill at grade across a shallow draw (uphill side up to 13 ft below grade); the Midland Terminal grade runs parallel just north. The ends given are the lettered stations carried onto the line, good to about 40 ft along it and 15 ft across. The sheet does not say whether it was timber or steel; the kind is taken as a trestle from the railway's other bridges. The year 1901 is the line's opening, not a date for this bridge; the sheet shows it standing about 1915 to 1920. The Midland Terminal's grade runs parallel just to the north here; the sheet draws no crossing.",
+    "sources": [
+     "source:cscc-valuation-sheets-7-8",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 37.4
+     }
+    ],
+    "summary": "A bridge of the Short Line, 192 ft long by the railway's own valuation sheet and about 26 ft high where it crossed a hollow now filled for Gold Camp Road. Placed by the sheet's stations on the lidar, good to about 40 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -105.106632,
+       38.743178
+      ],
+      [
+       -105.107146,
+       38.742841
+      ]
+     ],
+     "length_ft": 192,
+     "height_ft": 26,
+     "opening_ft": 151,
+     "bridge_number": "37A"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.955375,
+     38.740982
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-22a",
+    "name": "Bridge 22A (Short Line)",
+    "grade": "inferred",
+    "error_ft": 60,
+    "kind": "trestle",
+    "basis": "The railway's valuation sheet 5 (about 1915 to 1920) letters Bridge 22A between H.B. 1195+79.1 and 1196+38.1: 59 ft (an earlier helper's reading, not re-read). Placed by the stations alone it falls inside a hollow 105 ft long and up to 14 ft deep that Gold Camp Road now crosses on a fill at grade. The hollow is measured on the 1 m lidar; that this bridge spanned it rests on the stationing. Good to about 60 ft. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it. The year 1901 is the line's opening, not a date for this bridge.",
+    "sources": [
+     "source:cscc-valuation-sheets-2-5",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 22.6
+     }
+    ],
+    "summary": "A small bridge of the Short Line, 59 ft long by the railway's own valuation sheet, across a hollow now filled for Gold Camp Road.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -104.955212,
+       38.741035
+      ],
+      [
+       -104.955538,
+       38.740928
+      ]
+     ],
+     "length_ft": 59,
+     "height_ft": 14,
+     "opening_ft": 105,
+     "bridge_number": "22A"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.880672,
+     38.814261
+    ]
+   },
+   "properties": {
+    "id": "place:sl-bridge-4a",
+    "name": "Bridge 4-A, a truss (Short Line)",
+    "grade": "inferred",
+    "error_ft": 150,
+    "kind": "bridge",
+    "basis": "The railway's valuation sheet 2 (about 1915 to 1920) letters Bridge 4-A, 'TRUSS', 58.8 ft, over a stream on a long straight. At its stationed place the grade is plain bench with no hollow; a draw 100 to 360 ft to the east, its downhill side 13 to 25 ft below the grade, is the likeliest spot. So the place is good only to about 150 ft. The stations were chained along the atlas's line from five tie points; bridges not used as ties fall on hollows in the grade, which is the test of it. The year 1901 is the line's opening, not a date for this bridge.",
+    "sources": [
+     "source:cscc-valuation-sheets-2-5",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-01",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": 4.7
+     }
+    ],
+    "summary": "A truss bridge of the Short Line, 59 ft long by the railway's own valuation sheet. Its place is known only to about 150 ft.",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "local": {
+     "ends": [
+      [
+       -104.880701,
+       38.814338
+      ],
+      [
+       -104.880643,
+       38.814184
+      ]
+     ],
+     "length_ft": 59,
+     "bridge_number": "4-A"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.834603,
      38.828288
     ]
@@ -6164,7 +6705,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6199,7 +6740,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6234,7 +6775,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6269,7 +6810,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6304,7 +6845,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6339,7 +6880,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6374,7 +6915,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6409,7 +6950,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6444,7 +6985,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6460,8 +7001,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.119687,
-     38.729719
+     -105.119288,
+     38.73018
     ]
    },
    "properties": {
@@ -6475,7 +7016,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6491,8 +7032,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.882612,
-     38.798003
+     -104.882283,
+     38.797125
     ]
    },
    "properties": {
@@ -6506,7 +7047,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6522,8 +7063,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.901695,
-     38.775733
+     -104.901243,
+     38.776575
     ]
    },
    "properties": {
@@ -6537,7 +7078,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6553,8 +7094,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.904686,
-     38.74836
+     -104.903753,
+     38.748446
     ]
    },
    "properties": {
@@ -6569,7 +7110,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6585,8 +7126,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.971556,
-     38.729483
+     -104.970452,
+     38.729726
     ]
    },
    "properties": {
@@ -6600,7 +7141,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6616,8 +7157,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.019773,
-     38.732593
+     -105.020015,
+     38.731708
     ]
    },
    "properties": {
@@ -6633,7 +7174,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6649,8 +7190,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.061641,
-     38.734211
+     -105.061599,
+     38.733306
     ]
    },
    "properties": {
@@ -6665,7 +7206,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -6681,8 +7222,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.123455,
-     38.745327
+     -105.123166,
+     38.74444
     ]
    },
    "properties": {
@@ -6696,7 +7237,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -8120,8 +8661,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.160353,
-     38.73204
+     -105.161456,
+     38.731377
     ]
    },
    "properties": {
@@ -8129,13 +8670,13 @@
     "name": "Anaconda",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 55.0 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 1.9 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
+    "basis": "Placed by its printed mileage: 55.0 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 1.9 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (from 1 Dec 2026 the main track of the railway's own valuation sheets of about 1915 to 1920; before that a trace from the 1903 map, which lay about 700 ft out). In this mined ground the line is good to about 110 to 130 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -8151,8 +8692,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.1642,
-     38.724639
+     -105.164667,
+     38.723108
     ]
    },
    "properties": {
@@ -8160,13 +8701,13 @@
     "name": "Beacon Hill",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 54.3 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 2.6 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
+    "basis": "Placed by its printed mileage: 54.3 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 2.6 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (from 1 Dec 2026 the main track of the railway's own valuation sheets of about 1915 to 1920; before that a trace from the 1903 map, which lay about 700 ft out). In this mined ground the line is good to about 110 to 130 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -8182,8 +8723,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.151766,
-     38.72364
+     -105.152493,
+     38.721634
     ]
    },
    "properties": {
@@ -8191,13 +8732,13 @@
     "name": "Elkton",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 53.4 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 3.5 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
+    "basis": "Placed by its printed mileage: 53.4 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 3.5 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (from 1 Dec 2026 the main track of the railway's own valuation sheets of about 1915 to 1920; before that a trace from the 1903 map, which lay about 700 ft out). In this mined ground the line is good to about 110 to 130 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -8213,8 +8754,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.147586,
-     38.72218
+     -105.14753,
+     38.721583
     ]
    },
    "properties": {
@@ -8222,13 +8763,13 @@
     "name": "Eclipse",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 53.1 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 3.8 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (a map trace of 1895 and 1903, corrected on 25 Nov 2026). The trace is good to 200 to 400 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
+    "basis": "Placed by its printed mileage: 53.1 miles from Colorado Springs in the Midland Terminal's timetable of 7 September 1920, that is 3.8 miles from Cripple Creek, measured from the Cripple Creek depot along the atlas's trace toward Victor Junction (from 1 Dec 2026 the main track of the railway's own valuation sheets of about 1915 to 1920; before that a trace from the 1903 map, which lay about 700 ft out). In this mined ground the line is good to about 110 to 130 ft across and the mileage to about a quarter of a mile along. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -8259,7 +8800,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {
@@ -8275,8 +8816,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.129481,
-     38.725806
+     -105.129313,
+     38.726581
     ]
    },
    "properties": {
@@ -8284,13 +8825,13 @@
     "name": "Independence",
     "grade": "inferred",
     "error_ft": 1500,
-    "basis": "Placed by its printed mileage: 49.1 miles from Colorado Springs in the Midland Terminal's timetables of 1920 to 1945, that is 22.2 miles from Divide, measured along the atlas's route from Divide, stretched by 0.5 per cent so that the Gillett depot falls at its printed mile. Beyond Cameron the route is in mine-disturbed ground and its last part is a corridor from the 1903 map, so the pin is good to about a quarter of a mile along the line and 300 ft across. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
+    "basis": "Placed by its printed mileage: 49.1 miles from Colorado Springs in the Midland Terminal's timetables of 1920 to 1945, that is 22.2 miles from Divide, measured along the atlas's route from Divide, stretched by 0.5 per cent so that the Gillett depot falls at its printed mile. Beyond Cameron the route is in mine-disturbed ground and its last part is from the railway's valuation sheet (1 Dec 2026), so the pin is good to about a quarter of a mile along the line and 100 ft across. It is the timetable's stopping place, not the site of a building; nothing here has been checked on the ground, most of which is now mined. Mileages on this pin are counted from Colorado Springs: the Midland Terminal's from the Official Guide table of 6 October 1929 or the nearest table that prints the station, the Colorado Midland's from the table of October 1888 (set in order on 29 November 2026; see atlas/tools/once_stations_depots_and_mileages.py).",
     "sources": [
      "source:official-guide-timetables"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "kind": "stop",
     "on_lines": [
      {

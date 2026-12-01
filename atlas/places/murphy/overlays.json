@@ -132,32 +132,32 @@
   "name": "USGS Pikes Peak, 1:125,000, 1894",
   "valid_from": 1894,
   "valid_to": 1894,
-  "grade": "measured",
+  "grade": "inferred",
   "error_ft": 400,
-  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_234096_1894_125000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place. Checked at Murphy: no railway is drawn here (a road follows roughly the line of the present highway), so the survey is earlier than the line.",
+  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_234096_1894_125000.tif). One NAD27 shift for the whole district. Checked at Murphy: no railway is drawn here (a road follows roughly the line of the present highway), so the survey is earlier than the line. Note of 1 Dec 2026: as first laid on the ground this map sat about 207 ft east and 348 ft south of where it belongs here (measured only roughly, against summits read by eye or a single stretch of railway; 1 check point). The overlay is moved by that amount. About 230 ft of error is left, besides the map's own drawing: at this scale a drawn line is about 200 ft wide.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "place": "place:murphy",
   "kind": "usgs-topo",
   "date": "1894",
   "image": "img/places/murphy/usgs-1894-125000.jpg",
   "bounds": [
    [
-    38.887684,
-    -105.184371
+    38.888638,
+    -105.185098
    ],
    [
-    38.914678,
-    -105.149741
+    38.915632,
+    -105.150468
    ]
   ],
   "fit": {
-   "method": "reprojection",
-   "note": "as published; the year is the edition in the file name, not the survey"
+   "method": "reprojection, then one shift measured at this place",
+   "note": "shift from research/victor/v32-checkpoints.json; first bounds [[38.887684, -105.184371], [38.914678, -105.149741]]"
   }
  },
  {
@@ -165,32 +165,32 @@
   "name": "USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909)",
   "valid_from": 1901,
   "valid_to": 1901,
-  "grade": "measured",
-  "error_ft": 400,
-  "basis": "Cut from the USGS scan (Pikes_Peak_402404_1901_62500.tif), placed by the sheet's four corner marks because the file's own georeference is wrong. One NAD27 shift for the whole district. Not checked against the ground at this place. Checked at Murphy: draws the Midland Terminal making the same S-bend below Tracy Hill, but about 500 to 700 ft east of the bench on the lidar (by eye). No station or siding is marked and the name Murphy is not printed.",
+  "grade": "inferred",
+  "error_ft": 350,
+  "basis": "Cut from the USGS scan (Pikes_Peak_402404_1901_62500.tif), placed by the sheet's four corner marks because the file's own georeference is wrong. One NAD27 shift for the whole district. Checked at Murphy: draws the Midland Terminal making the same S-bend below Tracy Hill, but about 500 to 700 ft east of the bench on the lidar (by eye). No station or siding is marked and the name Murphy is not printed. Note of 1 Dec 2026: as first laid on the ground this map sat about 243 ft east and 279 ft south of where it belongs here (measured only roughly, against summits read by eye or a single stretch of railway; 2 check points). The overlay is moved by that amount. About 197 ft of error is left, besides the map's own drawing: at this scale a drawn line is about 200 ft wide.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "place": "place:murphy",
   "kind": "usgs-topo",
   "date": "1901",
   "image": "img/places/murphy/usgs-1901-125000.jpg",
   "bounds": [
    [
-    38.887684,
-    -105.184371
+    38.888449,
+    -105.185225
    ],
    [
-    38.914678,
-    -105.149741
+    38.915443,
+    -105.150595
    ]
   ],
   "fit": {
-   "method": "reprojection",
-   "note": "as published; the year is the edition in the file name, not the survey"
+   "method": "reprojection, then one shift measured at this place",
+   "note": "shift from research/victor/v32-checkpoints.json; first bounds [[38.887684, -105.184371], [38.914678, -105.149741]]"
   }
  }
 ]
