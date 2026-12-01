@@ -11870,5 +11870,55 @@
    "library_batch": "2026-12-01-phantom-canyon",
    "source_file": "research/library/phantom-canyon/ppld-102-11424.jpg"
   }
+ },
+ {
+  "id": "photo:region:ppld-394-27",
+  "name": "Lone Tree Rock, Phantom Canyon, with a bridge in the slot beside it",
+  "grade": "measured",
+  "basis": "Catalogue record of the holding library, read by a research helper on 2026-12-01; the picture itself looked at by the atlas's editor before use.",
+  "sources": [
+   "source:fcc-phantom-canyon-photographs-2026-12-01"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-01",
+  "notes": "Seen: the square granite pillar with a tall tree on its top, from across the creek; in the slot to its left a bridge with white railings, on dark framing; a man sits on a rock at the right. Lettered on the print 'Phantom Canon'. The pillar is the one in McClure's two views lettered 'Lone Tree Rock', so this is the creek crossing about a mile above Wilbur; no camera fit was made for this picture. White railings are a road's, not a railway's: either the picture is later than the library's date and shows the road's bridge after the track was taken up in 1912 or so, or the railings were on the railway's bridge, which seems unlikely. Not settled.",
+  "holder": "Pikes Peak Library District, Special Collections",
+  "call_number": "394-27",
+  "url": "https://digitalcollections.ppld.org/nodes/view/785145",
+  "photographer": "Skolas, Julia",
+  "date": "1898-1907",
+  "date_basis": "the library's catalogue; the road railings suggest it may be later",
+  "rights": "licensed",
+  "rights_note": "A library copy made before 1931 on the library's own date, saved by the atlas's owner from the library's page on 1 December 2026: shown with a credit line, by the permission the owner reported on 23 November 2026 (terms not seen). Both of the library's rights fields for this record read 'In Copyright - Educational Use'; shown at the owner's decision of 1 December 2026 on this picture, as with A. J. Harlan's pictures, which carry the same statement. If the picture proves to be later than 1930 it should come down.",
+  "credit": "Pikes Peak Library District, Special Collections, 394-27",
+  "image": "img/collection/ppld-394-27.jpg",
+  "thumb": "img/collection/t/ppld-394-27.jpg",
+  "w": 2200,
+  "h": 1330,
+  "shows": [
+   "place:fcc-bridge-north-of-wilbur"
+  ],
+  "topics": [
+   "Florence and Cripple Creek",
+   "trestle",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "railway": "Florence and Cripple Creek",
+   "form": "photograph",
+   "library": true,
+   "library_batch": "2026-12-01-phantom-canyon",
+   "source_file": "research/library/phantom-canyon/ppld-394-27.jpg",
+   "places": [
+    {
+     "place": "place:fcc-bridge-north-of-wilbur",
+     "name": "Lone Tree Rock bridge over Eightmile Creek, a mile north of Wilbur (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "The same pillar as in McClure's views lettered 'Lone Tree Rock'; matched by eye, with no camera fit."
+    }
+   ]
+  }
  }
 ]
