@@ -31,11 +31,24 @@
      "source:cripple-creek-times-1903",
      "source:grassy-depot-camera-fit-2026-11-29",
      "source:usgs-gf7-cripple-creek-special",
-     "source:victor-heritage-society-facebook-2026-11"
+     "source:victor-heritage-society-facebook-2026-11",
+     "source:owner-slides-2026-12-01",
+     "source:pinnacle-park-newspapers-1901-1904",
+     "source:trans-mississippi-programme-1901-transcript",
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron",
+     "source:mt-valuation-sheets-2-8",
+     "source:usgs-cripple-creek-24k-first-printing-1954",
+     "source:engineering-news-1902-05-01-short-line",
+     "source:gazette-colorado-springs-cameron-1894-1911",
+     "source:emj-1900-01-13-cameron",
+     "source:billboard-pinnacle-park-1902-1907",
+     "source:gannett-gazetteer-colorado-1906",
+     "source:chronicling-america-cameron-1901-1909"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "junction",
     "on_lines": [
      {
@@ -49,19 +62,22 @@
     ],
     "summary": "Cameron was a station and small town of the Cripple Creek district at the head of Grassy Gulch, where the Midland Terminal Railway, climbing south from Gillett, swung round a loop towards Bull Hill and Victor, and where the Colorado Springs and Cripple Creek District Railway (the Short Line) met it. The Midland Terminal's timetable of 14 July 1895 has no Cameron: it has Grassy, 19 miles from Divide, where Concord coaches met every train and took passengers to Cripple Creek 'in twenty minutes'. Its timetable of 26 September 1909 has Cameron Junction at 20 miles, and those of 1920 to 1948 have Cameron 46.6 miles from Colorado Springs, 5.3 beyond Gillett. The Short Line's timetable of 26 September 1909 lists Grassy and, 0.7 mile on, Cameron Junction, 39.5 miles from Colorado Springs; Poor's Manual of 1902 gives it a branch from Cameron to Victor of 5.13 miles. A book of 1903 says the Short Line's lines parted at Cameron: one to the right over Hoosier Pass to Cripple Creek, the other to the left through Pinnacle Park to Independence and Victor. Library catalogues and a web history, all secondary, say the place was first called Grassy (or Gassy), that a company bought the townsite in 1899 and laid out Cameron, and that the Woods Investment Company built Pinnacle Park beside it in 1900: a resort with a dancing pavilion, a merry-go-round and animal cages, lying on both sides of the two railways' parallel tracks with a footbridge between. The post office is listed from 10 April 1901 to 31 August 1909. A 1954 newspaper headline says only the bear pits remained. On the 1 m lidar the Midland Terminal's bench comes round the spur east of the flat and ends in a curved bank 5 to 7 ft high, the loop, at about 10,030 ft. A second bench runs beside it about 12 ft lower, and a third leaves the top of the loop westward at 10,040 ft; these fit the Short Line's line as OpenStreetMap traces it, but nothing on the ground says which railway built them. West and south of the loop the present gold mine's pits, roads and waste dumps have buried both lines. The Midland Terminal's depot of 1895, called Grassy, stood at the south-west corner of the loop: a photograph of it has been fitted to the ground, and the timetables' 5.3 miles from Gillett fall at the same spot. The town's streets and Pinnacle Park are drawn on a plat of 1900 but have not been laid on the ground, nor is it known whether the later Cameron station was that building. The Denver Public Library holds two Poley photographs of the stage at the Grassy depot of about 1895, views of Cameron and of Pinnacle Park of about 1900, and an Otto Perry view of a train near Cameron in February 1949; the Pikes Peak Library District holds a view of the park's footbridge. The Victor Heritage Society, a secondary source, posted in November 2026 a town plat dated 7 April 1900, seen here only as a small copy: it names the avenues (Touraine, Gillette, Hoosier, Cameron, Damon, Pinnacle and Acacia) and the streets (First to Fifth), draws the Midland Terminal's loop through the north-west blocks, and letters Pinnacle Park on a tract at the town's south-east corner with the railway running through it. The Society also showed photographs of August 2010, credited to Steven Veatch, of the park's stone bear dens still standing beside the mine's tailings, and an interpretive sign saying that two of the dens have since been rebuilt elsewhere.",
     "open_questions": [
-     "Grassy and Cameron: one spot or two? The catalogues and web history say Grassy was renamed Cameron. The Short Line's 1909 timetable lists both, 0.7 mile apart, so on that railway they were two stops. The Midland Terminal's 1895 table puts Grassy 4 miles past Gillett and its 1909 table puts Cameron Junction 6 miles past (whole miles, and the two tables do not agree on Gillett either: 15 and 14), which fits either the loop or a point up to a mile east of it. The Grassy depot of the 1895 photographs is now placed at the south-west corner of the loop (inferred, 250 ft; structure record), about 660 ft along the line from the junction, so on the Midland Terminal Grassy and Cameron were the same ground. The 1895 Special Map letters 'Grassy' over buildings about 1,970 ft east of the depot, probably the settlement. Still open: whether the Cameron station of 1900 to 1948 was the depot of 1895, and where the Short Line's Grassy of 1909 was. Note of 1 Dec 2026: the group of buildings under the word 'Grassy' on the 1895 map lies about 1,450 ft east-south-east of the depot, not 1,970 ft east: the larger figure was that map's placing, which was about 650 ft east and 520 ft north of the ground. The map still draws no building at the depot.",
+     "Grassy and Cameron: one spot or two? The catalogues and web history say Grassy was renamed Cameron. The Short Line's 1909 timetable lists both, 0.7 mile apart, so on that railway they were two stops. The Midland Terminal's 1895 table puts Grassy 4 miles past Gillett and its 1909 table puts Cameron Junction 6 miles past (whole miles, and the two tables do not agree on Gillett either: 15 and 14), which fits either the loop or a point up to a mile east of it. The Grassy depot of the 1895 photographs is now placed at the south-west corner of the loop (inferred, 250 ft; structure record), about 660 ft along the line from the junction, so on the Midland Terminal Grassy and Cameron were the same ground. The 1895 Special Map letters 'Grassy' over buildings about 1,970 ft east of the depot, probably the settlement. Still open: whether the Cameron station of 1900 to 1948 was the depot of 1895, and where the Short Line's Grassy of 1909 was. Note of 1 Dec 2026: the group of buildings under the word 'Grassy' on the 1895 map lies about 1,450 ft east-south-east of the depot, not 1,970 ft east: the larger figure was that map's placing, which was about 650 ft east and 520 ft north of the ground. The map still draws no building at the depot. Added on 3 Dec 2026 from the railway's own map of about 1915 to 1920 (valuation sheet 8), read at full size: the sheet's deed table has the loop on land quit-claimed to the railway by the Cripple Creek Gold Mines & Land Co. on 4 November 1897, two years before the townsite company's plat. A helper measured 0.7 mile along the Short Line from the Victor branch's switch of 1903 and found ground within 8 ft of the 9,977 ft printed for the stop 'Grassy' in 1909, about 38.7484, -105.1258; that would make 'Cameron Junction' the branch switch. It is a weak inference and the Grassy record has not been moved. Added on 3 Dec 2026 from the photographs worked against the ground: the depot in Poley's view of about 1895, the depot the railway's map of about 1915 to 1920 draws, and the two timber structures of 1949 all fall in one strip, the line of Fifth Street south of Cameron Avenue beside the loop's west leg, which the plat of 1900 leaves to the railway. So Grassy and Cameron were the same ground on the Midland Terminal: inferred, and well supported. The depot probably moved about 300 ft south between 1895 and about 1915, but that is within the two placings' errors, so likely and not certain.",
      "The position rests on timetable miles measured along an OpenStreetMap trace, and on printed altitudes. No map or plat naming Cameron has been seen. Western Mining History's map link (38.7467, -105.0991) is about 1.9 miles east; it gives no source. A plat, a mine map of about 1903, or the USGS sheet south of 38 45 N (not held) would settle it.",
-     "How the two railways were joined: a crossing, a junction switch, or both; where the Short Line's Victor branch left; whether the two crests on the loop were two tracks. The ground does not show it. The 1903 book says the Short Line's Victor branch turned left at Cameron and ran through Pinnacle Park, so the branch and the park were on the south side, where the mine now is. Members of the public commenting on the Society's posts say the Short Line crossed the Midland Terminal on the level at the west edge of the town, had a wye at its east edge, and by 1904 had a second track running south-east beside the Midland Terminal through Pinnacle Park. These are unsourced claims: leads to test, not evidence.",
-     "Which railway built the lower bench and the bench west of the loop. They are given to the Short Line on OpenStreetMap's tagging and a library caption.",
-     "The town's streets, Pinnacle Park and the Short Line power house named in the caption of DPL X-609: none located. The depot of 1895 is placed (structure record); any later station building is not. The park is 'south of town' (web history) and astride the parallel tracks (library caption). Ground south and west of the loop is under the mine. A plat of 7 April 1900 (seen 29 Nov 2026 as a small copy in a Victor Heritage Society post, courtesy of Steve Plutt) draws the streets and puts Pinnacle Park at the town's south-east corner, astride the Midland Terminal; so the park was on the south-east, not only 'south'. It also draws a small square on the outer, west side of the loop, which may be a station: a guess until the plat is read at full size. A full-size copy, from the Society or from Teller County's records, would let the streets, the park and perhaps the station be laid on the lidar and tested against the depot of 1895 placed from Poley's photograph.",
-     "The bear pits: where they stood, and where the rebuilt ones are. Photographs of 1 August 2010 (Steven Veatch, shown by the Victor Heritage Society; not held) show a mortared rubble-stone wall with arched den mouths among young spruce, with the mine's tailings heaps and a conveyor close behind, so the dens stood in the open in 2010. An interpretive sign says two of them were since taken down and rebuilt elsewhere, beside a mine headframe, with money from the City of Cripple Creek. A member of the public says the original sites are now buried under tailings: unverified. Neither the original site nor the rebuilt caves' place is known to the atlas; the plat puts the park at the town's south-east corner, which is where to look. A 1954 headline already in this record said only the bear pits remained.",
-     "Dates, all secondary and unread at source: townsite bought and laid out 1899; park built 1900 by the Woods Investment Company (PPLD caption) or owned with the townsite by the Cameron Mines, Land and Tunnel Co. (DPL index card citing the Denver Times, 24 June 1900); Short Line track 'soon to be completed to Cameron' on 3 March 1901 and formally opened 27 March 1901 (DPL index cards). The web history's 'In 1892 a railroad depot was established here' is earlier than the railway and is not used. The Society adds, also secondary: bids asked on 30 July 1899 by the architect M. Lockwood McBird for a rustic bridge at Pinnacle Park (the park's entrance, over the railway); the park leased out by the 1902 season; a Miners' Union picnic there on 1 August 1904.",
-     "Post office: Cameron 10 April 1901 to 31 August 1909 (Wikipedia's list). The same list closes a Teller County office called Touraine on the day Cameron's opened (16 November 1889 to 10 April 1901; the 1889 looks wrong), which suggests a renaming or a move, but that is a guess: where Touraine was is not known. The Victor Heritage Society (secondary, crediting Linda Irene Tingvik's collection) gives a different account: the office, 'previously named Touraine', opened as Cameron on 6 December 1899, and an advertisement of July 1899 for Cameron names the Touraine post office. The two dates are not reconciled; the 1899 advertisement at least shows Touraine was the townsite's office before the name Cameron took hold.",
-     "When Cameron's sidings and station went. The timetables print Cameron as a coupon and telegraph station in 1920 and still list it in March 1948.",
-     "Printed altitudes do not agree with each other or the ground: 10,040 ft (Short Line 1909), 10,080 ft (Midland Terminal 1920); the loop is 10,027 to 10,046 ft on the lidar. For Grassy the Short Line's mileage and altitude disagree by about 1,500 ft along the line.",
-     "Photographs: the Denver Public Library catalogue was searched by hand in a browser on 24 Nov 2026 with about 17 keyword combinations (Cameron with Teller, Colo, Cripple Creek, depot, Junction, Short Line, Midland Terminal, Perry, CRRM; Pinnacle Park; Grassy; Gassy), reading the first page of results each time, and the Pikes Peak Library District's with 7. 'Cameron Colo' returns 729 hits, mostly people named Cameron and Cameron's Cone, so the search is not exhaustive. No Colorado Railroad Museum item was found. The seven library copies were fetched and looked at on 24 Nov 2026 and are shown; one, Poley's view of the stage at Grassy (P-252), was matched to the ground on 29 Nov 2026 by its skyline; the others have not been. Also searched that day: Wikimedia Commons and the Library of Congress (no photograph of Cameron, Grassy or Pinnacle Park; one Library of Congress search failed). The 1901 Trans-Mississippi Commercial Congress programme on cripplecreekrailroads.com, said to have pictures of the park, could not be reached. The Cripple Creek District Museum holds views of the park (linked, not shown).",
-     "Not read: S. E. Poet, 'Story of Cameron, Colo.', Colorado Magazine 9 (September 1932), pp. 194-5; the Golden Crescent (Cameron's newspaper) of 8 December 1900; the Denver Times and Gazette articles the library indexes cite; the Victor Heritage Society's 2025 talk on Gillett and Cameron (held in video/, notes taken only for Gillett). The Society posted page images of Poet's article in November 2026 (it gives January 1932 as the date of writing); they were too small to read on screen and it remains unread.",
-     "Rights: one catalogued photograph is of 1949 (Otto Perry) and is marked as a library copy that may be shown. That rests on the permission the owner reported, whose terms have not been seen; confirm it covers photographs still in copyright before it is fetched and shown."
+     "How the two railways were joined: a crossing, a junction switch, or both; where the Short Line's Victor branch left; whether the two crests on the loop were two tracks. The ground does not show it. The 1903 book says the Short Line's Victor branch turned left at Cameron and ran through Pinnacle Park, so the branch and the park were on the south side, where the mine now is. Members of the public commenting on the Society's posts say the Short Line crossed the Midland Terminal on the level at the west edge of the town, had a wye at its east edge, and by 1904 had a second track running south-east beside the Midland Terminal through Pinnacle Park. These are unsourced claims: leads to test, not evidence. Added on 3 Dec 2026 from the townsite plat of 1900 at full size: the plat draws a plain crossing at the north end of block R, with no switch or connecting track; the railway's own map of about 1915 to 1920 letters the crossing 184 ft further west and a separate connection. Not reconciled. The plat draws the Short Line running in from the east beside and south of the Midland Terminal, across it, round a curve west of the town and south through a large horseshoe. Added on 3 Dec 2026 from the railway's own map of about 1915 to 1920 (valuation sheet 8), read at full size: it draws a crossing on the level at station 89+85, 160 to 190 ft west of where the two older maps have it, and two connecting tracks the older maps lack: one from the station siding at 80+00 toward the Short Line's Victor branch, one from the inside of the loop at 84+94 to the Short Line's line. Each is a record of its own. So: a crossing from the first, and connections laid after 1903. Where exactly the crossing was is still not settled. The Short Line's own valuation map of about 1919, which is not held, would settle it. Added on 3 Dec 2026 from sources of the time: Engineering News of 1 May 1902 (read by the editor) has Cameron Junction 39.5 miles from Colorado Springs, and says each of the Short Line's electric branches, to Cripple Creek and to Victor, left the main line at Cameron. A yard master was appointed there in February 1903. A book of about 1903 says the Short Line planned to put its shops at Cameron; no proof was found that it did. Gannett's gazetteer of 1906 lists a Short Line station called Pinnacle Park, which the atlas had not known of. No written source found describes the crossing.",
+     "Which railway built the lower bench and the bench west of the loop. They are given to the Short Line on OpenStreetMap's tagging and a library caption. Added on 3 Dec 2026 from the townsite plat of 1900 at full size: the plat draws the Short Line along both, within 35 ft: they were the Short Line's (inferred).",
+     "The town's streets, Pinnacle Park and the Short Line power house named in the caption of DPL X-609: none located. The depot of 1895 is placed (structure record); any later station building is not. The park is 'south of town' (web history) and astride the parallel tracks (library caption). Ground south and west of the loop is under the mine. A plat of 7 April 1900 (seen 29 Nov 2026 as a small copy in a Victor Heritage Society post, courtesy of Steve Plutt) draws the streets and puts Pinnacle Park at the town's south-east corner, astride the Midland Terminal; so the park was on the south-east, not only 'south'. It also draws a small square on the outer, west side of the loop, which may be a station: a guess until the plat is read at full size. A full-size copy, from the Society or from Teller County's records, would let the streets, the park and perhaps the station be laid on the lidar and tested against the depot of 1895 placed from Poley's photograph. Added 3 Dec 2026: the program of the Trans-Mississippi Commercial Congress of July 1901, read only in a transcription on Linda Irene Tingvik's website, describes the park while it was open. It lay 'just without the corporate limits' of Cameron, 30 acres inside a high wire fence. The Midland Terminal, the Short Line and the electric road's Victor, Goldfield and Cameron branch 'all run through the park', dividing it into an East and a West Park, joined by 'a magnificent rustic bridge of three spans, fifty feet in height'. A dancing pavilion of 85 by 100 ft, a cafe of 40 by 60 ft and a buffet between them; the carousel's pavilion in the south-east corner; and 'on the south side of the Park, reached by the rustic bridge', the band stand, an athletic platform, and the cages, the bear pit and the deer paddock. So the bear pit stood across the tracks from the pavilion. A newspaper item of 13 October 1904, read on the page, puts a corner of the park near the south end of the townsite, by the Flying Cloud claim. None of this is yet laid on the ground: three railways side by side through the park fits the stretch south-east of the town where the two steam lines run on parallel benches, but that is only where to look. A bridge of three spans 50 ft high over the tracks is a structure the atlas should find. A view on a slide labelled 'Cameron' by its maker, with a large hip-roofed building in the foreground, was tried against the lidar on 3 Dec 2026 and could not be placed: the skyline fits from standpoints miles apart, and whether the town in it is Cameron or Gillett is not settled. So it does not yet locate any building of the park. Added later on 3 Dec 2026: the park is now placed, roughly. Its outline is from the company's plat of 1900 in Hills's manual (a thumbnail; 200 ft), at the south-east corner of the tract, south of Acacia Avenue; its footbridge is the heavy bar the 1903 map draws across the tracks by Acacia Avenue (120 ft). Both are records of their own. The buildings are not placed. Everything is under the mine's dumps. A full-size scan of the plat, which is on the Internet Archive, is the one thing that would tighten it. Added on 3 Dec 2026 from the townsite plat of 1900 at full size: the streets are now placed: First to Ninth Streets, seven avenues and 34 lettered blocks, each a record of its own, good to 30 ft in the main town and 65 ft in the south-west. The plat draws no buildings and no lots. Both depots the atlas knows of fall in the line of Fifth Street, beside the loop's west leg, by blocks S and T. The park's outline is corrected and is 215 ft north of where it was first entered. The USGS map of 1903 draws Cameron's streets 275 ft too far south, though its railways are right: anything taken from that map's streets here must be moved. Added on 3 Dec 2026 from sources of the time: the 'power house' of that caption is very likely the steam plant and converter station Engineering News of 1 May 1902 puts at Cameron: power came 8 3/4 miles from a water-power plant and 'is supplemented by a steam plant at Cameron' (read by the editor). Where it stood is still not known. The park had a pavilion for music and dancing in 1902 and a large speakers' stage in August 1903.",
+     "The bear pits: where they stood, and where the rebuilt ones are. Photographs of 1 August 2010 (Steven Veatch, shown by the Victor Heritage Society; held since 1 Dec 2026 as a private study copy on a slide the owner supplied, not shown) show a mortared rubble-stone wall with arched den mouths among young spruce, with the mine's tailings heaps and a conveyor close behind, so the dens stood in the open in 2010. An interpretive sign says two of them were since taken down and rebuilt elsewhere, beside a mine headframe, with money from the City of Cripple Creek. A member of the public says the original sites are now buried under tailings: unverified. Neither the original site nor the rebuilt caves' place is known to the atlas; the plat puts the park at the town's south-east corner, which is where to look. A 1954 headline already in this record said only the bear pits remained. Seen by the atlas's editor on the slides on 1 Dec 2026: in 2010 a dry-laid or lightly mortared stone wall with two brick-arched den mouths, the mine's stockpiles and a conveyor close behind; and the two rebuilt caves, a new stone wall with two arched openings, standing below a steel headframe with a timber ore-bin trestle, beside two signs. Which headframe that is, the slide does not say. Added 3 Dec 2026: a later writer (J. MacKell Collins, 2014) says the dens were taken down and rebuilt at the Cripple Creek District Museum, which has a headframe on its grounds; so the rebuilt caves on the slide are probably there. Not confirmed. She dates the move to 2009, but Steven Veatch photographed the dens in place on 1 August 2010 and wrote that a move was only being talked of, so it was later than that. Where the dens stood in 2010 is still known only as 'at the edge' of the working mine. Looked for on the 1 m lidar on 3 Dec 2026: no straight low wall 60 to 100 ft long shows at the park's corner, which is now under terraced dumps; so the wall has probably gone or been buried since 2010. Added later on 3 Dec 2026: by the program of 1901 and the park's placing, the bear pit stood on the south-west side of the tracks, ground now under 200 to 300 ft of dump; so the dens photographed in 2010 have been buried since. Added on 3 Dec 2026 from the ground survey: the bear pit's guessed place is under about 224 ft of dump (the lidar less the ground of 1950, good to 30 ft); on the town side of the park it would still be under about 115 ft.",
+     "Dates, all secondary and unread at source: townsite bought and laid out 1899; park built 1900 by the Woods Investment Company (PPLD caption) or owned with the townsite by the Cameron Mines, Land and Tunnel Co. (DPL index card citing the Denver Times, 24 June 1900); Short Line track 'soon to be completed to Cameron' on 3 March 1901 and formally opened 27 March 1901 (DPL index cards). The web history's 'In 1892 a railroad depot was established here' is earlier than the railway and is not used. The Society adds, also secondary: bids asked on 30 July 1899 by the architect M. Lockwood McBird for a rustic bridge at Pinnacle Park (the park's entrance, over the railway); the park leased out by the 1902 season; a Miners' Union picnic there on 1 August 1904. A slide supplied by the owner on 1 Dec 2026 reproduces a newspaper notice, which it gives as the Victor Record of 25 May 1902: 'Opening Pinnacle Park Sunday, June 1', the 'formal opening of the pleasure resort', with a balloon ascension and parachute drop, a dancing pavilion, admission 25 cents, 'Wigginton & Coyle, Managers'. That fits the park being leased out by the 1902 season. Second-hand until the paper is read. The sign beside the rebuilt bear caves calls the park 30 acres, with a rustic bridge at its entrance, a bandstand, a cafe, pens of wild animals, shooting galleries and a carousel, reached by both railways: a modern sign, not a source of the time. Added 3 Dec 2026: read on the page by a research helper: the Labor Day exercises of 1901 'were conducted' at Pinnacle Park, Cameron, the railways bringing every car they had (Gilpin Observer, 5 September 1901), so the park was in use nine months before the 'formal opening' of 1 June 1902; union meetings there in August 1903; a picnic about 1 August 1904. The program of July 1901 (a transcription) names the owner as the Cameron M. L. & T. Co., with C. L. Arzeno, Mayor of Cameron, its general manager. The Victor Record notices of May and June 1902 could not be reached and stay second-hand. When the park closed was not found. Added on 3 Dec 2026 from sources of the time: several are now read at the source and are in the chronology in this list. The company is older than the townsite: incorporated 3 September 1897, with the Grassy tract bought early in 1899. The renaming on 25 July 1899 is still from a transcription only. Labor Day at the park in 1901 was held 'as usual', which implies it was in use in 1900. The park was leased to Scarboro Bros. & Murphy and opened on 11 May 1902 (The Billboard), which does not agree with a second-hand account naming Wigginton & Coyle and 1 June; it had a manager named Phillips in 1906, is last listed in February 1907, and was abandoned as a resort by April 1910. Who built the park and what it cost were not found.",
+     "Post office: Cameron 10 April 1901 to 31 August 1909 (Wikipedia's list). The same list closes a Teller County office called Touraine on the day Cameron's opened (16 November 1889 to 10 April 1901; the 1889 looks wrong), which suggests a renaming or a move, but that is a guess: where Touraine was is not known. The Victor Heritage Society (secondary, crediting Linda Irene Tingvik's collection) gives a different account: the office, 'previously named Touraine', opened as Cameron on 6 December 1899, and an advertisement of July 1899 for Cameron names the Touraine post office. The two dates are not reconciled; the 1899 advertisement at least shows Touraine was the townsite's office before the name Cameron took hold. Added on 3 Dec 2026 from sources of the time: in 1900 a company in Hills's manual gives its address as 'Cameron, Touraine P.O.', which supports Touraine as Cameron's post office before April 1901. The office's dates themselves are still from Wikipedia's list.",
+     "When Cameron's sidings and station went. The timetables print Cameron as a coupon and telegraph station in 1920 and still list it in March 1948. Added on 3 Dec 2026 from the railway's own map of about 1915 to 1920 (valuation sheet 8), read at full size: the sheet draws a station siding lettered 940 ft and 'CAMERON DEPOT' (about 48 by 20 ft) outside the loop's west leg; no water tank, section house, platform or wye. The valuer pencilled 'Town all Moved Out' inside the loop and 'old townsite of Cameron Vacated and [a word unread] to Acreage': the town had gone by about 1915 to 1920, though the depot and siding were still there.",
+     "Printed altitudes do not agree with each other or the ground: 10,040 ft (Short Line 1909), 10,080 ft (Midland Terminal 1920); the loop is 10,027 to 10,046 ft on the lidar. For Grassy the Short Line's mileage and altitude disagree by about 1,500 ft along the line. Added on 3 Dec 2026 from sources of the time: two more figures: 9,993 ft (Engineering News, 1902, read by the editor) and 10,058 ft (Gannett's gazetteer, 1906).",
+     "Photographs: the Denver Public Library catalogue was searched by hand in a browser on 24 Nov 2026 with about 17 keyword combinations (Cameron with Teller, Colo, Cripple Creek, depot, Junction, Short Line, Midland Terminal, Perry, CRRM; Pinnacle Park; Grassy; Gassy), reading the first page of results each time, and the Pikes Peak Library District's with 7. 'Cameron Colo' returns 729 hits, mostly people named Cameron and Cameron's Cone, so the search is not exhaustive. No Colorado Railroad Museum item was found. The seven library copies were fetched and looked at on 24 Nov 2026 and are shown; one, Poley's view of the stage at Grassy (P-252), was matched to the ground on 29 Nov 2026 by its skyline; the others have not been. Also searched that day: Wikimedia Commons and the Library of Congress (no photograph of Cameron, Grassy or Pinnacle Park; one Library of Congress search failed). The 1901 Trans-Mississippi Commercial Congress programme on cripplecreekrailroads.com, said to have pictures of the park, could not be reached. The Cripple Creek District Museum holds views of the park (linked, not shown). Added 3 Dec 2026: the view of a train on the loop dated 8 January 1949, seen on a slide, is Richard H. Kindig's: Oklahoma Historical Society, Preston George Collection, 2008.008.5067, 'Midland Terminal (MDLR) 64' (https://gateway.okhistory.org/ark:/67531/metadc2298582/). Its rights terms were not read. It is after 1930 and is not shown. Added on 3 Dec 2026 from the photographs worked against the ground: ten pictures were worked. Perry's view of 1949 now has a camera station. Four could not be fitted (X-7379, X-609, P-671 and the interior P-796), each for a reason given in its own note. No picture shows a siding, and none settles how the two railways were joined. A view labelled 'Cameron' in one of the Victor Heritage Society's slides (second-hand; not shown here) fits a standpoint on the hill near Vista Grande, about 38.7415, -105.1404, looking north-east at Pikes Peak, with its buildings on the plat's blocks T, M, L and K: so that slide does show Cameron (inferred, fair). The Short Line's power house is still not placed.",
+     "Not read: S. E. Poet, 'Story of Cameron, Colo.', Colorado Magazine 9 (September 1932), pp. 194-5; the Golden Crescent (Cameron's newspaper) of 8 December 1900; the Denver Times and Gazette articles the library indexes cite; the Victor Heritage Society's 2025 talk on Gillett and Cameron (held in video/, notes taken only for Gillett). The Society posted page images of Poet's article in November 2026 (it gives January 1932 as the date of writing); they were too small to read on screen and it remains unread. Added on 3 Dec 2026 from sources of the time: tried again on 3 Dec 2026: History Colorado's site did not serve the article to a plain request, and it was left at that. Still unread. Also unread, being lending-only on the Internet Archive: Sprague's Money Mountain and Feitz's book, known only from search snippets.",
+     "Rights: one catalogued photograph is of 1949 (Otto Perry) and is marked as a library copy that may be shown. That rests on the permission the owner reported, whose terms have not been seen; confirm it covers photographs still in copyright before it is fetched and shown.",
+     "Two timber structures beside the loop in 1949: what were they? Kindig's view of 8 January 1949 was fitted to the lidar's skyline and the loop by a research helper on 3 Dec 2026 (standpoint south-west of the loop, on ground now under the mine's dumps; good to about 150 ft). The train is rounding the loop's west end. Just outside the west leg, about 38.7490, -105.1350 and 38.7487, -105.1349, stand two low timber structures on bents, sloping like ramps: 65 to 180 ft from the depot of 1895 and 100 to 230 ft from the depot the railway's own map draws. Their direction from the camera is firm; how far off they stand is not, the old ground being buried. They are not at the level crossing of the two railways and not on any Short Line track of the 1903 map. Loading ramps at the station is the best guess, stock chutes possible. Not drawn: a guess as to what, and 150 ft as to where. Added on 3 Dec 2026 from the railway's own map of about 1915 to 1920 (valuation sheet 8), read at full size: they stood within 15 ft of the main track, about 50 and 175 ft north of the sheet's depot, where the map of 1903 draws two buildings and the sheet draws nothing. Loading ramps built after about 1920 is the best guess, and only a guess.",
+     "What is left on the ground (a survey of the lidar, 3 Dec 2026). About half of the town as platted in 1900 is still open ground; the rest is under the gold mine. Wholly buried: blocks J, U, Z and AA to FF. Mostly: K, Y and X. Partly: T, GG, I, S and V. Open: A to H, L to R, W and HH. Pinnacle Park and its footbridge are wholly buried, under about 85 to 225 ft of waste, as are both railways south-east of the loop and the Short Line's horseshoe west of the town. What can be seen is nearly all railway and mining: the loop's bank, the bench west of it, the lower grade. Of the town itself there is almost nothing: no platted street shows (a measured test, which a narrow rut on a street placed 30 to 65 ft off could have escaped), and the only candidates are a small rectangle and a pair of shallow sunken rectangles by a cut hollow on the flat inside the loop. The USGS sheet from photographs of 1950 draws no building on the town's blocks, four at the Cameron Mine and a dashed track on the abandoned railway grade. Not done: no aerial picture later than 1953 was looked at, so the bear dens photographed in 2010 have not been found on any image; depths were taken at nine points only. A visit would start at the top of the loop, then the flat inside it, keeping off the mine's ground.",
+     "Chronology from sources of the time (read 3 Dec 2026; newspaper items are from machine-read text unless said). 1895: Grassy is the Midland Terminal's railhead and the stage point for Cripple Creek (a mail wagon robbed in April, an excursion met by carriages in July); on 20 August the line reaches Anaconda and the stages leave Grassy. 3 September 1897: the Cameron Mines, Land and Tunnel Company incorporated (Hills's manual of 1900, p. 103, read by the editor). Early 1899: the Woods interests buy 'the 160 acres known as Grassy' from Bennett & Myers of Denver, for about $100,000 by a machine-read newspaper figure, and put it into the company; by January 1900 the townsite 'has been laid out'. 1900: the company owns 184 acres in section 17 and Pinnacle Park, and has built the graded streets, sidewalks, houses and stores itself (Hills, read by the editor). 2 April 1901: a town election makes C. L. Arzeno, the company's vice-president, mayor by 81 votes to 27, with five trustees. April 1901: the Short Line opens to Cripple Creek; November 1901: its branch to Victor, 5.1 miles (Engineering News, read by the editor). 1901 and 1902: a voting precinct, police, a school, power from the Pike's Peak Power Co. February 1903: a yard master appointed at Cameron for the Short Line. 17 September 1905: the Gold Coin block, 'the best building in the town', burns. 1908: the papers write of the 'old Cameron townsite'. 29 October 1909: a Midland Terminal engine turns over at Cameron and its engineer, John H. Duane, is killed. 15 April 1910: Pinnacle Park 'abandoned in so far as an amusement resort is concerned'. 1911: mine shafts on the townsite. Not found: the town's population (108 votes in 1901 is the only figure), its date of incorporation, any account of a depot building."
     ],
     "local": {
      "tier": 2,
@@ -459,7 +475,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -472,7 +488,7 @@
      "The McClure photograph (MCC-83) shows the south portal: its camera, solved again on 1 Dec 2026 against the corrected trestle and the lidar skyline, fits there to 8.6 px and is good to about 40 ft, and only that portal has a hollow for the trestle. The north portal was not put through the solver, because the ground there has no hollow at all.",
      "The tunnel numbering: sources disagree on which tunnels survive and how they are numbered. No. 4 here rests on the length alone.",
      "Dates of the line (opened April 1901, abandoned about 1920 to 1922) are from secondary sources and need a primary one.",
-     "The portals read off the lidar are about 440 ft apart, against 521 ft in the library caption and about 530 ft on the map trace; the approach cuts may hide the true portals.",
+     "The portals read off the lidar are about 440 ft apart, against 521 ft in the library caption and about 530 ft on the map trace; the approach cuts may hide the true portals. Added 3 Dec 2026: the south portal has been moved 31 ft south to the rock face measured on the lidar, which makes the two portal points about 457 ft apart. That is still 64 ft short of the 521 ft in the library's caption; the north portal has not been measured the same way and may account for some of it. Added later on 3 Dec 2026: the north portal has now been measured the same way and moved 36 ft north to its rock face. The two faces are 495 ft apart, 26 ft short of the caption's 521 ft, which timber portal sets or faces since cut back could explain.",
      "The trestle was re-measured on the lidar on 1 Dec 2026, along the railway's own line: about 330 ft long (280 to 370 ft) and about 71 ft high, its ends inferred. The earlier figure of about 500 ft, carried down from a photograph, is withdrawn. The trestle footings on the ground, or the railway's valuation sheet, would fix the length.",
      "The portal was taken as 16 ft wide and 22 ft from rail to crown in the camera fit of 1 Dec 2026 (19 ft in the earlier one). That is an assumption, not a measurement; the bore still exists and could be measured.",
      "The trestle's north end wants a look on the ground (the photograph puts it 3 to 30 ft nearer the portal than the lidar reading), and the railway's valuation sheet for this mile would give the bridge's lettered length."
@@ -586,7 +602,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -634,7 +650,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -683,7 +699,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -731,7 +747,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -779,7 +795,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -828,7 +844,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -877,7 +893,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -927,7 +943,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -976,7 +992,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1026,7 +1042,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1076,7 +1092,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1126,7 +1142,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1178,7 +1194,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1230,7 +1246,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1275,7 +1291,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "town",
     "on_lines": [
      {
@@ -1307,7 +1323,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "other",
     "on_lines": [
      {
@@ -1339,7 +1355,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "other",
     "on_lines": [
      {
@@ -1371,7 +1387,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "town",
     "on_lines": [
      {
@@ -1407,7 +1423,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "other",
     "on_lines": [
      {
@@ -1439,7 +1455,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "stop",
     "on_lines": [
      {
@@ -1471,7 +1487,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "stop",
     "on_lines": [
      {
@@ -1508,7 +1524,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "stop",
     "on_lines": [
      {
@@ -1541,7 +1557,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "town",
     "on_lines": [
      {
@@ -1577,7 +1593,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1623,7 +1639,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1670,7 +1686,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "kind": "tunnel",
     "on_lines": [
      {
@@ -1709,18 +1725,19 @@
     "name": "Skaguay power plant (Pikes Peak Power Company), site",
     "grade": "inferred",
     "error_ft": 60,
-    "basis": "The 1951 USGS map draws a group of five buildings here on Beaver Creek, at about 7,800 ft, at the foot of a double-dashed line running straight down the slope from the north-west; it does not name them. On the 1 m lidar a level pad lies at this point (7,748 ft) at the foot of a dead-straight line cut up the slope for at least 1,400 ft. No other group of buildings was seen drawn in the canyon between here and the dam, 3.7 miles upstream in a straight line. That this is the Skaguay plant is inferred from those and from the accounts, which put the plant on Beaver Creek below Skaguay Reservoir, reached by a cable incline. Position from the lidar pad; the map's buildings, placed by the sheet's corner marks, fall within about 130 ft of it. The engineering press of the time bears the position out. Hardesty, 1903: the power house is 'on the west side of the creek, and 60 or 80 ft. above it', at the foot of an inclined railway rising 1,165 ft in 3,100 ft; measured on the lidar the incline from this pad rises 1,168 ft in about 3,130 ft. The same sources give the building as 38 by 98 ft, four 400-kilowatt generators on paired Pelton wheels, and an effective head of 1,160 ft; the dam's spillway less this pad is 1,165 ft on the lidar. The company was formed in 1899 and, by Hardesty, gave power from 1901; that it ran until the flood of June 1965 is from later accounts.",
+    "basis": "The 1951 USGS map draws a group of five buildings here on Beaver Creek, at about 7,800 ft, at the foot of a double-dashed line running straight down the slope from the north-west; it does not name them. On the 1 m lidar a level pad lies at this point (7,748 ft) at the foot of a dead-straight line cut up the slope for at least 1,400 ft. No other group of buildings was seen drawn in the canyon between here and the dam, 3.7 miles upstream in a straight line. That this is the Skaguay plant is inferred from those and from the accounts, which put the plant on Beaver Creek below Skaguay Reservoir, reached by a cable incline. Position from the lidar pad; the map's buildings, placed by the sheet's corner marks, fall within about 130 ft of it. The engineering press of the time bears the position out. Hardesty, 1903: the power house is 'on the west side of the creek, and 60 or 80 ft. above it', at the foot of an inclined railway rising 1,165 ft in 3,100 ft; measured on the lidar the incline from this pad rises 1,168 ft in about 3,130 ft. The same sources give the building as 38 by 98 ft, four 400-kilowatt generators on paired Pelton wheels, and an effective head of 1,160 ft; the dam's spillway less this pad is 1,165 ft on the lidar. The company was formed in 1899 and, by Hardesty, gave power from 1901; that it ran until the flood of June 1965 is from later accounts. Note of 1 Dec 2026 (late): second-hand, from slides supplied by the atlas's owner and not yet read at the source. One slide gives the plant's life as 14 May 1901 to 17 June 1965. Another reproduces an advertisement of the Pike's Peak Power Company, said to be from the Woods Investment Company's booklet 'Goldfields of Cripple Creek' for the Pan-American Exposition of 1901: work started August 1899, completed and in operation May 1901; 3,500 horsepower delivered from Station 'A'; a reservoir seven miles from Victor of 147 acres behind a steel-faced granite dam 82 ft high; a thirty-inch pipe of wood and steel five miles long with a drop of 1,165 ft; light furnished to Victor, Goldfield, Altman, Cameron and Gillett; the station worked by five men. The 1,165 ft agrees with the rise measured here. A later view on a third slide shows at least five buildings beside the plant, two of them two-storey houses, which agrees with the five the map of 1951 draws; they are not recorded one by one. Note of 3 Dec 2026: the advertisement is from the Woods Investment Company's booklet 'Gold Fields of Cripple Creek' of 1901, a scan of which is on Linda Irene Tingvik's website (the booklet has no page numbers); the slide's text has not been checked against it. Its figures for the dam, 82 ft high and 147 acres, are a promoter's and are larger than those of the company's own engineer, R. M. Jones, in 1902, who gives 70 ft from bedrock to the spillway and 130 acres. Note of 3 Dec 2026: the engineer's article of 1902 (R. M. Jones, Engineering Record, 19 July 1902, read in the Internet Archive's machine text) shows that the 1,163 to 1,165 ft of the accounts is the plant's head of water, not the inclined railway's rise, which was about 1,095 ft from the plant to the tunnel's south end; the agreement noted above came from drawing the railway up to the terrace 70 ft higher. The railway carried a bridge 70 ft high and an inclined tunnel 335 ft long, not yet found on the ground.",
     "sources": [
      "source:usgs-big-bull-mountain-1951",
      "source:lidar-3dep",
      "source:skaguay-secondary",
      "source:hardesty-1903",
      "source:jones-1902",
-     "source:electrical-review-1907"
+     "source:electrical-review-1907",
+     "source:owner-slides-2026-12-01"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25",
+    "updated": "2026-12-03",
     "kind": "water works",
     "on_lines": [],
     "summary": "The hydro-electric plant of the Pikes Peak Power Company on West Beaver Creek: four 400-kilowatt sets under 1,160 ft of head, at work from 1901, reached by an inclined railway. Described in the engineering press of 1902-1907; the site is fixed by a 1951 map, the lidar and those descriptions. Not worked up.",
@@ -1876,7 +1893,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "valid_from": 1894,
     "on_lines": [
      {
@@ -2454,7 +2471,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -2630,7 +2647,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3549,7 +3566,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3656,7 +3673,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "on_lines": [
      {
       "line": "line:cs-and-cc-district",
@@ -3930,7 +3947,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "on_lines": [],
     "summary": "Where an abandoned road bench coming up the valley from the east runs into the foot of the railway's embankment at the Summit loop and stops, 55 to 60 ft below the track.",
     "valid_from": 1892
@@ -5704,37 +5721,39 @@
     "grade": "inferred",
     "error_ft": 30,
     "kind": "trestle",
-    "basis": "Wilkins's book of 1976, a later account, says the Narrows began about milepost 19.5 and ran nearly three quarters of a mile, the track crossing the creek on low curving trestles (pp. 34-35, read on the page by the helper). On the 1 m lidar the line crosses the creek four times between miles 19.47 and 20.19 by the stationing of the 1894 survey, which fits the book within 0.05 mile. This crossing is at mile 19.72: an opening 52 ft long and 18 ft deep. That a trestle stood at each crossing is inferred: the line has to cross the creek here, but no photograph or list has been matched to this one, and the creek lines used to find the crossings are coarse, so a crossing may have been missed. The ends are those of the opening, good to about 30 ft. The railway numbered its bridges by mile and letter (the book has 11A and 19D); which number this one bore is not known. The book was read and the line measured by a helper; the atlas's editor looked at the pictures of the crossing and did not read the book.",
+    "basis": "Wilkins's book of 1976, a later account, says the Narrows began about milepost 19.5 and ran nearly three quarters of a mile, the track crossing the creek on low curving trestles (pp. 34-35, read on the page by the helper). On the 1 m lidar the line crosses the creek four times between miles 19.47 and 20.19 by the stationing of the 1894 survey, which fits the book within 0.05 mile. This crossing is at mile 19.72: an opening 52 ft long and 18 ft deep. That a trestle stood at each crossing is inferred: the line has to cross the creek here, but no photograph or list has been matched to this one, and the creek lines used to find the crossings are coarse, so a crossing may have been missed. The ends are those of the opening, good to about 30 ft. The railway numbered its bridges by mile and letter (the book has 11A and 19D); which number this one bore is not known. The book was read and the line measured by a helper; the atlas's editor looked at the pictures of the crossing and did not read the book. Note of 3 Dec 2026: L. C. McClure's photograph 461 (Denver Public Library MCC-461, looked at by the atlas's editor) shows this trestle. A research helper fitted its camera to the lidar: on the track 170 to 185 ft north of the second crossing, looking north-north-west, where the skyline and the track fit better than at any other crossing of the line that has a gap today; from there the two ends of this crossing fall on the photographed deck. So the tie is inferred, and fairly sure. The picture shows 8 or 9 framed timber bents on the curve where the line turns from north to west, standing 10 to 11 ft above the boulders, the creek bed being 18 to 19 ft below the grade on the lidar. The trestle was about 75 ft long, a little more than the gap in the grade today (62 ft); its east end is hidden by a boulder in the picture, so it may have been a bent or two longer.",
     "sources": [
      "source:lidar-3dep",
      "source:wilkins-fcc-1976",
-     "source:fcc-survey-1894"
+     "source:fcc-survey-1894",
+     "source:fcc-phantom-canyon-photographs-2026-12-01"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-28",
+    "updated": "2026-12-03",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
       "milepost": null
      }
     ],
-    "summary": "One of four places where the line crossed Eightmile Creek in the Narrows of Phantom Canyon, on what a book of 1976 calls low curving trestles. The opening in the grade here is 52 ft long and 18 ft deep.",
+    "summary": "One of four places where the line crossed Eightmile Creek in the Narrows of Phantom Canyon. McClure's photograph 461 shows the trestle here: 8 or 9 timber bents on a curve, about 75 ft long and 15 to 19 ft high. A road bridge crosses the gap now.",
     "valid_from": 1894,
     "valid_to": 1912,
     "local": {
-     "length_ft": 52,
+     "length_ft": 75,
      "height_ft": 18,
      "ends": [
       [
-       -105.103819,
-       38.583352
+       -105.104057,
+       38.583396
       ],
       [
-       -105.103999,
-       38.58338
+       -105.103792,
+       38.583351
       ]
-     ]
+     ],
+     "opening_ft": 62
     }
    }
   },
@@ -6298,7 +6317,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "on_lines": [
      {
       "line": "line:colorado-midland",
@@ -7527,7 +7546,7 @@
     "grade": "inferred",
     "error_ft": 100,
     "kind": "siding",
-    "basis": "The Midland Terminal's own valuation right-of-way and track map (Interstate Commerce Commission, about 1915 to 1920; sheet 2) draws a siding lettered 651 ft at Murphy, on the inside of the curve (an earlier helper's reading; seen only small by the second). The lidar shows one track's width of level ground at each end, on the valley floor beside the highway: the second track cannot be made out. Put on the ground by chaining the sheet's stations along its fitted centreline, which is an inference; good to about 100 ft. The years are the sheet's, about 1915 to 1920, not the years it was laid or lifted.",
+    "basis": "The Midland Terminal's own valuation right-of-way and track map (Interstate Commerce Commission, about 1915 to 1920; sheet 2) draws a siding lettered 651 ft at Murphy, on the inside of the curve (an earlier helper's reading; seen only small by the second). The lidar shows one track's width of level ground at each end, on the valley floor beside the highway: the second track cannot be made out. Put on the ground by chaining the sheet's stations along its fitted centreline, which is an inference; good to about 100 ft. The years are the sheet's, about 1915 to 1920, not the years it was laid or lifted. Note of 1 Dec 2026 (late): an earlier look at the lidar here, on 24 Nov 2026, found one widened flat about 330 ft long and 40 to 65 ft across at Murphy's printed mileage, and no sign of a second track. So the siding rests on the sheet's lettering alone, read second-hand; the ground neither bears it out nor rules it out. It is the least sure of the Midland Terminal's sidings pinned from the sheets.",
     "sources": [
      "source:mt-valuation-sheets-2-8",
      "source:lidar-3dep"
@@ -7938,24 +7957,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.116342,
-     38.655026
+     -105.116374,
+     38.655165
     ]
    },
    "properties": {
     "id": "place:fcc-loop-bridge-a",
     "name": "Lower creek bridge at the Loop (Florence and Cripple Creek)",
     "grade": "inferred",
-    "error_ft": 60,
+    "error_ft": 40,
     "kind": "bridge",
-    "basis": "A short timber bridge on a single framed bent with raking struts, where the lowest level of the Loop crossed the creek: seen in the foreground of L. C. McClure's photograph lettered 'The Loop' (Denver Public Library MCC-430) and, from above, in his MCC-446. Placed by a research helper's fit of the photograph's camera to the lidar on 1 Dec 2026: the best of 770 standpoints tried, the skyline within 4 px and fifteen points of track within 17 px (the atlas's editor looked at the overlay). The railway's loop, carried from the picture onto the ground, lies on a faint grade 100 to 300 ft north and west of the road's hairpin, so this bridge is not on the atlas's drawn line, which follows the road and has not yet been moved. Good to about 60 ft. The length and height are judged by eye from the picture and are no better than a third either way. On the lidar the old grade dips 2 to 4 ft here; nothing stands. The years are the line's, not this bridge's.",
+    "basis": "A short timber bridge on a single framed bent with raking struts, where the lowest level of the Loop crossed the creek: seen in the foreground of L. C. McClure's photograph lettered 'The Loop' (Denver Public Library MCC-430) and, from above, in his MCC-446. Placed by a research helper's fit of the photograph's camera to the lidar on 1 Dec 2026: the best of 770 standpoints tried, the skyline within 4 px and fifteen points of track within 17 px (the atlas's editor looked at the overlay). The railway's loop, carried from the picture onto the ground, lies on a faint grade 100 to 300 ft north and west of the road's hairpin, so this bridge was not on the atlas's drawn line until that line was put round the railway's loop on 3 Dec 2026. Good to about 60 ft. The length and height are judged by eye from the picture and are no better than a third either way. On the lidar the old grade dips 2 to 4 ft here; nothing stands. The years are the line's, not this bridge's. Note of 3 Dec 2026: the railway's loop has now been traced on the lidar. The grade is broken here by a gap 155 ft long and up to 15 ft deep; the bridge in the photograph was only about 30 ft, so most of the gap is fill the creek has cut away since. The pin is moved 51 ft onto the loop's line, at the middle of the gap's deepest part. Where the bridge stood within the gap is not certain, since the creek may have shifted its bed: good to about 40 ft.",
     "sources": [
      "source:fcc-phantom-canyon-photographs-2026-12-01",
      "source:lidar-3dep"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
@@ -7968,16 +7987,17 @@
     "local": {
      "ends": [
       [
-       -105.116294,
-       38.655042
+       -105.116414,
+       38.655133
       ],
       [
-       -105.116391,
-       38.65501
+       -105.116331,
+       38.655196
       ]
      ],
      "length_ft": 30,
-     "height_ft": 11
+     "height_ft": 12,
+     "opening_ft": 155
     }
    }
   },
@@ -7986,24 +8006,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.115444,
-     38.65409
+     -105.115472,
+     38.654138
     ]
    },
    "properties": {
     "id": "place:fcc-loop-bridge-b",
     "name": "Upper creek bridge at the Loop (Florence and Cripple Creek)",
     "grade": "inferred",
-    "error_ft": 60,
+    "error_ft": 40,
     "kind": "bridge",
-    "basis": "A low timber trestle of two or three bents where the next level of the Loop crossed the creek, about 450 ft from the lower bridge: seen in L. C. McClure's photographs MCC-430 and MCC-446 (Denver Public Library); the short bridge in his 'Three elevations of track' (MCC-445) falls within 40 ft of the same spot on a weaker fit. The two bridges together may be the pair a later book calls the Twin Bridges, which is a guess. Placed by a research helper's fit of the photograph's camera to the lidar on 1 Dec 2026: the best of 770 standpoints tried, the skyline within 4 px and fifteen points of track within 17 px (the atlas's editor looked at the overlay). The railway's loop, carried from the picture onto the ground, lies on a faint grade 100 to 300 ft north and west of the road's hairpin, so this bridge is not on the atlas's drawn line, which follows the road and has not yet been moved. Good to about 60 ft. The length and height are judged by eye from the picture and are no better than a third either way. On the lidar the old grade dips 2 to 4 ft here; nothing stands. The years are the line's, not this bridge's.",
+    "basis": "A low timber trestle of two or three bents where the next level of the Loop crossed the creek, about 450 ft from the lower bridge: seen in L. C. McClure's photographs MCC-430 and MCC-446 (Denver Public Library); the short bridge in his 'Three elevations of track' (MCC-445) falls within 40 ft of the same spot on a weaker fit. The two bridges together may be the pair a later book calls the Twin Bridges, which is a guess. Placed by a research helper's fit of the photograph's camera to the lidar on 1 Dec 2026: the best of 770 standpoints tried, the skyline within 4 px and fifteen points of track within 17 px (the atlas's editor looked at the overlay). The railway's loop, carried from the picture onto the ground, lies on a faint grade 100 to 300 ft north and west of the road's hairpin, so this bridge was not on the atlas's drawn line until that line was put round the railway's loop on 3 Dec 2026. Good to about 60 ft. The length and height are judged by eye from the picture and are no better than a third either way. On the lidar the old grade dips 2 to 4 ft here; nothing stands. The years are the line's, not this bridge's. Note of 3 Dec 2026: the railway's loop has now been traced on the lidar. The grade is broken here by a gap 117 ft long and up to 9 ft deep; the bridge in the photograph was only about 25 ft, so most of the gap is fill the creek has cut away since. The pin is moved 19 ft onto the loop's line, at the middle of the gap's deepest part. Where the bridge stood within the gap is not certain, since the creek may have shifted its bed: good to about 40 ft.",
     "sources": [
      "source:fcc-phantom-canyon-photographs-2026-12-01",
      "source:lidar-3dep"
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "on_lines": [
      {
       "line": "line:florence-and-cripple-creek",
@@ -8016,16 +8036,17 @@
     "local": {
      "ends": [
       [
-       -105.11545,
-       38.654056
+       -105.115476,
+       38.654173
       ],
       [
-       -105.115438,
-       38.654124
+       -105.115469,
+       38.654102
       ]
      ],
      "length_ft": 25,
-     "height_ft": 8
+     "height_ft": 9,
+     "opening_ft": 117
     }
    }
   },
@@ -8049,7 +8070,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8084,7 +8105,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8119,7 +8140,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8154,7 +8175,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8189,7 +8210,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8224,7 +8245,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8259,7 +8280,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8294,7 +8315,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8329,7 +8350,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8361,7 +8382,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8392,7 +8413,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8423,7 +8444,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8455,7 +8476,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8486,7 +8507,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8519,7 +8540,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8551,7 +8572,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -8582,7 +8603,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -10021,7 +10042,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -10052,7 +10073,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -10083,7 +10104,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -10114,7 +10135,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -10145,7 +10166,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {
@@ -10176,7 +10197,7 @@
     ],
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "kind": "stop",
     "on_lines": [
      {

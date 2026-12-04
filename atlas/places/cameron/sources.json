@@ -64,5 +64,103 @@
   "url": "https://www.victorheritagesociety.com/",
   "accessed": "2026-11-29",
   "quote": "Pinnacle Park Bear Dens. Thank you Steven Veatch for your 2010 photos. ... Plat Map Dated April 7, 1900 shared by Steve Plutt. Map showing railroads to Cameron, formerly Grassy, and Pinnacle Park. ... Grassy's name was changed to Cameron. Previously named Touraine, the Cameron Post Office opened on December 6, 1899. ... On July 30, 1899, Architect M. Lockwood McBird requested bids for construction of a rustic bridge at Pinnacle Park. [Atlas note, not the source's words: read on screen in a browser on 2026-11-29; the pictures in the posts are credited to Steven Veatch, Linda Irene Tingvik, the Cripple Creek District Museum, the Victor Lowell Thomas Museum, the Oklahoma Historical Society and Steve Plutt, and none is held or shown here. The plat was seen only as a small copy. An interpretive sign shown in one post reads: 'The two \"caves\" which have been reconstructed here are from the bear enclosures at Pinnacle Park', with funding by the City of Cripple Creek Historic Preservation Department. The link given is the Society's own website, not the posts.]"
+ },
+ {
+  "id": "source:pinnacle-park-newspapers-1901-1904",
+  "kind": "newspapers",
+  "title": "Colorado newspapers on Pinnacle Park, read on the Library of Congress's Chronicling America by a research helper on 3 December 2026: Gilpin Observer (Central City), 5 Sept 1901, p. 6, and 13 Oct 1904, p. 2; Daily Tribune (Florence), 21 Aug 1903, p. 3; Canon City Record, 28 July 1904, p. 6 (page addresses in research/victor/v61-slide-originals.md)",
+  "holder": "Library of Congress",
+  "url": "https://www.loc.gov/resource/sn90051548/1901-09-05/ed-1/?sp=6",
+  "date": "1901-1904",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:trans-mississippi-programme-1901-transcript",
+  "kind": "transcription",
+  "title": "Program of the Trans-Mississippi Commercial Congress, Cripple Creek, 16 to 19 July 1901, pp. 54-55, 'The Town of Cameron': read only as transcribed by Linda Irene Tingvik from her own copy, on her website (an archived copy of the page; the original program was not found online). Second-hand.",
+  "holder": "Linda Irene Tingvik (cripplecreekrailroads.com)",
+  "url": "http://www.cripplecreekrailroads.com/01main/history/articles/1901-07-trans-mississ-p54_pinnacle-park.php",
+  "date": "1901-07",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:hills-official-manual-1900",
+  "kind": "book",
+  "title": "Fred Hills, The Official Manual of the Cripple Creek District, Colorado, vol. 1 (1900): the plate 'The Cameron Mines, Land and Tunnel Company', p. 102 ('Copyright 1900 by Fred Hills'), and the company's entry on p. 103; fetched at full size from the Internet Archive's scan (officialmanualof00hill, leaves n103 and n104) on 3 December 2026, kept in research/maps/hills-1900/, and put on the ground by a research helper the same day (research/victor/v69-cameron-plat-1900.md)",
+  "holder": "Internet Archive (scan)",
+  "url": "https://archive.org/details/officialmanualof00hill",
+  "date": "1900",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:blm-plss-corners-cameron",
+  "kind": "survey data",
+  "title": "Bureau of Land Management, Public Land Survey System corners (CadNSDI) for section 17, township 15 south, range 69 west, used to place the plat of 1900 by its section lines",
+  "holder": "U.S. Bureau of Land Management",
+  "url": "https://gis.blm.gov/",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:usgs-cripple-creek-24k-first-printing-1954",
+  "kind": "map",
+  "title": "U.S. Geological Survey, Cripple Creek North and Cripple Creek South, Colorado, 1:24,000, first printings (aerial photographs of 1950, field check 1951, imprint 1954), with the photorevisions of 1975 and 1985 and the north sheet from photographs of 1988; read round Cameron by a research helper on 3 December 2026 (research/victor/v73-cameron-ground.md)",
+  "holder": "U.S. Geological Survey",
+  "url": "https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past",
+  "date": "1954",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:engineering-news-1902-05-01-short-line",
+  "kind": "journal",
+  "title": "W. P. Hardesty, 'The Colorado Springs & Cripple Creek District Railway', Engineering News 47, no. 18 (1 May 1902); read in the Internet Archive's text by a research helper and by the atlas's editor on 3 December 2026",
+  "holder": "Internet Archive (scan)",
+  "url": "https://archive.org/details/sim_enr_engineering-news-record-_1902-05-01_47_18",
+  "date": "1902-05-01",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:gazette-colorado-springs-cameron-1894-1911",
+  "kind": "newspaper",
+  "title": "Colorado Springs Gazette and Weekly Gazette, items on Grassy, Cameron and Pinnacle Park, 1894 to 1911; read in the Internet Archive's machine-read text by a research helper on 3 December 2026 (research/victor/v71-facts.json gives each issue). Machine-read: figures need checking against the page",
+  "holder": "Internet Archive (scans)",
+  "url": "https://archive.org/",
+  "date": "1894/1911",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:emj-1900-01-13-cameron",
+  "kind": "journal",
+  "title": "Engineering and Mining Journal 69, no. 2 (13 January 1900): the Woods Investment Co. and the townsite of Cameron; read by a research helper on 3 December 2026",
+  "holder": "Internet Archive (scan)",
+  "url": "https://archive.org/details/sim_engineering-and-mining-journal_1900-01-13_69_2",
+  "date": "1900-01-13",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:billboard-pinnacle-park-1902-1907",
+  "kind": "journal",
+  "title": "The Billboard, park listings for Pinnacle Park, 24 May 1902 to 16 February 1907; read by a research helper on 3 December 2026",
+  "holder": "Internet Archive (scans)",
+  "url": "https://archive.org/details/sim_billboard_1902-05-24_14_21",
+  "date": "1902/1907",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:gannett-gazetteer-colorado-1906",
+  "kind": "book",
+  "title": "Henry Gannett, A Gazetteer of Colorado, U.S. Geological Survey Bulletin 291 (1906): entries for Cameron and Pinnacle Park; read by a research helper on 3 December 2026",
+  "holder": "Internet Archive (scan)",
+  "url": "https://archive.org/details/bulletinofunited291gann",
+  "date": "1906",
+  "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:chronicling-america-cameron-1901-1909",
+  "kind": "newspaper",
+  "title": "Colorado newspapers on Cameron, 1901 to 1909 (Gilpin Observer and others), read on the Library of Congress's Chronicling America by a research helper on 3 December 2026 (research/victor/v71-facts.json gives each page)",
+  "holder": "Library of Congress",
+  "url": "https://www.loc.gov/collections/chronicling-america/",
+  "date": "1901/1909",
+  "accessed": "2026-12-03"
  }
 ]

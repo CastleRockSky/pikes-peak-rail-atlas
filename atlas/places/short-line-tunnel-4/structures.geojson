@@ -7,12 +7,12 @@
     "type": "LineString",
     "coordinates": [
      [
-      -104.917142,
-      38.754239
+      -104.917137,
+      38.754224
      ],
      [
-      -104.917085,
-      38.752784
+      -104.917092,
+      38.75287
      ]
     ]
    },
@@ -21,19 +21,21 @@
     "name": "Tunnel No. 4, the bore",
     "valid_from": 1901,
     "grade": "measured",
-    "error_ft": 40,
-    "basis": "OpenStreetMap trace of the road through the tunnel; the road is on the railway grade.",
+    "error_ft": 15,
+    "basis": "Drawn straight between the two rock faces measured on the 1 m lidar on 3 Dec 2026, 495 ft apart; each face is good to about 15 ft. The road through the tunnel runs on the railway's grade. The line held before was a trace of that road from the modern map, which ran 31 ft beyond the south face. The library's caption gives the tunnel as 521 ft, 26 ft more than the faces: timber portal sets standing forward of the rock, or faces since cut back, would account for it, which is a guess.",
     "sources": [
-     "source:osm-gold-camp-road"
+     "source:osm-gold-camp-road",
+     "source:lidar-3dep",
+     "source:tunnel-4-trestle-remeasure-2026"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-23",
+    "updated": "2026-12-03",
     "place": "place:short-line-tunnel-4",
     "kind": "tunnel",
     "dims": {
      "length_ft": 521,
-     "length_basis": "Denver Public Library caption to MCC-83; the map trace measures about 530 ft"
+     "length_basis": "Denver Public Library caption to MCC-83; the two rock faces measured on the lidar are 495 ft apart"
     },
     "material": "granite, untimbered",
     "placeholder": false
@@ -44,8 +46,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.917148,
-     38.754124
+     -104.917137,
+     38.754224
     ]
    },
    "properties": {
@@ -53,15 +55,16 @@
     "name": "North portal",
     "valid_from": 1901,
     "grade": "measured",
-    "error_ft": 35,
-    "basis": "Where the grade enters the ridge on the shaded lidar.",
+    "error_ft": 15,
+    "basis": "The rock face over the portal, measured by a research helper on the 1 m lidar along the tunnel's axis on 3 Dec 2026: going north the ground over the bore drops 71 ft within 25 ft, to the level of the road. The point is at that drop, about 38.754224, -104.917137. A separate study of 26 Nov 2026 had read the same face within 4 ft. What is measured is the face as it stands today; allow 15 ft. The point held before, read off the shaded lidar by eye, lay 36 ft further into the hill.",
     "sources": [
      "source:lidar-3dep",
-     "source:dpl-mcc-83"
+     "source:dpl-mcc-83",
+     "source:tunnel-4-trestle-remeasure-2026"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-23",
+    "updated": "2026-12-03",
     "place": "place:short-line-tunnel-4",
     "kind": "tunnel-portal",
     "placeholder": false,
@@ -73,8 +76,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.917113,
-     38.752954
+     -104.917092,
+     38.75287
     ]
    },
    "properties": {
@@ -82,15 +85,16 @@
     "name": "South portal",
     "valid_from": 1901,
     "grade": "measured",
-    "error_ft": 35,
-    "basis": "Where the grade enters the ridge on the shaded lidar.",
+    "error_ft": 15,
+    "basis": "The rock face over the portal, measured on the 1 m lidar along the tunnel's axis on 3 Dec 2026: going south the ground over the bore falls steadily and then drops 52 ft within 10 ft, to the level of the road. The point is at that drop, about 38.752870, -104.917092. A research helper's separate reading two days before put the face in the same place. What is measured is the face as it stands today; the portal of 1901 may have stood a little forward of it if the rock has since spalled or been cut back, so 15 ft is allowed. The point held before, read off the shaded lidar by eye, lay 31 ft further into the hill.",
     "sources": [
      "source:lidar-3dep",
-     "source:dpl-mcc-83"
+     "source:dpl-mcc-83",
+     "source:tunnel-4-trestle-remeasure-2026"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-23",
+    "updated": "2026-12-03",
     "place": "place:short-line-tunnel-4",
     "kind": "tunnel-portal",
     "placeholder": false,

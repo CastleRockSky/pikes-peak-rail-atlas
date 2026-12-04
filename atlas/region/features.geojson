@@ -182,7 +182,7 @@
     "grade": "conjecture",
     "error_ft": 200,
     "length_ft": 13288,
-    "basis": "Not seen. This is the level the pipe must have kept by the published figures (a fall of 1 in 2,000: about 8,846 ft here, 8,839 ft at the tunnel), followed along the west side of the canyon, which is the side Hardesty names. No bench or line shows on the lidar at this level, even on smooth slopes where the trail 50 ft below shows plainly; the pipe was taken up after 1965 and seems to have left little mark. How it crossed the side valleys is not known. By this line the tunnel's north end comes at about 20,200 to 21,600 ft from the dam, against 20,000 to 21,000 in the sources.",
+    "basis": "Not seen. This is the level the pipe must have kept by the published figures (a fall of 1 in 2,000: about 8,846 ft here, 8,839 ft at the tunnel), followed along the west side of the canyon, which is the side Hardesty names. No bench or line shows on the lidar at this level, even on smooth slopes where the trail 50 ft below shows plainly; the pipe was taken up after 1965 and seems to have left little mark. How it crossed the side valleys is not known. By this line the tunnel's north end comes at about 20,200 to 21,600 ft from the dam, against 20,000 to 21,000 in the sources. Note of 3 Dec 2026: the same article's siphons mean the pipe need not have kept this level; a level line at the pressure grade is 24,200 ft long from the dam to the tunnel, the straight pieces about 18,900 ft, and the printed 21,000 ft lies between. Still not seen on the ground.",
     "sources": [
      "source:lidar-3dep",
      "source:hardesty-1903",
@@ -202,27 +202,27 @@
     "type": "LineString",
     "coordinates": [
      [
-      -105.05386,
-      38.645555
+      -105.055514,
+      38.645284
      ],
      [
-      -105.053824,
-      38.643446
+      -105.054571,
+      38.643383
      ],
      [
-      -105.054834,
-      38.641535
+      -105.054627,
+      38.641346
      ]
     ]
    },
    "properties": {
     "id": "feature:skaguay-tunnel",
-    "name": "The Skaguay tunnel (placed from the 1903 figures and a 1902 photograph; portals not seen)",
+    "name": "The Skaguay tunnel (portals placed from level ground at each end; the mouths not seen)",
     "kind": "tunnel",
-    "grade": "conjecture",
-    "error_ft": 400,
-    "length_ft": 1521,
-    "basis": "Hardesty, 1903: 'nearly vertical cliffs form a bold projection... Through this projection the Skaguay tunnel is run. This is 1,536 ft. long', its north heading turning 'about 23 degrees to the right'; a standpipe stood 'just outside the lower end of the tunnel', and the inclined railway's upper end was there too. Drawn to fit: the south end under the terrace at 8,916 ft where the incline tops out; the north end at the foot of the projection's cliffs on the south wall of the side valley, at the pipe's level (8,840 ft); two legs of about 760 ft, the second turned 23 degrees to the right as one goes in from the north, 1,521 ft in all. The north end is put there, and not at a hollow about 480 ft further west that also fits the length, for two reasons, neither strong: the skyline in a photograph of 1902 captioned 'Wood Stave Pipe, Showing North End of Skaguay Tunnel' matches the lidar best from a camera at the head of the side valley looking south-east toward those cliffs (a moderate fit at best: the print is coarse and the lens unknown); and with the western point the published turn would be to the left. No portal, and no bench for the pipe, shows on the lidar at either place, though the photograph shows the pipe on a cut bench. A fit to the sources, not a finding.",
+    "grade": "inferred",
+    "error_ft": 150,
+    "length_ft": 1535,
+    "basis": "Hardesty, 1903: 'nearly vertical cliffs form a bold projection... Through this projection the Skaguay tunnel is run. This is 1,536 ft. long', its north heading turning 'about 23 degrees to the right'; a standpipe stood 'just outside the lower end of the tunnel', and the inclined railway's upper end was there too. Drawn to fit: the south end under the terrace at 8,916 ft where the incline tops out; the north end at the foot of the projection's cliffs on the south wall of the side valley, at the pipe's level (8,840 ft); two legs of about 760 ft, the second turned 23 degrees to the right as one goes in from the north, 1,521 ft in all. The north end is put there, and not at a hollow about 480 ft further west that also fits the length, for two reasons, neither strong: the skyline in a photograph of 1902 captioned 'Wood Stave Pipe, Showing North End of Skaguay Tunnel' matches the lidar best from a camera at the head of the side valley looking south-east toward those cliffs (a moderate fit at best: the print is coarse and the lens unknown); and with the western point the published turn would be to the left. No portal, and no bench for the pipe, shows on the lidar at either place, though the photograph shows the pipe on a cut bench. A fit to the sources, not a finding. Note of 3 Dec 2026: placed again from the ground. At the south end a level platform about 45 by 35 ft lies at 8,838 to 8,849 ft on the 1 m lidar, the pipe's own level, under a rock face 70 ft high with a terrace above it where the road ends: the engineer R. M. Jones, in 1902, puts the top of the inclined railway at 'the south end of the Skaguay tunnel', 'under a vertical ledge 70 feet in height'. The portal is taken at that platform's north edge, about 38.641346, -105.054627, good to about 30 ft. At the north end a level shelf at 8,840 to 8,845 ft lies in the head of a small re-entrant, the only level ground at the pipe's height on that whole side of the projection; the portal is taken there, about 38.645284, -105.055514, good to about 100 ft, and a photograph of 1902 captioned as the tunnel's north end fits a camera a little west of it, roughly. Neither mouth can be seen, and no spoil heap. The two are 1,456 ft apart in a straight line; the printed length is 1,535 ft, which is 50 to 80 ft more even allowing for the bend, and is not explained. The line drawn keeps a bend, as Hardesty describes; where the bend is, is a guess. The north end held before lay 483 ft to the east, where nothing marks the ground.",
     "sources": [
      "source:lidar-3dep",
      "source:journal-of-electricity-1902",
@@ -234,7 +234,7 @@
     "valid_to": 1965,
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25"
+    "updated": "2026-12-03"
    }
   },
   {
@@ -308,8 +308,8 @@
       38.64058
      ],
      [
-      -105.054868,
-      38.641517
+      -105.054627,
+      38.641346
      ]
     ]
    },
@@ -320,7 +320,7 @@
     "grade": "inferred",
     "error_ft": 80,
     "length_ft": 1307,
-    "basis": "Above the straight cut the line is rough, then meets a cliff where the ground jumps 260 ft in 170 ft: too steep for open track, and taken to be the inclined tunnel the sources give as 335 or 363 ft long, whose exact line is not found. It comes out on the plateau and ends at a terrace at 8,916 ft. Measured along this course the incline is about 3,130 ft on the level and rises 1,168 ft, against 3,100 and 1,165 in the sources.",
+    "basis": "Above the straight cut the line is rough, then meets a cliff where the ground jumps 260 ft in 170 ft: too steep for open track, and taken to be the inclined tunnel the sources give as 335 or 363 ft long, whose exact line is not found. It comes out on the plateau and ends at a terrace at 8,916 ft. Measured along this course the incline is about 3,130 ft on the level and rises 1,168 ft, against 3,100 and 1,165 in the sources. Note of 3 Dec 2026: the engineer's article of 1902 says the railway ran 'from the south end of the Skaguay tunnel', so its top is now drawn at the platform there and not on the terrace 70 ft above, which was the wagon landing. The same article puts on this upper part a 'bridge 70 feet in height' just above an inclined tunnel 335 ft long, both on a 40 per cent grade. Neither has been found on the lidar: one line fits the description loosely, among many, and is not drawn. So a high bridge and a tunnel stood on this stretch and their places are not known. The railway rose about 1,095 ft; the 1,163 to 1,165 ft of the accounts is the plant's head of water, from the full reservoir to the plant, not the railway's rise.",
     "sources": [
      "source:lidar-3dep",
      "source:hardesty-1903",
@@ -331,7 +331,7 @@
     "valid_to": 1965,
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25"
+    "updated": "2026-12-03"
    }
   },
   {
@@ -424,7 +424,7 @@
     "grade": "inferred",
     "error_ft": 30,
     "length_ft": 3787,
-    "basis": "A line plain on the lidar that leaves the pipe's bed, falls at about 10 per cent to the floor of a side valley and climbs out again. First taken for the pipe; it is 100 ft below the pipe's published grade here. The Electrical Review of January 1907 says a horse trail from the dam to the power house 'had just been completed': taken to be that trail.",
+    "basis": "A line plain on the lidar that leaves the pipe's bed, falls at about 10 per cent to the floor of a side valley and climbs out again. First taken for the pipe; it is 100 ft below the pipe's published grade here. The Electrical Review of January 1907 says a horse trail from the dam to the power house 'had just been completed': taken to be that trail. Note of 3 Dec 2026: a doubt. This line was taken for the horse trail, and not the pipe, because it lies 50 to 100 ft below the pipe's published grade. But the engineer's article of 1902 says the pipe had 'various inverted syphons', two under 215 ft of head, so the published grade is the water's pressure line and the pipe itself could dip below it. Whether this was the pipe's bed after all is open again; it wants a look on the ground.",
     "sources": [
      "source:lidar-3dep",
      "source:electrical-review-1907"
@@ -433,7 +433,7 @@
     "valid_to": 1965,
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25"
+    "updated": "2026-12-03"
    }
   },
   {
@@ -634,7 +634,7 @@
     "grade": "inferred",
     "error_ft": 30,
     "length_ft": 6268,
-    "basis": "A thin line plain on the lidar, holding 8,785 to 8,803 ft for over a mile and dropping straight through the gullies it meets. First taken for the pipe; it runs about 50 ft below the pipe's published grade, and by it the tunnel would come 2,000 ft too soon. Taken to be the horse trail of 1907; it goes on by a track to the top of the incline.",
+    "basis": "A thin line plain on the lidar, holding 8,785 to 8,803 ft for over a mile and dropping straight through the gullies it meets. First taken for the pipe; it runs about 50 ft below the pipe's published grade, and by it the tunnel would come 2,000 ft too soon. Taken to be the horse trail of 1907; it goes on by a track to the top of the incline. Note of 3 Dec 2026: a doubt. This line was taken for the horse trail, and not the pipe, because it lies 50 to 100 ft below the pipe's published grade. But the engineer's article of 1902 says the pipe had 'various inverted syphons', two under 215 ft of head, so the published grade is the water's pressure line and the pipe itself could dip below it. Whether this was the pipe's bed after all is open again; it wants a look on the ground.",
     "sources": [
      "source:lidar-3dep",
      "source:electrical-review-1907"
@@ -643,7 +643,7 @@
     "valid_to": 1965,
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25"
+    "updated": "2026-12-03"
    }
   },
   {

@@ -175,21 +175,22 @@
    },
    "properties": {
     "id": "structure:cameron:lower-grade",
-    "name": "Lower grade beside the Midland Terminal's, east of the flat (Short Line?)",
+    "name": "Lower grade beside the Midland Terminal's, east of the flat (the Short Line)",
     "valid_from": 1901,
     "valid_to": 1920,
     "grade": "measured",
     "error_ft": 20,
-    "basis": "On the 1 m lidar a second bench runs round the same spur about 100 to 130 ft inside the upper one and 11 to 13 ft below it: 2850 ft traced, on five ground profiles (9,932 ft at the east end, 9,944, 9,951, 9,968 and 9,975 ft where it comes out on the floor of the flat). Much of it now carries a graded road, so its width and surface are modern. West of the last point it cannot be followed across the flat with any confidence. That it was the Short Line is inferred, not measured: OpenStreetMap tags the way along it Colorado Springs and Cripple Creek District, and the Pikes Peak Library District's caption to a 1900 photograph of Pinnacle Park speaks of 'parallel Colorado Midland Terminal and Short Line tracks' at Cameron. The 1901 map draws only one line here. Dates are the Short Line's: lines opened 1901 (Poor's 1902); the end, about 1920, is secondary.",
+    "basis": "On the 1 m lidar a second bench runs round the same spur about 100 to 130 ft inside the upper one and 11 to 13 ft below it: 2850 ft traced, on five ground profiles (9,932 ft at the east end, 9,944, 9,951, 9,968 and 9,975 ft where it comes out on the floor of the flat). Much of it now carries a graded road, so its width and surface are modern. West of the last point it cannot be followed across the flat with any confidence. That it was the Short Line is inferred, not measured: OpenStreetMap tags the way along it Colorado Springs and Cripple Creek District, and the Pikes Peak Library District's caption to a 1900 photograph of Pinnacle Park speaks of 'parallel Colorado Midland Terminal and Short Line tracks' at Cameron. The 1901 map draws only one line here. Dates are the Short Line's: lines opened 1901 (Poor's 1902); the end, about 1920, is secondary. Note of 3 Dec 2026: at its west end the townsite plat of 1900 draws the Short Line within 25 to 30 ft of this grade, south of the Midland Terminal and about 100 ft from it. So this lower grade was the Short Line's: inferred. Note of 3 Dec 2026, from a survey of the lidar: a low bank and faint lines carry this grade on about 1,350 ft toward the loop (a record of its own).",
     "sources": [
      "source:lidar-3dep",
      "source:osm-railways",
      "source:ppld-001-5301-caption",
-     "source:poors-moodys-manuals"
+     "source:poors-moodys-manuals",
+     "source:hills-official-manual-1900"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-12-03",
     "place": "place:cameron",
     "kind": "earthwork",
     "placeholder": false,
@@ -223,21 +224,22 @@
    },
    "properties": {
     "id": "structure:cameron:bench-west-of-loop",
-    "name": "Bench running west from the top of the loop (Short Line towards Cripple Creek?)",
+    "name": "Bench running west from the top of the loop (the Short Line towards Cripple Creek)",
     "valid_from": 1901,
     "valid_to": 1920,
     "grade": "measured",
     "error_ft": 20,
-    "basis": "On the 1 m lidar a bench about 60 ft wide leaves the outside of the loop at its top and runs west for about 480 ft, where a mine haul road cuts it off. Two ground profiles put its surface at 10,040 ft and about 10,045 ft. That it was the Short Line's main line going on to Cripple Creek is inferred: the OpenStreetMap way tagged Colorado Springs and Cripple Creek District crosses the Midland Terminal's loop at this point and follows the bench within about 35 ft, and the Short Line's timetable of 26 September 1909 prints 10,040 ft as the altitude of Cameron Junction. The printed altitudes are rough (the Midland Terminal's print 10,080 ft for Cameron), so the agreement is weak support, not proof.",
+    "basis": "On the 1 m lidar a bench about 60 ft wide leaves the outside of the loop at its top and runs west for about 480 ft, where a mine haul road cuts it off. Two ground profiles put its surface at 10,040 ft and about 10,045 ft. That it was the Short Line's main line going on to Cripple Creek is inferred: the OpenStreetMap way tagged Colorado Springs and Cripple Creek District crosses the Midland Terminal's loop at this point and follows the bench within about 35 ft, and the Short Line's timetable of 26 September 1909 prints 10,040 ft as the altitude of Cameron Junction. The printed altitudes are rough (the Midland Terminal's print 10,080 ft for Cameron), so the agreement is weak support, not proof. Note of 3 Dec 2026: the townsite plat of 1900, placed by its section lines, draws the Short Line along this bench, within 7 to 35 ft of it. So this was the Short Line's: inferred, and well supported.",
     "sources": [
      "source:lidar-3dep",
      "source:osm-railways",
      "source:official-guide-timetables",
-     "source:cripple-creek-times-1903"
+     "source:cripple-creek-times-1903",
+     "source:hills-official-manual-1900"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-12-03",
     "place": "place:cameron",
     "kind": "earthwork",
     "placeholder": false
@@ -254,22 +256,23 @@
    },
    "properties": {
     "id": "structure:cameron:junction",
-    "name": "Where the Short Line met the Midland Terminal (Cameron Junction)",
+    "name": "The Short Line's crossing of the Midland Terminal at Cameron (three placings; not settled)",
     "valid_from": 1901,
     "valid_to": 1920,
     "grade": "inferred",
-    "error_ft": 300,
-    "basis": "The top of the loop, where the bench going west leaves the Midland Terminal's bank and where the OpenStreetMap trace of the Short Line crosses the Midland Terminal's. No switch, crossing or connecting track can be told apart on the ground, so this is a point within about 300 ft (judgement), not a located junction. Both railways' timetables of 26 September 1909 call the station Cameron Junction, and the Midland Terminal's shows two trains a day coming 'Via C. S. & C. C. D. Ry.' to Cameron Junction and going on over its own line, so by then trains passed from one railway to the other here. Whether the lines also crossed on the level, and how the Short Line's branch to Victor (5.13 miles from Cameron, Poor's 1902) left, is not known. The Cripple Creek Times book of 1903 says of the Short Line that 'At Cameron the lines of the road diverge', one to the right over Hoosier Pass and the other 'to the left at Cameron' through Pinnacle Park to Independence and Victor. That fits a line going on west from the top of the loop and a branch turning south with the Midland Terminal, but it does not fix the switch.",
+    "error_ft": 200,
+    "basis": "The top of the loop, where the bench going west leaves the Midland Terminal's bank and where the OpenStreetMap trace of the Short Line crosses the Midland Terminal's. No switch, crossing or connecting track can be told apart on the ground, so this is a point within about 300 ft (judgement), not a located junction. Both railways' timetables of 26 September 1909 call the station Cameron Junction, and the Midland Terminal's shows two trains a day coming 'Via C. S. & C. C. D. Ry.' to Cameron Junction and going on over its own line, so by then trains passed from one railway to the other here. Whether the lines also crossed on the level, and how the Short Line's branch to Victor (5.13 miles from Cameron, Poor's 1902) left, is not known. The Cripple Creek Times book of 1903 says of the Short Line that 'At Cameron the lines of the road diverge', one to the right over Hoosier Pass and the other 'to the left at Cameron' through Pinnacle Park to Independence and Victor. That fits a line going on west from the top of the loop and a branch turning south with the Midland Terminal, but it does not fix the switch. Note of 3 Dec 2026: the townsite plat of 1900 draws a plain crossing of the two railways 80 ft from this point, with no junction (see its own record); the railway's map of about 1915 to 1920 letters a crossing 184 ft from the plat's and a connection further round the loop. Second note of 3 Dec 2026: three maps place the crossing and each has a record of its own or a note: the townsite plat of 1900, the USGS map of 1903 (about 38.750632, -105.133587, some 50 ft from the plat's) and the railway's map of about 1915 to 1920 (station 89+85, 160 to 190 ft west of those along the loop). All three draw a crossing on the level, not a junction. The tracks that joined the two railways were elsewhere: a connection from the station siding at 80+00 and a track from the inside of the loop at 84+94, both drawn only on the latest map.",
     "sources": [
      "source:lidar-3dep",
      "source:osm-railways",
      "source:official-guide-timetables",
      "source:poors-moodys-manuals",
-     "source:cripple-creek-times-1903"
+     "source:cripple-creek-times-1903",
+     "source:mt-valuation-sheets-2-8"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-12-03",
     "place": "place:cameron",
     "kind": "other",
     "placeholder": false
@@ -324,13 +327,13 @@
     "name": "Straight step on the flat inside the loop (what it was is not known)",
     "grade": "measured",
     "error_ft": 10,
-    "basis": "On the 1 m lidar a straight step about 230 ft long runs north-north-east across the flat inside the loop, the ground to its east about 4 ft lower. It is too straight to be natural. A terrace cut for building, a pond edge or later mine work: not known.",
+    "basis": "On the 1 m lidar a straight step about 230 ft long runs north-north-east across the flat inside the loop, the ground to its east about 4 ft lower. It is too straight to be natural. A terrace cut for building, a pond edge or later mine work: not known. Note of 3 Dec 2026: it lies 260 ft or more from every track on the plat of 1900, the map of 1903 and the railway's map of about 1915 to 1920, so it was not a railway's work (inferred); it runs near the line of the plat's Fourth Street. Note of 3 Dec 2026, from a survey of the lidar: this step is the west side of a cut hollow of about 0.9 acre, which now has a record of its own.",
     "sources": [
      "source:lidar-3dep"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-12-03",
     "place": "place:cameron",
     "kind": "earthwork",
     "placeholder": false
@@ -350,14 +353,14 @@
     "name": "Small rectangular outline on the flat inside the loop (what it was is not known)",
     "grade": "measured",
     "error_ft": 10,
-    "basis": "On the 1 m lidar a low rectangular outline about 50 by 80 ft, long side north to south, with raised edges under 2 ft high. A foundation is possible; so is a prospect or a modern pen. The 1901 map marks buildings inside and beside the loop but at 1:125,000 cannot be matched to this.",
+    "basis": "On the 1 m lidar a low rectangular outline about 50 by 80 ft, long side north to south, with raised edges under 2 ft high. A foundation is possible; so is a prospect or a modern pen. The 1901 map marks buildings inside and beside the loop but at 1:125,000 cannot be matched to this. Note of 3 Dec 2026: it lies 260 ft or more from every track on the three maps, so it was not a railway's work (inferred); it falls inside block M of the plat of 1900, so a building's footing is the likeliest, which is a guess. Note of 3 Dec 2026, from a survey of the lidar: it measures about 60 by 75 ft, with a raised rim under 1 ft high on three sides, and touches the north-east corner of the cut hollow, so it may go with it. A foundation, a corral or a stock tank: a guess.",
     "sources": [
      "source:lidar-3dep",
      "source:usgs-pikes-peak-1901"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-11-24",
+    "updated": "2026-12-03",
     "place": "place:cameron",
     "kind": "earthwork",
     "placeholder": false
@@ -378,7 +381,7 @@
     "valid_from": 1895,
     "grade": "inferred",
     "error_ft": 250,
-    "basis": "A photograph lettered by its maker 'Cripple Creek stage at Grassy, Midland Terminal Railway' (Denver Public Library P-252, about 1895) shows the depot. The skyline of the 1 m lidar was matched to the photograph's from about a thousand positions within half a mile, looking every way; one small group fits, to about one pixel over 30 points, and the direction of the sun in the picture agrees with that group alone. The camera stood at 38.74907, -105.13533, good to about 200 ft, looking east-north-east at the bare hill north-east of the loop, with Cow Mountain beyond. The depot is 160 to 250 ft in front of it, a distance judged from the assumed sizes of a window, a coach wheel and a horse; its long side ran about north and south, its front faced west, and the track ran north and south just west of it. The point is the depot's middle. It lies 172 ft beyond the south end of the traced bank of the loop, and so about 660 ft further along the Midland Terminal than the top of the loop. The top of the loop was measured at 5.2 miles from Gillett and the timetables print Cameron at 5.3; an eighth of a mile on gives 5.3, so the printed mileage falls at this spot. That agreement is independent of the camera fit, though only as good as the 5.2, which was measured along an OpenStreetMap trace. A modern pit about 100 ft across now covers the track and the depot's west half; nothing of the depot shows on the lidar. The USGS Cripple Creek Special Map (surveyed 1894, printed May 1895) letters 'Grassy' over a group of buildings about 1,970 ft to the east and draws no building here; its survey may be earlier than the depot, and that group was probably the settlement on the stage road: conjecture. The second photograph of the depot (P-671) has a gable roof like the one worked out for this view and is probably the same building; it could not be fitted. Whether the Cameron station of 1900 to 1948 was this building is not known; the year given is that of the photographs. The fit was made by a helper; the atlas's editor looked at its overlay and plan, made the measurement along the grade, and did not re-run the fit. Note of 1 Dec 2026: the group of buildings under the word 'Grassy' on the 1895 map lies about 1,450 ft east-south-east of the depot, not 1,970 ft east: the larger figure was that map's placing, which was about 650 ft east and 520 ft north of the ground. The map still draws no building at the depot.",
+    "basis": "A photograph lettered by its maker 'Cripple Creek stage at Grassy, Midland Terminal Railway' (Denver Public Library P-252, about 1895) shows the depot. The skyline of the 1 m lidar was matched to the photograph's from about a thousand positions within half a mile, looking every way; one small group fits, to about one pixel over 30 points, and the direction of the sun in the picture agrees with that group alone. The camera stood at 38.74907, -105.13533, good to about 200 ft, looking east-north-east at the bare hill north-east of the loop, with Cow Mountain beyond. The depot is 160 to 250 ft in front of it, a distance judged from the assumed sizes of a window, a coach wheel and a horse; its long side ran about north and south, its front faced west, and the track ran north and south just west of it. The point is the depot's middle. It lies 172 ft beyond the south end of the traced bank of the loop, and so about 660 ft further along the Midland Terminal than the top of the loop. The top of the loop was measured at 5.2 miles from Gillett and the timetables print Cameron at 5.3; an eighth of a mile on gives 5.3, so the printed mileage falls at this spot. That agreement is independent of the camera fit, though only as good as the 5.2, which was measured along an OpenStreetMap trace. A modern pit about 100 ft across now covers the track and the depot's west half; nothing of the depot shows on the lidar. The USGS Cripple Creek Special Map (surveyed 1894, printed May 1895) letters 'Grassy' over a group of buildings about 1,970 ft to the east and draws no building here; its survey may be earlier than the depot, and that group was probably the settlement on the stage road: conjecture. The second photograph of the depot (P-671) has a gable roof like the one worked out for this view and is probably the same building; it could not be fitted. Whether the Cameron station of 1900 to 1948 was this building is not known; the year given is that of the photographs. The fit was made by a helper; the atlas's editor looked at its overlay and plan, made the measurement along the grade, and did not re-run the fit. Note of 1 Dec 2026: the group of buildings under the word 'Grassy' on the 1895 map lies about 1,450 ft east-south-east of the depot, not 1,970 ft east: the larger figure was that map's placing, which was about 650 ft east and 520 ft north of the ground. The map still draws no building at the depot. Note of 3 Dec 2026: the USGS map of 1903 draws a building within about 80 ft of this point, beside the loop's west leg. The railway's map of about 1915 to 1920 draws 'CAMERON DEPOT' about 270 ft further south (a record of its own) and nothing here. Note of 3 Dec 2026, from a survey of the lidar: this point lies on the spoil of a modern pit about 90 ft across at the loop's south-west corner, which is on no map to 1988. So the depot's site, as placed, is dug away or buried, and so is the ground of the two timber structures of 1949.",
     "sources": [
      "source:grassy-depot-camera-fit-2026-11-29",
      "source:lidar-3dep",
@@ -387,11 +390,3587 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "place": "place:cameron",
     "kind": "depot",
     "placeholder": false,
     "facing_deg": 270
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.131154,
+       38.746372
+      ],
+      [
+       -105.131087,
+       38.74647
+      ],
+      [
+       -105.130882,
+       38.746525
+      ],
+      [
+       -105.130607,
+       38.746501
+      ],
+      [
+       -105.130332,
+       38.74645
+      ],
+      [
+       -105.129985,
+       38.746238
+      ],
+      [
+       -105.12979,
+       38.746052
+      ],
+      [
+       -105.129615,
+       38.745795
+      ],
+      [
+       -105.129392,
+       38.745582
+      ],
+      [
+       -105.128977,
+       38.745371
+      ],
+      [
+       -105.128632,
+       38.745213
+      ],
+      [
+       -105.128355,
+       38.745054
+      ],
+      [
+       -105.128146,
+       38.744841
+      ],
+      [
+       -105.128089,
+       38.744734
+      ],
+      [
+       -105.128107,
+       38.744573
+      ],
+      [
+       -105.128243,
+       38.744437
+      ],
+      [
+       -105.128413,
+       38.744382
+      ],
+      [
+       -105.128723,
+       38.744406
+      ],
+      [
+       -105.128861,
+       38.744474
+      ],
+      [
+       -105.129102,
+       38.744537
+      ],
+      [
+       -105.129205,
+       38.744563
+      ],
+      [
+       -105.12924,
+       38.744562
+      ],
+      [
+       -105.12948,
+       38.744587
+      ],
+      [
+       -105.129687,
+       38.744612
+      ],
+      [
+       -105.130098,
+       38.744598
+      ],
+      [
+       -105.130406,
+       38.744552
+      ],
+      [
+       -105.130613,
+       38.744577
+      ],
+      [
+       -105.130819,
+       38.744629
+      ],
+      [
+       -105.13106,
+       38.744669
+      ],
+      [
+       -105.131266,
+       38.744678
+      ],
+      [
+       -105.131541,
+       38.744676
+      ],
+      [
+       -105.131746,
+       38.744663
+      ],
+      [
+       -105.131951,
+       38.744618
+      ],
+      [
+       -105.132157,
+       38.744616
+      ],
+      [
+       -105.132364,
+       38.744695
+      ],
+      [
+       -105.132483,
+       38.744855
+      ],
+      [
+       -105.132507,
+       38.74507
+      ],
+      [
+       -105.132441,
+       38.745232
+      ],
+      [
+       -105.132305,
+       38.745341
+      ],
+      [
+       -105.132101,
+       38.745423
+      ],
+      [
+       -105.131862,
+       38.745506
+      ],
+      [
+       -105.131623,
+       38.745589
+      ],
+      [
+       -105.131419,
+       38.745725
+      ],
+      [
+       -105.13125,
+       38.745915
+      ],
+      [
+       -105.131164,
+       38.74612
+      ],
+      [
+       -105.131154,
+       38.746372
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:pinnacle-park-outline-1900",
+    "name": "Pinnacle Park, as outlined on the townsite company's plat of 1900",
+    "valid_from": 1900,
+    "valid_to": 1904,
+    "grade": "inferred",
+    "error_ft": 40,
+    "basis": "The park as the townsite company's own plat of 1900 outlines it: the Cameron Mines, Land and Tunnel Co.'s plat in Hills's Official Manual of that year letters 'Pinnacle Park' inside a curved outline at the south-east corner of the company's tract, south of Acacia Avenue, with the Midland Terminal running through it. The plat's sixteen street crossings were matched to the same streets on the USGS map of 1903, to about 25 ft; but the plat is held only as a small thumbnail and the outline was traced from it by eye, its thin line hard to tell from claim lines, so the outline is good only to about 200 ft. As drawn it covers 14 acres. The program of July 1901 (read in a transcription) gives the park 30 acres inside a high wire fence; the company's whole corner south of Acacia Avenue is 27.7 acres, so the fence may have taken in the whole corner, which is a guess. A newspaper item of October 1904 puts the park's westerly corner by the Flying Cloud claim, which is mine 104 on the 1903 map and lies at this outline's west corner. The Pinnacle mine, from which the park took its name, is about 1,300 ft to the south-south-west. The whole ground is now under 85 to 300 ft of mine dump, and nothing of it can be tested on the lidar. A full-size scan of the plat would tighten this a great deal. Corrected later on 3 Dec 2026 from the plat at full size, fetched that day. The plat is a surveyed one: placed by its own section lines alone, its railways fall on the atlas's measured lines. The park is two lobes joined across the Midland Terminal, 12.2 acres in all: 5.3 on the north-east, town side and 6.2 on the south-west, Flying Cloud side; the railway enters it at about 38.746267, -105.131158 and leaves it at about 38.744574, -105.129355. Good to about 40 ft. The outline given above this note, from a thumbnail, lay 215 ft too far south: it had been fitted to the streets the USGS map of 1903 draws at Cameron, which that map puts 275 ft too far south, though its railways are right. The plat draws the Midland Terminal as two tracks about 28 ft apart through the park; whether the second was a siding or the Short Line's branch is not known. Note of 3 Dec 2026, from a survey of the lidar: the whole park is under the mine's dumps: about 115 ft of waste over the middle of the town-side half and about 207 ft over the south-west half. Depths of dump are the lidar less the ground of 1950 read from the USGS sheet's 20 ft contours, good to 15 to 30 ft.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:usgs-pp54-plate1",
+     "source:trans-mississippi-programme-1901-transcript",
+     "source:blm-plss-corners-cameron",
+     "source:usgs-cripple-creek-24k-first-printing-1954"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v68-pinnacle-park.md. valid_from is the plat's year; the park was in use by Labor Day 1901 and to August 1904 at least; when it closed is not known. Buildings not placed: the dancing pavilion (perhaps the largest building the 1903 map draws, just north of Acacia Avenue), the cafe, the carousel and the bear pit (on the south-west side of the tracks) are guesses good only to 150 to 400 ft.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "amusement and zoological park",
+    "dims": {
+     "area_acres": 12.2
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.130954,
+      38.745633
+     ],
+     [
+      -105.13024,
+      38.745778
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:pinnacle-park-footbridge",
+    "name": "Pinnacle Park's rustic footbridge over the railways",
+    "valid_from": 1900,
+    "valid_to": 1915,
+    "grade": "inferred",
+    "error_ft": 120,
+    "basis": "The park's rustic footbridge over the railways, at its entrance from the town. The USGS map of 1903 draws a heavy bar about 210 ft long across both tracks here, its north-east end about 60 ft from the line of Acacia Avenue; that bar is what is placed, from about 38.745633, -105.130954 to 38.745778, -105.130240, good to about 120 ft. That the bar is the footbridge is inferred: a library's caption to a photograph of 1900 says the bridge joined the two halves of the park over the parallel tracks, and the program of July 1901 (a transcription) speaks of 'a magnificent rustic bridge of three spans, fifty feet in height'. The photograph of 1900 (Pikes Peak Library District 001-5301) shows two rustic arches, one over the track, which lies in a shallow cut 5 to 6 ft deep, and one over a graded strip beside it, with towers and flagpoles. Scaled from an assumed arch span, the deck stood 21 to 30 ft above the rail, the towers 28 to 38 ft and the flagpoles' tips 40 to 56 ft: so the '50 ft' was most likely to the flagpoles and not a clearance over the tracks. The sources do not agree on the number of spans and tracks (three in the program, two arches in 1900, two tracks on the 1903 map). It crossed the Midland Terminal at about the railway's station 66+20; the railway's own track map of about 1915 to 1920 draws nothing here, so it had gone by then. The site is under 85 to 125 ft of mine dump. Added later on 3 Dec 2026: against the park as the plat of 1900 outlines it, placed from the plat at full size, this bar lies inside the park, about 260 ft along the railway from where the line enters it at the north-west. The plat itself draws no bridge. The bar is taken from the 1903 map's railway detail, which is rightly placed; the remark above about Acacia Avenue rests on that map's streets, which are 275 ft too far south, and by the plat Acacia Avenue meets the railway about 38.7469, -105.1318, north-west of the bridge. Note of 3 Dec 2026, from a survey of the lidar: the bridge's site is about 350 ft inside the toe of the dumps, under about 87 ft of waste. Depths of dump are the lidar less the ground of 1950 read from the USGS sheet's 20 ft contours, good to 15 to 30 ft.",
+    "sources": [
+     "source:usgs-pp54-plate1",
+     "source:ppld-001-5301-caption",
+     "source:trans-mississippi-programme-1901-transcript",
+     "source:usgs-cripple-creek-24k-first-printing-1954"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v68-pinnacle-park.md. A footbridge for the park, not a railway's bridge. valid_from is the photograph's year (an architect is said to have asked bids for it in July 1899, second-hand); valid_to is only 'gone by the railway's track map of about 1915 to 1920'.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "material": "timber",
+    "use": "footbridge over railway tracks",
+    "dims": {
+     "length_ft": 210
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.128283,
+       38.75164
+      ],
+      [
+       -105.127705,
+       38.744189
+      ],
+      [
+       -105.1327,
+       38.744494
+      ],
+      [
+       -105.132926,
+       38.748225
+      ],
+      [
+       -105.14259,
+       38.748878
+      ],
+      [
+       -105.142702,
+       38.752896
+      ],
+      [
+       -105.137955,
+       38.752732
+      ],
+      [
+       -105.128283,
+       38.75164
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:townsite-tract-1900",
+    "name": "The Cameron Mines, Land and Tunnel Company's townsite tract (1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 15,
+    "basis": "The heavy outline of the company's hatched tract on its plat of 1900: about 182 acres as measured, where the company's entry in the same book says 'in all 184 acres' for the townsite and the Victoria No. 1 claim, with 'graded streets and sidewalks'. Its east side is the east line of section 17 between the two sixteenth corners, and its inner south side the section's east-west centre line, which the plat letters 'SEC. 17, T. 15 S. R. 69 W.': fitted to the land survey's corners those lines fall within about 6 ft. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 15 ft.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "townsite tract",
+    "dims": {
+     "area_acres": 182
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.128226,
+       38.747346
+      ],
+      [
+       -105.128226,
+       38.746723
+      ],
+      [
+       -105.129578,
+       38.746727
+      ],
+      [
+       -105.129578,
+       38.747351
+      ],
+      [
+       -105.128226,
+       38.747346
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-a",
+    "name": "Block A, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block A as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.01
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.137794,
+       38.750408
+      ],
+      [
+       -105.138239,
+       38.749853
+      ],
+      [
+       -105.139396,
+       38.750421
+      ],
+      [
+       -105.138952,
+       38.750976
+      ],
+      [
+       -105.137794,
+       38.750408
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-aa",
+    "name": "Block AA, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block AA as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.13
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.128227,
+       38.748152
+      ],
+      [
+       -105.128227,
+       38.747529
+      ],
+      [
+       -105.129579,
+       38.747534
+      ],
+      [
+       -105.129579,
+       38.748157
+      ],
+      [
+       -105.128227,
+       38.748152
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-b",
+    "name": "Block B, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block B as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.01
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.137248,
+       38.751092
+      ],
+      [
+       -105.137674,
+       38.750559
+      ],
+      [
+       -105.138831,
+       38.751127
+      ],
+      [
+       -105.138405,
+       38.751659
+      ],
+      [
+       -105.137248,
+       38.751092
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-bb",
+    "name": "Block BB, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block BB as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.05
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.128229,
+       38.74898
+      ],
+      [
+       -105.128228,
+       38.748324
+      ],
+      [
+       -105.12958,
+       38.748329
+      ],
+      [
+       -105.129581,
+       38.748985
+      ],
+      [
+       -105.128229,
+       38.74898
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-c",
+    "name": "Block C, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block C as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.11
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.136701,
+       38.751775
+      ],
+      [
+       -105.137127,
+       38.751242
+      ],
+      [
+       -105.138285,
+       38.75181
+      ],
+      [
+       -105.137859,
+       38.752343
+      ],
+      [
+       -105.136701,
+       38.751775
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-cc",
+    "name": "Block CC, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block CC as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.05
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.12823,
+       38.749797
+      ],
+      [
+       -105.128229,
+       38.749168
+      ],
+      [
+       -105.129581,
+       38.749173
+      ],
+      [
+       -105.129582,
+       38.749801
+      ],
+      [
+       -105.12823,
+       38.749797
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-d",
+    "name": "Block D, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block D as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.03
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.139149,
+       38.751073
+      ],
+      [
+       -105.139594,
+       38.750518
+      ],
+      [
+       -105.140746,
+       38.751082
+      ],
+      [
+       -105.140301,
+       38.751638
+      ],
+      [
+       -105.139149,
+       38.751073
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-dd",
+    "name": "Block DD, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block DD as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.12
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.129802,
+       38.750607
+      ],
+      [
+       -105.129801,
+       38.749973
+      ],
+      [
+       -105.131165,
+       38.749977
+      ],
+      [
+       -105.131165,
+       38.750611
+      ],
+      [
+       -105.129802,
+       38.750607
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-e",
+    "name": "Block E, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block E as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.06
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.138603,
+       38.751756
+      ],
+      [
+       -105.139029,
+       38.751224
+      ],
+      [
+       -105.140181,
+       38.751788
+      ],
+      [
+       -105.139755,
+       38.752321
+      ],
+      [
+       -105.138603,
+       38.751756
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-ee",
+    "name": "Block EE, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block EE as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.04
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.1298,
+       38.749806
+      ],
+      [
+       -105.129799,
+       38.749172
+      ],
+      [
+       -105.131164,
+       38.749177
+      ],
+      [
+       -105.131164,
+       38.749811
+      ],
+      [
+       -105.1298,
+       38.749806
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-f",
+    "name": "Block F, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block F as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.06
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.140792,
+       38.75283
+      ],
+      [
+       -105.139952,
+       38.752418
+      ],
+      [
+       -105.140379,
+       38.751885
+      ],
+      [
+       -105.141548,
+       38.752459
+      ],
+      [
+       -105.141238,
+       38.752846
+      ],
+      [
+       -105.140792,
+       38.75283
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-ff",
+    "name": "Block FF, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block FF as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 1.99
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.129798,
+       38.748946
+      ],
+      [
+       -105.129797,
+       38.748323
+      ],
+      [
+       -105.131164,
+       38.748327
+      ],
+      [
+       -105.131164,
+       38.748951
+      ],
+      [
+       -105.129798,
+       38.748946
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-g",
+    "name": "Block G, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block G as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.03
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.128225,
+       38.746551
+      ],
+      [
+       -105.128225,
+       38.745917
+      ],
+      [
+       -105.129577,
+       38.745921
+      ],
+      [
+       -105.129577,
+       38.746556
+      ],
+      [
+       -105.128225,
+       38.746551
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-gg",
+    "name": "Block GG, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block GG as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: partly under the modern mine's works (about 21 per cent); the rest is open ground.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.04
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.129796,
+       38.748156
+      ],
+      [
+       -105.129795,
+       38.747533
+      ],
+      [
+       -105.131163,
+       38.747537
+      ],
+      [
+       -105.131164,
+       38.748161
+      ],
+      [
+       -105.129796,
+       38.748156
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-h",
+    "name": "Block H, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block H as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.03
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.133368,
+       38.752214
+      ],
+      [
+       -105.133055,
+       38.752179
+      ],
+      [
+       -105.133054,
+       38.7516
+      ],
+      [
+       -105.134679,
+       38.751606
+      ],
+      [
+       -105.134678,
+       38.752218
+      ],
+      [
+       -105.133368,
+       38.752214
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-hh",
+    "name": "Block HH, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "Block HH as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.36
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.129794,
+       38.747355
+      ],
+      [
+       -105.129793,
+       38.746732
+      ],
+      [
+       -105.131163,
+       38.746737
+      ],
+      [
+       -105.131163,
+       38.74736
+      ],
+      [
+       -105.129794,
+       38.747355
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-i",
+    "name": "Block I, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block I as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: partly under the modern mine's works (about 9 per cent); the rest is open ground.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.03
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.131378,
+       38.746572
+      ],
+      [
+       -105.131378,
+       38.745927
+      ],
+      [
+       -105.132755,
+       38.745932
+      ],
+      [
+       -105.132755,
+       38.746576
+      ],
+      [
+       -105.131378,
+       38.746572
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-j",
+    "name": "Block J, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block J as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.12
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.131379,
+       38.747362
+      ],
+      [
+       -105.131379,
+       38.746738
+      ],
+      [
+       -105.132756,
+       38.746743
+      ],
+      [
+       -105.132757,
+       38.747366
+      ],
+      [
+       -105.131379,
+       38.747362
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-k",
+    "name": "Block K, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block K as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: mostly under the modern mine's dumps and workings (about 83 per cent).",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.05
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.131379,
+       38.748162
+      ],
+      [
+       -105.131379,
+       38.747544
+      ],
+      [
+       -105.132757,
+       38.747549
+      ],
+      [
+       -105.132758,
+       38.748167
+      ],
+      [
+       -105.131379,
+       38.748162
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-l",
+    "name": "Block L, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block L as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.03
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.131379,
+       38.748958
+      ],
+      [
+       -105.131379,
+       38.748329
+      ],
+      [
+       -105.132758,
+       38.748334
+      ],
+      [
+       -105.132759,
+       38.748962
+      ],
+      [
+       -105.131379,
+       38.748958
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-m",
+    "name": "Block M, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block M as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.07
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.131379,
+       38.749812
+      ],
+      [
+       -105.131379,
+       38.749183
+      ],
+      [
+       -105.132759,
+       38.749188
+      ],
+      [
+       -105.13276,
+       38.749817
+      ],
+      [
+       -105.131379,
+       38.749812
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-n",
+    "name": "Block N, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block N as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.07
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.131379,
+       38.750629
+      ],
+      [
+       -105.131379,
+       38.749984
+      ],
+      [
+       -105.13276,
+       38.749989
+      ],
+      [
+       -105.132761,
+       38.750634
+      ],
+      [
+       -105.131379,
+       38.750629
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-o",
+    "name": "Block O, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block O as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.12
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.131379,
+       38.751419
+      ],
+      [
+       -105.131379,
+       38.75079
+      ],
+      [
+       -105.132761,
+       38.750795
+      ],
+      [
+       -105.132762,
+       38.751424
+      ],
+      [
+       -105.131379,
+       38.751419
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-p",
+    "name": "Block P, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Block P as the townsite company's plat of 1900 draws and letters it. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.07
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.133054,
+       38.751423
+      ],
+      [
+       -105.133054,
+       38.7508
+      ],
+      [
+       -105.134681,
+       38.750805
+      ],
+      [
+       -105.13468,
+       38.751428
+      ],
+      [
+       -105.133054,
+       38.751423
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-q",
+    "name": "Block Q, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "Block Q as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.42
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.133053,
+       38.750622
+      ],
+      [
+       -105.133053,
+       38.749994
+      ],
+      [
+       -105.134682,
+       38.749999
+      ],
+      [
+       -105.134681,
+       38.750628
+      ],
+      [
+       -105.133053,
+       38.750622
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-r",
+    "name": "Block R, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "Block R as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.44
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.133053,
+       38.749822
+      ],
+      [
+       -105.133052,
+       38.749187
+      ],
+      [
+       -105.134684,
+       38.749193
+      ],
+      [
+       -105.134682,
+       38.749827
+      ],
+      [
+       -105.133053,
+       38.749822
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-s",
+    "name": "Block S, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "Block S as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: partly under the modern mine's works (about 5 per cent); the rest is open ground.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.46
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.133052,
+       38.748962
+      ],
+      [
+       -105.133051,
+       38.748333
+      ],
+      [
+       -105.134685,
+       38.748339
+      ],
+      [
+       -105.134684,
+       38.748967
+      ],
+      [
+       -105.133052,
+       38.748962
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-t",
+    "name": "Block T, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "Block T as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: partly under the modern mine's works (about 27 per cent); the rest is open ground.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.45
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.135084,
+       38.749079
+      ],
+      [
+       -105.135528,
+       38.748523
+      ],
+      [
+       -105.136674,
+       38.749085
+      ],
+      [
+       -105.13623,
+       38.749641
+      ],
+      [
+       -105.135084,
+       38.749079
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-u",
+    "name": "Block U, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block U as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.11
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.134969,
+       38.749974
+      ],
+      [
+       -105.134958,
+       38.749236
+      ],
+      [
+       -105.134964,
+       38.749229
+      ],
+      [
+       -105.136109,
+       38.749791
+      ],
+      [
+       -105.135683,
+       38.750324
+      ],
+      [
+       -105.134969,
+       38.749974
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-v",
+    "name": "Block V, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block V as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: partly under the modern mine's works (about 4 per cent); the rest is open ground.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 1.65
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.134983,
+       38.750932
+      ],
+      [
+       -105.134972,
+       38.750185
+      ],
+      [
+       -105.135563,
+       38.750474
+      ],
+      [
+       -105.135136,
+       38.751007
+      ],
+      [
+       -105.134983,
+       38.750932
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-w",
+    "name": "Block W, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block W as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: open ground today; no building or lot can be made out on it.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 0.66
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.135334,
+       38.751104
+      ],
+      [
+       -105.135761,
+       38.750571
+      ],
+      [
+       -105.13693,
+       38.751145
+      ],
+      [
+       -105.136503,
+       38.751678
+      ],
+      [
+       -105.135334,
+       38.751104
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-x",
+    "name": "Block X, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block X as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: mostly under the modern mine's dumps and workings (about 56 per cent).",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.07
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.135881,
+       38.750421
+      ],
+      [
+       -105.136307,
+       38.749888
+      ],
+      [
+       -105.137476,
+       38.750462
+      ],
+      [
+       -105.13705,
+       38.750995
+      ],
+      [
+       -105.135881,
+       38.750421
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-y",
+    "name": "Block Y, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block Y as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: mostly under the modern mine's dumps and workings (about 87 per cent).",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.07
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.136427,
+       38.749738
+      ],
+      [
+       -105.136872,
+       38.749182
+      ],
+      [
+       -105.138041,
+       38.749756
+      ],
+      [
+       -105.137596,
+       38.750311
+      ],
+      [
+       -105.136427,
+       38.749738
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:block-z",
+    "name": "Block Z, Cameron townsite (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "Block Z as the townsite company's plat of 1900 draws and letters it, in the south-west part of the town, whose blocks are turned about 33 degrees from the rest; its outline here is regularised from the lettered streets, not traced edge by edge. The plat draws no lot lines and no buildings, so this is the block as laid out on paper; how much of it was built on is not shown. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: wholly under the modern mine's dumps and workings.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "town block",
+    "dims": {
+     "area_acres": 2.16
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.128069,
+      38.746635
+     ],
+     [
+      -105.132737,
+      38.746657
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-acacia-avenue",
+    "name": "Acacia Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "The centreline of Acacia Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: About 51 per cent under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.128105,
+      38.74907
+     ],
+     [
+      -105.134695,
+      38.749076
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-cameron-avenue",
+    "name": "Cameron Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "The centreline of Cameron Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.128093,
+      38.748238
+     ],
+     [
+      -105.132898,
+      38.74825
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-damon-avenue",
+    "name": "Damon Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "The centreline of Damon Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.137843,
+      38.752535
+     ],
+     [
+      -105.139628,
+      38.750303
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-eighth-street",
+    "name": "Eighth Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "The centreline of Eighth Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: Wholly under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.13484,
+      38.752305
+     ],
+     [
+      -105.134832,
+      38.74822
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-fifth-street",
+    "name": "Fifth Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "The centreline of Fifth Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: About 27 per cent under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.128116,
+      38.749464
+     ],
+     [
+      -105.128111,
+      38.745836
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-first-street",
+    "name": "First Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "The centreline of First Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.132913,
+      38.752161
+     ],
+     [
+      -105.132898,
+      38.748238
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-fourth-street",
+    "name": "Fourth Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "The centreline of Fourth Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.129749,
+      38.750697
+     ],
+     [
+      -105.134719,
+      38.750714
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-gillette-avenue",
+    "name": "Gillette Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "The centreline of Gillette Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.128152,
+      38.749882
+     ],
+     [
+      -105.134707,
+      38.749915
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-hoosier-avenue",
+    "name": "Hoosier Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "The centreline of Hoosier Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.135513,
+      38.748411
+     ],
+     [
+      -105.142231,
+      38.751706
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-isabella-avenue",
+    "name": "Isabella Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "The centreline of Isabella Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: Wholly under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.139538,
+      38.752764
+     ],
+     [
+      -105.140977,
+      38.750965
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-ninth-street",
+    "name": "Ninth Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "The centreline of Ninth Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: Wholly under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.128081,
+      38.747436
+     ],
+     [
+      -105.132749,
+      38.747457
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-pinnacle-avenue",
+    "name": "Pinnacle Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "The centreline of Pinnacle Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.129688,
+      38.750686
+     ],
+     [
+      -105.129683,
+      38.746655
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-second-street",
+    "name": "Second Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "The centreline of Second Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.136487,
+      38.75187
+     ],
+     [
+      -105.138273,
+      38.749638
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-seventh-street",
+    "name": "Seventh Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "The centreline of Seventh Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: Wholly under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.135121,
+      38.751199
+     ],
+     [
+      -105.136906,
+      38.748968
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-sixth-street",
+    "name": "Sixth Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "The centreline of Sixth Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: About 36 per cent under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.131276,
+      38.751477
+     ],
+     [
+      -105.131267,
+      38.745834
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-third-street",
+    "name": "Third Street, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "The centreline of Third Street as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 30 ft. Today, by a survey of the lidar on 3 Dec 2026: About 21 per cent under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.131333,
+      38.751506
+     ],
+     [
+      -105.134731,
+      38.751517
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-touraine-avenue",
+    "name": "Touraine Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "The centreline of Touraine Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: on open ground. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.134919,
+      38.749103
+     ],
+     [
+      -105.141666,
+      38.752412
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-west-cameron-avenue",
+    "name": "West Cameron Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 65,
+    "basis": "The centreline of West Cameron Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 65 ft. Today, by a survey of the lidar on 3 Dec 2026: About 91 per cent under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.133826,
+      38.750469
+     ],
+     [
+      -105.13845,
+      38.752737
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-west-gillette-avenue",
+    "name": "West Gillette Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "The centreline of West Gillette Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: About 53 per cent under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.134372,
+      38.749786
+     ],
+     [
+      -105.140538,
+      38.75281
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:street-west-hoosier-avenue",
+    "name": "West Hoosier Avenue, Cameron (platted 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 45,
+    "basis": "The centreline of West Hoosier Avenue as the townsite company's plat of 1900 draws and letters it. The company's entry in the same book says the town 'has graded streets and sidewalks'; whether this street was graded is not known. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 45 ft. Today, by a survey of the lidar on 3 Dec 2026: About 71 per cent under the modern mine's works. No sign of the street was found on the lidar where the ground is open.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year. What the plat draws is evidence; its place on the ground is inferred.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.133448,
+     38.750608
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:short-line-crossing-plat-1900",
+    "name": "Where the Short Line crossed the Midland Terminal, as the plat of 1900 draws it",
+    "valid_from": 1900,
+    "valid_to": 1920,
+    "grade": "inferred",
+    "error_ft": 40,
+    "basis": "The townsite plat of 1900 draws the 'Colo. Springs & Cripple Creek Dist. R.R.' simply crossing the 'Colo. Midland Terminal R.R.' here, on the north arc of the loop at the north end of block R: two lines crossing, with no switch and no connecting track. Placed by fitting the plat's own section lines to the land survey's corners, a fit its railways then bear out; good to about 40 ft. The Short Line was not finished into Cameron until March 1901 by later accounts, so the plat may draw the line as located and not as built. The Midland Terminal's own track map of about 1915 to 1920 letters the 'C.S.&C.C.D. CROSSING' 184 ft further west along the loop, at its station 89+85, and a separate 'CONNECTION' at 80+00. The two places differ by more than their errors allow. Whether the crossing was built where the plat has it and later moved, or the plat is off here, is not known.",
+    "sources": [
+     "source:hills-official-manual-1900",
+     "source:blm-plss-corners-cameron"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v69-plat.json. 1900 is the plat's year, not the year the crossing was laid.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "railway crossing on the level"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.132279,
+      38.746928
+     ],
+     [
+      -105.132542,
+      38.746998
+     ],
+     [
+      -105.132664,
+      38.747056
+     ],
+     [
+      -105.132787,
+      38.747113
+     ],
+     [
+      -105.132909,
+      38.74717
+     ],
+     [
+      -105.133032,
+      38.747228
+     ],
+     [
+      -105.133154,
+      38.747285
+     ],
+     [
+      -105.133277,
+      38.747342
+     ],
+     [
+      -105.133399,
+      38.7474
+     ],
+     [
+      -105.133522,
+      38.747457
+     ],
+     [
+      -105.133644,
+      38.747514
+     ],
+     [
+      -105.133767,
+      38.747572
+     ],
+     [
+      -105.133889,
+      38.747629
+     ],
+     [
+      -105.134012,
+      38.747686
+     ],
+     [
+      -105.134098,
+      38.747739
+     ],
+     [
+      -105.134173,
+      38.74778
+     ],
+     [
+      -105.134245,
+      38.747823
+     ],
+     [
+      -105.13431,
+      38.747873
+     ],
+     [
+      -105.134372,
+      38.747925
+     ],
+     [
+      -105.134431,
+      38.747978
+     ],
+     [
+      -105.134487,
+      38.748034
+     ],
+     [
+      -105.134539,
+      38.748091
+     ],
+     [
+      -105.134588,
+      38.74815
+     ],
+     [
+      -105.134633,
+      38.74821
+     ],
+     [
+      -105.134675,
+      38.748271
+     ],
+     [
+      -105.134713,
+      38.748334
+     ],
+     [
+      -105.134748,
+      38.748398
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:station-siding",
+    "name": "The Midland Terminal's siding at Cameron station",
+    "valid_from": 1915,
+    "grade": "inferred",
+    "error_ft": 60,
+    "basis": "The railway's own right-of-way and track map (valuation sheet 8, about 1915 to 1920) draws a second track outside the main track, on the south-west, from about station 72+95 round to the depot at about 81+50, with 940' lettered above it. That the figure is the siding's length is inferred; the track as traced from the sheet measures 906 ft. Its place on the ground is inferred, good to about 60 ft: the sheet was fitted to the land survey's section corners, and its loop then lies within 35 ft of the grade on the lidar. The ground here is under a mine haul road and the toe of the dumps, so nothing of it can be tested.",
+    "sources": [
+     "source:mt-valuation-sheets-2-8"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v72-cameron-railways.md. valid_from is the sheet's date, about 1915 to 1920, not the year it was laid, which is not known; the USGS map of 1903 draws no such track on this side, so it may have been laid after 1903.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "siding",
+    "dims": {
+     "length_ft": 940
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.134854,
+       38.748377
+      ],
+      [
+       -105.134917,
+       38.748357
+      ],
+      [
+       -105.134976,
+       38.748463
+      ],
+      [
+       -105.134913,
+       38.748483
+      ],
+      [
+       -105.134854,
+       38.748377
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:depot-valuation",
+    "name": "Cameron depot, as the railway's map of about 1915 to 1920 draws it",
+    "valid_from": 1915,
+    "grade": "inferred",
+    "error_ft": 60,
+    "basis": "The railway's own right-of-way and track map (valuation sheet 8) draws a hatched building lettered 'CAMERON DEPOT' outside the loop's west leg, where the siding rejoins the main track, between ties lettered 81+48 and 81+96: about 48 by 20 ft as drawn. The atlas's editor looked at the sheet here. Its place on the ground is inferred, good to about 60 ft: the sheet was fitted to the land survey's section corners, and its loop then lies within 35 ft of the grade on the lidar. The ground here is under a mine haul road and the toe of the dumps, so nothing of it can be tested. By the sheet's stations it stood 46.7 miles from Colorado Springs, which fits the 46.6 the timetables of 1920 to 1948 print for Cameron. The USGS map of 1903 draws a building about here, so this was probably the station from about 1903; that is inferred. It stood about 270 ft south of the depot of 1895 as the atlas places that one; whether the older building was moved here is not known.",
+    "sources": [
+     "source:mt-valuation-sheets-2-8",
+     "source:usgs-pp54-plate1"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v72-cameron-railways.md. valid_from is the sheet's date, about 1915 to 1920, not the year it was laid, which is not known; the outline is the sheet's hatched rectangle and is too small to be good to its own size.",
+    "place": "place:cameron",
+    "kind": "depot",
+    "placeholder": false,
+    "use": "railway depot",
+    "dims": {
+     "length_ft": 48,
+     "width_ft": 20
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.134588,
+      38.748017
+     ],
+     [
+      -105.133957,
+      38.747218
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:short-line-connection-80-00",
+    "name": "The connecting track to the Short Line's Victor branch (station 80+00)",
+    "valid_from": 1915,
+    "valid_to": 1920,
+    "grade": "inferred",
+    "error_ft": 70,
+    "basis": "The railway's own right-of-way and track map (valuation sheet 8) draws a track lettered 'C.S.&C.C.D. CONNECTION' leaving the station siding, not the main track, at station 80+00 and running about 340 ft south-south-east to a bar across its end. Its place on the ground is inferred, good to about 70 ft: the sheet was fitted to the land survey's section corners, and its loop then lies within 35 ft of the grade on the lidar. The ground here is under a mine haul road and the toe of the dumps, so nothing of it can be tested. Placed so, its end falls 23 ft from the Short Line's Victor branch as traced from the USGS map of 1903; so this was the Midland Terminal's link to that branch, which is inferred. Neither the townsite plat of 1900 nor the map of 1903 draws it, so it was laid after 1903.",
+    "sources": [
+     "source:mt-valuation-sheets-2-8",
+     "source:usgs-pp54-plate1"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v72-cameron-railways.md. valid_from is the sheet's date, about 1915 to 1920, not the year it was laid, which is not known; valid_to is the end of the Short Line, about 1920 by later accounts.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "connecting track",
+    "dims": {
+     "length_ft": 340
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.134946,
+      38.749334
+     ],
+     [
+      -105.13483,
+      38.749534
+     ],
+     [
+      -105.134692,
+      38.749702
+     ],
+     [
+      -105.134415,
+      38.749855
+     ],
+     [
+      -105.134154,
+      38.749962
+     ],
+     [
+      -105.13372,
+      38.750056
+     ],
+     [
+      -105.133404,
+      38.750084
+     ],
+     [
+      -105.133146,
+      38.750084
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:inner-connecting-track-84-94",
+    "name": "Track from the inside of the loop to the Short Line's line (station 84+94)",
+    "valid_from": 1915,
+    "valid_to": 1920,
+    "grade": "inferred",
+    "error_ft": 80,
+    "basis": "The railway's own right-of-way and track map (valuation sheet 8) draws a track leaving the inside of the loop at a switch at station 84+94 and curving round, about 600 ft, to meet the line of the Short Line just inside the loop. It is drawn as heavily as a track and is not lettered. The atlas's editor looked at the sheet here. Its place is inferred, good to about 80 ft. What it was for is a guess: an interchange track between the two railways is the likeliest. On the lidar a low straight bank lies 30 to 50 ft from the sheet's line near its switch (a record of its own); the two are 30 to 100 ft apart elsewhere, so the tie is loose. Neither the plat of 1900 nor the map of 1903 draws it.",
+    "sources": [
+     "source:mt-valuation-sheets-2-8",
+     "source:lidar-3dep"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v72-cameron-railways.md. valid_from is the sheet's date, about 1915 to 1920, not the year it was laid, which is not known; valid_to is the end of the Short Line, about 1920 by later accounts.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "connecting track",
+    "dims": {
+     "length_ft": 600
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.134093,
+     38.750434
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:short-line-crossing-valuation",
+    "name": "Where the Short Line crossed the Midland Terminal, as the railway's map of about 1915 to 1920 has it (station 89+85)",
+    "valid_from": 1915,
+    "valid_to": 1920,
+    "grade": "inferred",
+    "error_ft": 60,
+    "basis": "The railway's own right-of-way and track map (valuation sheet 8) letters 'C.S.&C.C.D. CROSSING' at station 89+85 on the north-west arc of the loop: one plain line across the main track at about 60 degrees, with no bridge drawn. The atlas's editor looked at the sheet here. Its place is inferred, good to about 60 ft. It does not agree with the two older maps: the USGS map of 1903 has the crossing about 160 ft further east along the loop and the townsite plat of 1900 about 190 ft, both at a flatter angle (about 40 and 35 degrees), and those two agree with each other to about 50 ft. On the lidar there is both a higher bench, where the older maps have the Short Line, and a faint lower band reaching the loop at the sheet's point; the ground cannot choose. Either the Short Line was re-laid between 1903 and about 1915, or the sheet, which draws only a short piece of the other railway, draws it loosely. Not settled.",
+    "sources": [
+     "source:mt-valuation-sheets-2-8",
+     "source:usgs-pp54-plate1",
+     "source:hills-official-manual-1900",
+     "source:lidar-3dep"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v72-cameron-railways.md. valid_from is the sheet's date, about 1915 to 1920, not the year it was laid, which is not known; valid_to is the end of the Short Line, about 1920 by later accounts.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "railway crossing on the level"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.134587,
+      38.750072
+     ],
+     [
+      -105.134242,
+      38.750226
+     ],
+     [
+      -105.133897,
+      38.750379
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:bank-inside-loop-north",
+    "name": "Low bank inside the loop, running north-east from its north-west arc",
+    "grade": "measured",
+    "error_ft": 15,
+    "basis": "A low bank on the lidar leaves the inside of the loop's north-west arc and runs north-east about 230 ft; its crest is about 2 ft below the loop's and 46 ft inside it at its end. Its shape is measured. That it is a track bed is inferred; whose, and when, is not known. It does not follow the inner track the railway's map of about 1915 to 1920 draws.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:mt-valuation-sheets-2-8"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v72-tracks.json. Undated: no years given.",
+    "place": "place:cameron",
+    "kind": "earthwork",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.134518,
+      38.749973
+     ],
+     [
+      -105.133862,
+      38.749947
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:bank-inside-loop-west",
+    "name": "Low straight bank inside the loop, running east from its west leg",
+    "grade": "measured",
+    "error_ft": 15,
+    "basis": "A low straight bank on the lidar, about 190 ft long and 2.5 ft high, runs east from the loop's west leg inside the loop. Its shape is measured. It lies 30 to 50 ft from the inner connecting track the railway's map of about 1915 to 1920 draws from station 84+94, so it is probably that track's bed: inferred, loosely.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:mt-valuation-sheets-2-8"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v72-tracks.json. Undated: no years given.",
+    "place": "place:cameron",
+    "kind": "earthwork",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.132617,
+       38.749281
+      ],
+      [
+       -105.132157,
+       38.748966
+      ],
+      [
+       -105.132225,
+       38.748507
+      ],
+      [
+       -105.13295,
+       38.748632
+      ],
+      [
+       -105.132801,
+       38.748921
+      ],
+      [
+       -105.132617,
+       38.749281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:hollow-inside-loop",
+    "name": "Cut hollow on the flat inside the loop (what it was is not known)",
+    "grade": "measured",
+    "error_ft": 20,
+    "basis": "A five-sided hollow cut into ground that falls gently east, on the flat inside the loop: about 210 by 280 ft, 0.9 acre, with cut faces 3 to 4 ft high on the west and 5 to 8 ft on the south, a level floor and open sides to the north and east. Its shape is measured on the lidar; the atlas's editor looked at the relief picture. The 'straight step' the atlas already holds is its west side. What it was is a guess: a borrow pit for the earth of the loop's bank, which stands 5 to 7 ft high beside it, is the likeliest; a pond or a placer working are others. It lies across blocks M and T of the plat of 1900, so it may be older than the town or later than it.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:hills-official-manual-1900"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v73-features.json. Undated: no years given.",
+    "place": "place:cameron",
+    "kind": "earthwork",
+    "placeholder": false,
+    "dims": {
+     "area_acres": 0.9
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.13295,
+      38.748488
+     ],
+     [
+      -105.133145,
+      38.748452
+     ],
+     [
+      -105.133375,
+      38.748334
+     ],
+     [
+      -105.133548,
+      38.748271
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:hollow-drain",
+    "name": "Ragged ditch leaving the cut hollow's south-west corner",
+    "grade": "measured",
+    "error_ft": 15,
+    "basis": "A ragged channel about 200 ft long and 1 to 2 ft deep runs from the cut hollow's south-west corner toward the loop's south leg. Its shape is measured on the lidar. That it drained the hollow is a guess.",
+    "sources": [
+     "source:lidar-3dep"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v73-features.json. Undated: no years given.",
+    "place": "place:cameron",
+    "kind": "earthwork",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.133434,
+       38.749235
+      ],
+      [
+       -105.13302,
+       38.749236
+      ],
+      [
+       -105.13302,
+       38.749092
+      ],
+      [
+       -105.133434,
+       38.749091
+      ],
+      [
+       -105.133434,
+       38.749235
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:sunken-rectangles-block-s",
+    "name": "Pair of shallow sunken rectangles west of the cut hollow (a building's floor and cellar?)",
+    "grade": "measured",
+    "error_ft": 15,
+    "basis": "Two shallow, flat-floored rectangles side by side, about 1 ft deep: one about 120 by 50 ft, with a smaller one about 50 by 35 ft on its north-east side. Faint; their shape is measured on the lidar and the atlas's editor looked at the relief picture. They lie in block S of the plat of 1900. A building's floor and cellar, or a dugout, is a guess. With the small rectangle by the hollow, this is the only ground where the town itself may have left anything to see.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:hills-official-manual-1900"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v73-features.json. Undated: no years given.",
+    "place": "place:cameron",
+    "kind": "earthwork",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.128486,
+      38.749286
+     ],
+     [
+      -105.129119,
+      38.749501
+     ],
+     [
+      -105.129695,
+      38.749681
+     ],
+     [
+      -105.130156,
+      38.74978
+     ],
+     [
+      -105.130501,
+      38.749851
+     ],
+     [
+      -105.131825,
+      38.750093
+     ],
+     [
+      -105.132976,
+      38.750236
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:lower-grade-continuation",
+    "name": "Low bank and faint lines carrying the lower grade on toward the loop (probably the Short Line)",
+    "valid_from": 1901,
+    "grade": "measured",
+    "error_ft": 30,
+    "basis": "From where the atlas's lower grade stops, a low bank 1 to 2 ft high runs on north-west for about 500 ft, some 13 ft below the Midland Terminal's grade, and then two faint parallel lines, under half a foot high, carry on across the flat inside the loop: about 1,350 ft in all. The shape is measured on the lidar, faintly. The townsite plat of 1900 draws the Short Line 15 to 100 ft from these lines, which is the only reason to call them the Short Line's: inferred, and not strongly. Walking it for ties, spikes or ballast would settle railway against road.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:hills-official-manual-1900"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v73-features.json. valid_from follows the lower grade's own record (the Short Line reached Cameron in 1901 by later accounts).",
+    "place": "place:cameron",
+    "kind": "earthwork",
+    "placeholder": false,
+    "dims": {
+     "length_ft": 1350
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.13487,
+      38.747882
+     ],
+     [
+      -105.133719,
+      38.747703
+     ],
+     [
+      -105.132568,
+      38.747434
+     ],
+     [
+      -105.131417,
+      38.747075
+     ],
+     [
+      -105.130265,
+      38.746625
+     ],
+     [
+      -105.129113,
+      38.746131
+     ],
+     [
+      -105.127962,
+      38.745592
+     ],
+     [
+      -105.12681,
+      38.744872
+     ],
+     [
+      -105.125888,
+      38.744242
+     ],
+     [
+      -105.125196,
+      38.743612
+     ],
+     [
+      -105.124735,
+      38.742892
+     ],
+     [
+      -105.124503,
+      38.742081
+     ],
+     [
+      -105.124271,
+      38.740729
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:dump-toe-2024",
+    "name": "Toe of the gold mine's waste dumps on the town's side (as the lidar delivered in 2024 has it)",
+    "grade": "measured",
+    "error_ft": 50,
+    "basis": "The foot of the terraced dump faces south of the town, traced by eye on the lidar, good to about 50 ft; a road runs along most of it. Everything south and west of this line is buried: Pinnacle Park, the railways south-east of the loop, and the south of the town. No USGS sheet from the photographs of 1950 to those of 1988 shows these dumps, so they reached Cameron's south half after 1975 and its north-west after 1988: that is inferred from the maps. The lidar's flight date was not read; it was delivered in 2024.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:usgs-cripple-creek-24k-first-printing-1954"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-03",
+    "notes": "From research/victor/v73-features.json. Modern; given no years so that it shows with the old town at every date.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "edge of modern mine dumps"
    }
   }
  ]

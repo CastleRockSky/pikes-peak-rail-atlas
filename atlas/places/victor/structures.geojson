@@ -2227,11 +2227,12 @@
     "valid_from": 1900,
     "grade": "measured",
     "error_ft": 15,
-    "basis": "A two-storey brick building on South 4th Street, a saloon in 1908 and the First Church of Christ Scientist on the 1919 map. Nothing stands on its lots in the 2019 air photograph; a later writer says it was pulled down in 2000. As the Sanborn sheets letter it: December 1908 (sheet 4) 'SAL.', brick, 2 storey(s); August 1919 (sheet 4) '1ST CHURCH OF CHRIST SCIENTISTS / HEAT: STOVES. LIGHTS: ELEC.', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 4) by a research helper, the sheet put on the ground by the present street corners (fit 9.1 ft RMS); about 126 by 25 ft as scaled. Gone or changed: demolished Nov 2000 (secondary, a later writer: Victor Heritage Society); lots open ground in 2019 (inferred: NAIP 2019 and lidar). Standing today: no. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 4 draws a brick building of the same outline ('Bowling Alley', 'Lodging 2d', 'Sal.', 8 sky lights); 1896: a frame stable, bar and lodgings of another plan. inferred after the fire (4th St. front of block 20). The 1908-1919 widening is later.",
+    "basis": "A two-storey brick building on South 4th Street, a saloon in 1908 and the First Church of Christ Scientist on the 1919 map. Nothing stands on its lots in the 2019 air photograph; a later writer says it was pulled down in 2000. As the Sanborn sheets letter it: December 1908 (sheet 4) 'SAL.', brick, 2 storey(s); August 1919 (sheet 4) '1ST CHURCH OF CHRIST SCIENTISTS / HEAT: STOVES. LIGHTS: ELEC.', brick, 2 storey(s). Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 4) by a research helper, the sheet put on the ground by the present street corners (fit 9.1 ft RMS); about 126 by 25 ft as scaled. Gone or changed: demolished Nov 2000 (secondary, a later writer: Victor Heritage Society); lots open ground in 2019 (inferred: NAIP 2019 and lidar). Standing today: no. Start year changed on 1 Dec 2026 from 1908 to 1900: evidence: Aug 1900 sheet 4 draws a brick building of the same outline ('Bowling Alley', 'Lodging 2d', 'Sal.', 8 sky lights); 1896: a frame stable, bar and lodgings of another plan. inferred after the fire (4th St. front of block 20). The 1908-1919 widening is later. Note of 1 Dec 2026 (late): what it looked like, from a colour photograph on a calendar page supplied by the atlas's owner (captioned 'Victor Christian Science Church on S. 4th Street, Torn Down in 2000', courtesy of the Miriam Birmingham Collection; a private study copy, not shown): a two-storey stuccoed building with a pedimented front carried on four round columns, ball finials on the parapet, and a long side wall with arched openings, derelict when photographed. The photograph is modern and undated; that it is this building rests on the caption and the street.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026",
-     "source:nrhp-victor-downtown-1985"
+     "source:nrhp-victor-downtown-1985",
+     "source:owner-slides-2026-12-01"
     ],
     "status": "reviewed",
     "contributor": "project",
@@ -10285,8 +10286,8 @@
     "name": "Strong mine",
     "valid_from": 1900,
     "grade": "inferred",
-    "error_ft": 50,
-    "basis": "As named: Professional Paper 54 plate 1 key (1903): '271 Strong'; Sanborn Victor Aug 1900 sheet 6 inset: 'The Strong Gold Mining Co.' with 'F. & C. C. R. R. Main Track'; Sanborn Victor Dec 1908 sheet 1 inset: 'THE STRONG GOLD MINING CO.'; Sanborn Victor Aug 1919 sheet 1 inset: 'THE STRONG GOLD MINING CO.'. Position: from something visible today or on a later map (names file, modern map, lidar). Weighted mean of the corrected plate symbol (no. 271, 90 ft) and the independent position (GNIS 1724883 (via OSM); lidar within 2 ft of Professional Paper 54 collar, 100 ft), 81 ft apart. Company: Strong Gold Mining Co., inc. 1892 (Professional Paper 54). Plant: 1908: shaft house with engine room, boiler house (2 boilers), coal house, change room, sawing shed, store house, blacksmith, powder house; ore house A and ore bins on the upper tracks; ore house D on a trestle. 'HEAT & POWER: STEAM (ELEC. MOTORS NOT USED)'. Collar 9,756 ft from Professional Paper 54's water figures. Depth not on the sheets. Railway: 1908: 'FLORENCE & CRIPPLE CREEK R.R. (NARROW GAUGE) MAIN TRACK' is the lowest track; upper tracks unlettered. 1919: upper track lettered 'MIDLAND TERMINAL R'Y'; the F&CC lettering is gone. Today: SECONDARY (SAH Archipedia, via a research helper): dumps, mill structures and a metal headframe still erect; OSM draws seven buildings tagged 'Strong Mine'. Outside the pit. Position refined on 1 Dec 2026 from the mine's fitted Sanborn plans (60 ft from the earlier point); good to about 50 ft.",
+    "error_ft": 20,
+    "basis": "As named: Professional Paper 54 plate 1 key (1903): '271 Strong'; Sanborn Victor Aug 1900 sheet 6 inset: 'The Strong Gold Mining Co.' with 'F. & C. C. R. R. Main Track'; Sanborn Victor Dec 1908 sheet 1 inset: 'THE STRONG GOLD MINING CO.'; Sanborn Victor Aug 1919 sheet 1 inset: 'THE STRONG GOLD MINING CO.'. Position: from something visible today or on a later map (names file, modern map, lidar). Weighted mean of the corrected plate symbol (no. 271, 90 ft) and the independent position (GNIS 1724883 (via OSM); lidar within 2 ft of Professional Paper 54 collar, 100 ft), 81 ft apart. Company: Strong Gold Mining Co., inc. 1892 (Professional Paper 54). Plant: 1908: shaft house with engine room, boiler house (2 boilers), coal house, change room, sawing shed, store house, blacksmith, powder house; ore house A and ore bins on the upper tracks; ore house D on a trestle. 'HEAT & POWER: STEAM (ELEC. MOTORS NOT USED)'. Collar 9,756 ft from Professional Paper 54's water figures. Depth not on the sheets. Railway: 1908: 'FLORENCE & CRIPPLE CREEK R.R. (NARROW GAUGE) MAIN TRACK' is the lowest track; upper tracks unlettered. 1919: upper track lettered 'MIDLAND TERMINAL R'Y'; the F&CC lettering is gone. Today: SECONDARY (SAH Archipedia, via a research helper): dumps, mill structures and a metal headframe still erect; OSM draws seven buildings tagged 'Strong Mine'. Outside the pit. Position refined on 1 Dec 2026 from the mine's fitted Sanborn plans (60 ft from the earlier point); good to about 50 ft. Note of 3 Dec 2026: the mine's three plans were fitted again, this time through the town's own sheet of 1900, which draws the same buildings at its edge: 21 matching corners, to 1.6 ft. The shaft comes out 11 ft from this point, so the point stands. Three things the fit did not use bear it out: the plan's retaining wall, lettered 'Bulk Head' and 30 ft high, runs along a bank 33 ft high on the lidar for more than 400 ft; the ore house at the trestle's north end sits on the footprint of a long building standing today; and the ground at the shaft is within 4 ft of the collar height printed in 1906. Good to about 20 ft: the plans of 1900 and 1908 draw the shaft's symbol 14 ft apart inside the one shaft house.",
     "sources": [
      "source:victor-research-notes-2026",
      "source:usgs-pp54-plate1",
@@ -10295,7 +10296,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "notes": "From research/victor/v27-mines.json (v27:strong), entered 1 Dec 2026 without the editor re-reading the sheets or the map's numbers. valid_from is the earliest year a source read here names it, not the year it opened.",
     "place": "place:victor",
     "kind": "other",
@@ -10303,19 +10304,19 @@
     "use": "mine",
     "parts": [
      {
-      "name": "Ore-loading trestle: ore house D on a 'TRESTLE' from the south (1908, 1919)",
-      "grade": "inferred",
-      "basis": "Sanborn panels are not fitted to the ground; placed at the mine. Not placed on its own: it is known only to be at this site; allow 150 ft."
-     },
-     {
       "name": "Short Line's planned crossing over the F&CC 'on the Strong claim' (1900-01)",
       "grade": "conjecture",
       "basis": "a research helper item 6, from the Victor Record via a research helper. Not placed on its own: it is known only to be at this site; allow 400 ft."
      },
      {
-      "name": "Tall frame on a dump, 150 ft from this point (about 38.711511, -105.137598): not reconciled",
+      "name": "Tall frame standing today on a rock pile over the old railway yard (about 38.711511, -105.137598): not the mine's shaft of 1900 to 1919",
       "grade": "conjecture",
-      "basis": "Seen by a research helper on an aerial photograph of 2019 and on the lidar on 1 Dec 2026; not seen by the atlas's editor. A tall frame casting a long shadow on a dump, good to about 30 ft. It stands 150 ft from this mine's point, which is given as good to 50 ft from the mine's fitted Sanborn plans. Either the point is further off than stated or the frame stands over another shaft; which is not known. Reading the Strong's plan of 1908 against the lidar would settle it."
+      "basis": "A tall frame seen by a research helper on an aerial photograph of 2019; not seen by the atlas's editor. It stands 135 to 150 ft from the shaft and about 26 ft lower, on a steep rock pile about 21 ft high and 50 by 65 ft across, which lies across the old Florence and Cripple Creek yard where the mine's plan of 1908 draws the main track. So the pile was made after the tracks were lifted, and the frame is not over the shaft the Sanborn plans draw. No plan of 1900 to 1919, the map of 1903 or the map of 1951 shows a shaft there. What it is, a later shaft's headframe, a loading tower or a frame moved here, is not known."
+     },
+     {
+      "name": "Retaining wall lettered 'Bulk Head', 30 ft high, along the north side of the yard (1900)",
+      "grade": "inferred",
+      "basis": "Lettered twice on the mine's plan of August 1900 with heights of 30 ft on its north and 0 on its south; about 419 ft long, from about 38.711771, -105.138282 to 38.711594, -105.136831, good to about 12 ft. A bank 33 ft high stands along that line on the lidar today."
      }
     ]
    }
@@ -11994,38 +11995,39 @@
     "type": "LineString",
     "coordinates": [
      [
-      -105.137546,
-      38.711607
+      -105.137567,
+      38.7116
      ],
      [
-      -105.137583,
-      38.711429
+      -105.137623,
+      38.711325
      ]
     ]
    },
    "properties": {
     "id": "structure:victor:strong-mine-trestle-over-fcc-yard",
-    "name": "The Strong mine's trestle over the Florence and Cripple Creek yard tracks",
+    "name": "The Strong mine's bridge, later trestle, over the Florence and Cripple Creek yard tracks",
     "valid_from": 1900,
     "grade": "inferred",
-    "error_ft": 30,
-    "basis": "A frame trestle drawn on the Sanborn sheet of August 1900 (sheet 3) from a building north of the tracks south across them to a 'Rock Dump.', about 65 ft long on the sheet at its east edge (it may run on beyond the edge); the sheet of December 1908 letters a 'TRESTLE' here. It is the mine's, not the railway's. The Victor Daily Record, as a helper read it, has a Strong mine trestle near the east end of the yards in October 1897, burned in August 1899 and rebuilt in February 1900; that those are this one is inferred. The line is at the sheet's edge, outside the corners the fit used, so allow 30 ft. The mine's own plans on the Sanborn sheets draw the same structure three times: in August 1900 as 'BRIDGE OVER TRACKS', 59 ft, from an ore house across the sidings and the 'F. & C.C. R.R. MAIN TRACK' to the rock dump; in December 1908 and August 1919 as 'TRESTLE', about 100 ft. Fitted to the ground those plans put it within 25 to 55 ft of the line given here (1 Dec 2026).",
+    "error_ft": 14,
+    "basis": "A frame trestle drawn on the Sanborn sheet of August 1900 (sheet 3) from a building north of the tracks south across them to a 'Rock Dump.', about 65 ft long on the sheet at its east edge (it may run on beyond the edge); the sheet of December 1908 letters a 'TRESTLE' here. It is the mine's, not the railway's. The Victor Daily Record, as a helper read it, has a Strong mine trestle near the east end of the yards in October 1897, burned in August 1899 and rebuilt in February 1900; that those are this one is inferred. The line is at the sheet's edge, outside the corners the fit used, so allow 30 ft. The mine's own plans on the Sanborn sheets draw the same structure three times: in August 1900 as 'BRIDGE OVER TRACKS', 59 ft, from an ore house across the sidings and the 'F. & C.C. R.R. MAIN TRACK' to the rock dump; in December 1908 and August 1919 as 'TRESTLE', about 100 ft. Fitted to the ground those plans put it within 25 to 55 ft of the line given here (1 Dec 2026). Note of 3 Dec 2026: placed again from the mine's plans fitted through the town's sheet of 1900 (see the mine's record). It is one structure in two forms. In August 1900, 'BRIDGE OVER TRACKS': 61 ft long and about 8 ft wide, from ore house K4 over the 'SIDINGS' and the 'F. & C.C. R.R. MAIN TRACK', four tracks in all, to the 'Rock Dump'; its ends about 38.711593, -105.137547 and 38.711428, -105.137574, good to 12 ft. In December 1908 and August 1919, 'TRESTLE': 102 ft long, from the same ore house, then lettered B, south to ore house D; its ends about 38.711600, -105.137567 and 38.711325, -105.137623, good to 14 ft; it crossed the railway's main track at about 38.711432, -105.137601. The line drawn here is the later, longer form; the earlier 61 ft bridge lay along its northern part. No height is lettered on any of the three plans: the ore house at its north end is lettered 14 ft and the one at its south end 38 ft, and the wall behind is 30 ft, so the deck stood somewhere between about 18 and 38 ft above the tracks, which is a guess. The figures of 59 and 65 ft given above for the bridge of 1900 are superseded by 61 ft. Still drawn in 1919.",
     "sources": [
      "source:sanborn-victor-1896-1919",
      "source:victor-research-notes-2026"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
-    "notes": "valid_from is the first sheet that draws it. Now under or beside the highway.",
+    "updated": "2026-12-03",
+    "notes": "valid_from is the first sheet that draws it. Now under or beside the highway. From research/victor/v65-strong-mine.md. The mine record's separate 'ore-loading trestle' was this same structure and has been removed from there. valid_from 1900 is the first plan that draws it; a newspaper, as a helper read it, has a Strong trestle here by 1897.",
     "place": "place:victor",
     "kind": "trestle",
     "placeholder": false,
     "use": "mine trestle over a railway",
     "material": "frame",
     "dims": {
-     "length_ft": 65
-    }
+     "length_ft": 102
+    },
+    "valid_to": null
    }
   },
   {

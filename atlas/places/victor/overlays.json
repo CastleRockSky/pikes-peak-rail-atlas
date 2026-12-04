@@ -1,7 +1,7 @@
 [
  {
   "id": "overlay:victor:usgs-1951-24000",
-  "name": "USGS Cripple Creek South, 1:24,000, 1951",
+  "name": "USGS Cripple Creek South, 1:24,000, 1951, photorevised 1975",
   "valid_from": 1951,
   "valid_to": 1951,
   "grade": "measured",
@@ -12,7 +12,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-11-24",
+  "updated": "2026-12-03",
   "place": "place:victor",
   "kind": "usgs-topo",
   "date": "1951",
@@ -30,7 +30,8 @@
   "fit": {
    "method": "reprojection",
    "note": "as published; the year is the edition in the file name, not the survey"
-  }
+  },
+  "notes": "Corrected on 3 Dec 2026: the Cripple Creek printing held is the map of 1951 photorevised in 1975, as its margin says. The black, brown, blue and green detail is the map of 1951 (photographs of about 1950); anything printed in purple was added in 1975 and is not evidence for 1951."
  },
  {
   "id": "overlay:victor:usgs-1894-125000",

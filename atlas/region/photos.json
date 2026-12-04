@@ -11443,8 +11443,8 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-01",
-  "notes": "Seen: taken from beside a low timber trestle on a curve between granite walls: a framed bent with raking posts, about one storey high, over a bed of boulders; guard rails inside the running rails; two water barrels on platforms at the deck's edge; a telegraph pole. A board on the end of a cap reads '19D'. No lettering on the plate. Which crossing this is has not been settled: the board suggests the fourth bridge in the railway's mile 19, which would be in the Narrows.",
+  "updated": "2026-12-03",
+  "notes": "Seen: taken from beside a low timber trestle on a curve between granite walls: a framed bent with raking posts, about one storey high, over a bed of boulders; guard rails inside the running rails; two water barrels on platforms at the deck's edge; a telegraph pole. A board on the end of a cap reads '19D'. No lettering on the plate. Which crossing this is has not been settled: the board suggests the fourth bridge in the railway's mile 19, which would be in the Narrows. A search of the whole canyon line on 3 Dec 2026 did not place it; it is probably not the trestle in McClure's 'Narrows' view, which curves the other way under a lower far slope.",
   "holder": "Denver Public Library, Western History Collection",
   "call_number": "X-22240",
   "url": "https://digital.denverlibrary.org/nodes/view/1072559",
@@ -11801,8 +11801,8 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-01",
-  "notes": "Seen: four men with a push car on the track beside a cliff; beyond a large boulder the track curves left onto a timber trestle of seven or eight framed bents, about as high as two men, across the creek, under wooded crags. Lettered on the plate: '461. PHANTOM CANON ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' Which crossing this is has not been settled.",
+  "updated": "2026-12-03",
+  "notes": "Seen: four men with a push car on the track beside a cliff; beyond a large boulder the track curves left onto a timber trestle of seven or eight framed bents, about as high as two men, across the creek, under wooded crags. Lettered on the plate: '461. PHANTOM CANON ON THE F. & C. C. RY. PHOTO BY L. C. McCLURE, DENVER.' A camera fit of 3 Dec 2026 puts it at the third of the Narrows' four crossings, the camera on the track north of the second, looking north-north-west: fairly sure.",
   "holder": "Denver Public Library, Western History Collection",
   "call_number": "MCC-461",
   "url": "https://digital.denverlibrary.org/nodes/view/1123228",
@@ -11816,7 +11816,9 @@
   "thumb": "img/collection/t/dpl-mcc-461.jpg",
   "w": 1795,
   "h": 2200,
-  "shows": [],
+  "shows": [
+   "place:fcc-narrows-crossing-3"
+  ],
   "topics": [
    "Florence and Cripple Creek",
    "trestle",
@@ -11828,7 +11830,15 @@
    "form": "photograph",
    "library": true,
    "library_batch": "2026-12-01-phantom-canyon",
-   "source_file": "research/library/phantom-canyon/dpl-mcc-461.jpg"
+   "source_file": "research/library/phantom-canyon/dpl-mcc-461.jpg",
+   "places": [
+    {
+     "place": "place:fcc-narrows-crossing-3",
+     "name": "The Narrows, creek crossing 3 of 4 (Florence and Cripple Creek)",
+     "how": "probable",
+     "note": "Tied to this crossing by a camera fit against the lidar, 3 December 2026."
+    }
+   ]
   }
  },
  {
@@ -11841,8 +11851,8 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-01",
-  "notes": "Seen: the motor road on the old grade, curving round the foot of a cliff with a car on it; a plank bridge with new white railings in the right foreground and, a few hundred feet on, a second bridge on timber bents across the creek, also railed for the road. No lettering on the print. The railway had been taken up by then; whether these are its timber spans re-decked, and whether they are the pair a later book calls the Twin Bridges, is not known.",
+  "updated": "2026-12-03",
+  "notes": "Seen: the motor road on the old grade, curving round the foot of a cliff with a car on it; a plank bridge with new white railings in the right foreground and, a few hundred feet on, a second bridge on timber bents across the creek, also railed for the road. No lettering on the print. The railway had been taken up by then; whether these are its timber spans re-decked, and whether they are the pair a later book calls the Twin Bridges, is not known. A search of the canyon on 3 Dec 2026, trying each pair of crossings that lie close together, did not place it.",
   "holder": "Pikes Peak Library District, Special Collections",
   "call_number": "102-11424",
   "url": "https://digitalcollections.ppld.org/nodes/view/476640",

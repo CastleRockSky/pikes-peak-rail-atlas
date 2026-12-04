@@ -10,7 +10,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 
 | Structure | Years | Position | Good to | Faces | Detailed model |
 |---|---|---|---|---|---|
-| Strong mine | 1900 to ? | inferred | 50 ft |  |  |
+| Strong mine | 1900 to ? | inferred | 20 ft |  |  |
 | Indep. No.1 mine | 1900 to ? | inferred | 60 ft |  |  |
 | Indep. mill | 1908 to ? | inferred | 150 ft |  |  |
 | Portland 1 mine | 1900 to ? | inferred | 100 ft |  |  |
@@ -202,7 +202,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | Bray Block | 1900 to ? | measured | 12 ft |  |  |
 | Diamond Saloon building | 1900 to ? | measured | 12 ft |  |  |
 | Water tank in the Florence and Cripple Creek yard | 1908 to ? | measured | 15 ft |  |  |
-| The Strong mine's trestle over the Florence and Cripple Creek yard tracks | 1900 to ? | inferred | 30 ft |  |  |
+| The Strong mine's bridge, later trestle, over the Florence and Cripple Creek yard tracks | 1900 to ? | inferred | 14 ft |  |  |
 | Florence and Cripple Creek crossing of the North Fork of Wilson Creek, east of the yard (a trestle, by the newspapers; buried) | 1894 to 1915 | conjecture | 150 ft |  |  |
 | Gully crossed at the east throat of the Florence and Cripple Creek yard (trestle or fill, not known) | 1894 to 1915 | conjecture | 100 ft |  |  |
 | Florence and Cripple Creek crossing of the South Fork of Wilson Creek (now a road fill; a trestle by a later guide) | 1894 to 1915 | inferred | 100 ft |  |  |
@@ -239,9 +239,9 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 
 **Strong mine**
 
-- Ore-loading trestle: ore house d on a 'trestle' from the south (1908, 1919): **inferred**. Sanborn panels are not fitted to the ground; placed at the mine. Not placed on its own: it is known only to be at this site; allow 150 ft.
 - Short line's planned crossing over the f&cc 'on the strong claim' (1900-01): **conjecture**. A research helper item 6, from the Victor Record via a research helper. Not placed on its own: it is known only to be at this site; allow 400 ft.
-- Tall frame on a dump, 150 ft from this point (about 38.711511, -105.137598): not reconciled: **conjecture**. Seen by a research helper on an aerial photograph of 2019 and on the lidar on 1 Dec 2026; not seen by the atlas's editor. A tall frame casting a long shadow on a dump, good to about 30 ft. It stands 150 ft from this mine's point, which is given as good to 50 ft from the mine's fitted Sanborn plans. Either the point is further off than stated or the frame stands over another shaft; which is not known. Reading the Strong's plan of 1908 against the lidar would settle it.
+- Tall frame standing today on a rock pile over the old railway yard (about 38.711511, -105.137598): not the mine's shaft of 1900 to 1919: **conjecture**. A tall frame seen by a research helper on an aerial photograph of 2019; not seen by the atlas's editor. It stands 135 to 150 ft from the shaft and about 26 ft lower, on a steep rock pile about 21 ft high and 50 by 65 ft across, which lies across the old Florence and Cripple Creek yard where the mine's plan of 1908 draws the main track. So the pile was made after the tracks were lifted, and the frame is not over the shaft the Sanborn plans draw. No plan of 1900 to 1919, the map of 1903 or the map of 1951 shows a shaft there. What it is, a later shaft's headframe, a loading tower or a frame moved here, is not known.
+- Retaining wall lettered 'bulk head', 30 ft high, along the north side of the yard (1900): **inferred**. Lettered twice on the mine's plan of August 1900 with heights of 30 ft on its north and 0 on its south; about 419 ft long, from about 38.711771, -105.138282 to 38.711594, -105.136831, good to about 12 ft. A bank 33 ft high stands along that line on the lidar today.
 
 **Indep. No.1 mine**
 
@@ -510,7 +510,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 - **Bray Block** (measured): A two-storey decorated brick store on the north side of Victor Avenue between 3rd and 4th Streets. It still stands, but which of two narrow fronts it is, and so what the old maps show for it, is not settled. As the Sanborn sheets of 1900, 1908, 1919 draw it at No. 311 Victor Avenue: brick, two storeys. Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 3) by a research helper, ...
 - **Diamond Saloon building** (measured): A two-storey altered storefront on the north side of Victor Avenue, west of the Bray Block. It still stands; which old front it is is not settled. As the Sanborn sheets of 1900, 1908, 1919 draw it at No. 313 Victor Avenue: brick, two storeys. Position: the outline traced off the Sanborn sheet of Aug 1919 (sheet 3) by a research helper, the sheet put on the ground by the present street corners ...
 - **Water tank in the Florence and Cripple Creek yard** (measured): A water tank between the yard tracks east of the depot, lettered 'W. TANK' on the Sanborn sheet of December 1908 (sheet 3) and 'WATER TANK' in August 1919: a circle about 20 ft across. Put on the ground by the present street corners (fits of about 7 ft RMS); the two editions agree within 3 ft. That it was this railway's is inferred from its place between the railway's yard tracks.
-- **The Strong mine's trestle over the Florence and Cripple Creek yard tracks** (inferred): A frame trestle drawn on the Sanborn sheet of August 1900 (sheet 3) from a building north of the tracks south across them to a 'Rock Dump.', about 65 ft long on the sheet at its east edge (it may run on beyond the edge); the sheet of December 1908 letters a 'TRESTLE' here. It is the mine's, not the railway's. The Victor Daily Record, as a helper read it, has a Strong mine trestle near the east ...
+- **The Strong mine's bridge, later trestle, over the Florence and Cripple Creek yard tracks** (inferred): A frame trestle drawn on the Sanborn sheet of August 1900 (sheet 3) from a building north of the tracks south across them to a 'Rock Dump.', about 65 ft long on the sheet at its east edge (it may run on beyond the edge); the sheet of December 1908 letters a 'TRESTLE' here. It is the mine's, not the railway's. The Victor Daily Record, as a helper read it, has a Strong mine trestle near the east ...
 - **Florence and Cripple Creek crossing of the North Fork of Wilson Creek, east of the yard (a trestle, by the newspapers; buried)** (conjecture): Where the railway crossed the North Fork of Wilson Creek at the east end of its Victor yard, as the USGS map of 1903, correctly placed, draws it. The Victor papers of 1899 and 1900, as helpers read them, speak of 'the trestle at the east end of the F. & C. C. yards' and 'the F. & C. C. trestle east of town', and of the Short Line planning to cross the gulch on a trestle 'just north of' it. That ...
 - **Gully crossed at the east throat of the Florence and Cripple Creek yard (trestle or fill, not known)** (conjecture): A side gully that the railway crossed at the east end of its yard, read from the stream drawn on the USGS map of 1903 and the shape of the ground on the lidar. Whether the railway had a trestle or a fill here is not known; it is the second candidate for the newspapers' 'trestle at the east end of the F. & C. C. yards'. Now under the highway fill and a dump. Allow 100 ft.
 - **Florence and Cripple Creek crossing of the South Fork of Wilson Creek (now a road fill; a trestle by a later guide)** (inferred): Where the railway crossed the South Fork of Wilson Creek at the east end of the loop south-east of Victor, 1.7 miles from the depot by the line. The USGS map of 1903, correctly placed, draws the crossing, and Phantom Canyon Road crosses here on a fill 65 to 130 ft across that stands 7 ft above the creek bed just upstream and 27 ft above it just downstream (1 m lidar). That the railway crossed ...
@@ -570,7 +570,7 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 |---|---|---|
 | USGS Pikes Peak, 1:125,000, 1894 | 1894 | 700 ft |
 | USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909) | 1901 | 200 ft |
-| USGS Cripple Creek South, 1:24,000, 1951 | 1951 | 40 ft |
+| USGS Cripple Creek South, 1:24,000, 1951, photorevised 1975 | 1951 | 40 ft |
 | Shaded ground (1 m lidar) | 2026 | 5 ft |
 | Local relief (1 m lidar): banks, grades and foundations | 2026 | 5 ft |
 
