@@ -162,5 +162,76 @@
   "url": "https://www.loc.gov/collections/chronicling-america/",
   "date": "1901/1909",
   "accessed": "2026-12-03"
+ },
+ {
+  "id": "source:air-imagery-cameron-2010-2023",
+  "kind": "aerial photograph",
+  "title": "Air imagery of Cameron and Pinnacle Park read by a research helper on 4 December 2026: a 0.3 m photograph of 11 September 2010 (Microsoft, served in Esri's World Imagery Wayback release of 20 February 2014; the date is from the service's own record); the National Agriculture Imagery Program's photographs of 4 September 2011, 26 September 2013 and later years to 10 October 2023; Landsat scenes of 1999 to 2013 (30 m, used only for dating); and the Shuttle radar's ground heights of February 2000",
+  "holder": "Esri; U.S. Department of Agriculture; U.S. Geological Survey; NASA",
+  "url": "https://livingatlas.arcgis.com/wayback/",
+  "date": "2010/2023",
+  "accessed": "2026-12-04"
+ },
+ {
+  "id": "source:pre-mining-height-model",
+  "kind": "terrain",
+  "title": "A one-arc-second height model of the ground before the modern mine (public tile N38W106, as served in the 'skadi' set of open terrain tiles). It shows no mining and agrees with the contours of 1950 to 6 to 27 ft, so it was made from the old contour maps, not from the radar flight of 2000. Used by a research helper on 4 December 2026 to draw skylines the mine has since removed",
+  "holder": "U.S. Geological Survey data, served as open terrain tiles",
+  "url": "https://registry.opendata.aws/terrain-tiles/",
+  "date": "undated (ground as about 1950)",
+  "accessed": "2026-12-04"
+ },
+ {
+  "id": "source:dpl-x-609-view",
+  "kind": "photograph",
+  "title": "Denver Public Library, Western History Collection, X-609, 'View of Pinnacle Park in Cripple Creek district' (the project's copy, looked at and measured)",
+  "holder": "Denver Public Library",
+  "date": "1900/1910",
+  "accessed": "2026-12-04"
+ },
+ {
+  "id": "source:electrical-worker-1900-09",
+  "kind": "journal",
+  "title": "The Electrical Worker (journal of the International Brotherhood of Electrical Workers), September 1900: letter from Cripple Creek of 3 September 1900; read on the page by a research helper on 4 December 2026",
+  "holder": "Internet Archive (scan)",
+  "url": "https://archive.org/details/Electrical_Workers_Journal_1900-09",
+  "date": "1900-09",
+  "accessed": "2026-12-04"
+ },
+ {
+  "id": "source:mcgraw-street-railway-investments-1905",
+  "kind": "book",
+  "title": "American Street Railway Investments (McGraw, 1905), p. 19: the Colorado Springs and Cripple Creek District Railway; read on the page by a research helper on 4 December 2026 and by the atlas's editor",
+  "holder": "Internet Archive (scan)",
+  "url": "https://archive.org/details/mcgrawelectricr00jourgoog",
+  "date": "1905",
+  "accessed": "2026-12-04"
+ },
+ {
+  "id": "source:emj-1904-08-11-pinnacle-park",
+  "kind": "journal",
+  "title": "Engineering and Mining Journal 78, no. 6 (11 August 1904): the picnic at Pinnacle Park for the sufferers by the Independence explosion; read on the page by a research helper on 4 December 2026",
+  "holder": "Internet Archive (scan)",
+  "url": "https://archive.org/details/sim_engineering-and-mining-journal_1904-08-11_78_6",
+  "date": "1904-08-11",
+  "accessed": "2026-12-04"
+ },
+ {
+  "id": "source:colorado-bls-biennial-1901-02",
+  "kind": "report",
+  "title": "Colorado Bureau of Labor Statistics, Eighth Biennial Report, 1901-1902, p. 321: Labor Day 1902 at Pinnacle Park; read on the page by a research helper on 4 December 2026",
+  "holder": "Internet Archive (scan)",
+  "url": "https://archive.org/details/biennialreport26statgoog",
+  "date": "1902",
+  "accessed": "2026-12-04"
+ },
+ {
+  "id": "source:trans-mississippi-programme-1901-archived-transcript",
+  "kind": "web page",
+  "title": "Program of the Trans-Mississippi Commercial Congress, Cripple Creek, July 1901, pp. 54-55, as transcribed by Linda Irene Tingvik (cripplecreekrailroads.com), read in full in the Internet Archive's copy of 24 June 2021 by two research helpers on 4 December 2026. A transcription: no scan of these pages was found. The site asks permission before copying; quoted briefly only",
+  "holder": "Linda Irene Tingvik (transcription)",
+  "url": "https://web.archive.org/web/20210624081803/http://cripplecreekrailroads.com/01main/history/articles/1901-07-trans-mississ-p54_pinnacle-park.php",
+  "date": "1901-07",
+  "accessed": "2026-12-04"
  }
 ]

@@ -624,12 +624,16 @@
     "type": "LineString",
     "coordinates": [
      [
-      -105.130954,
-      38.745633
+      -105.130229,
+      38.745778
      ],
      [
-      -105.13024,
-      38.745778
+      -105.13044,
+      38.745658
+     ],
+     [
+      -105.130567,
+      38.745585
      ]
     ]
    },
@@ -639,8 +643,8 @@
     "valid_from": 1900,
     "valid_to": 1915,
     "grade": "inferred",
-    "error_ft": 120,
-    "basis": "The park's rustic footbridge over the railways, at its entrance from the town. The USGS map of 1903 draws a heavy bar about 210 ft long across both tracks here, its north-east end about 60 ft from the line of Acacia Avenue; that bar is what is placed, from about 38.745633, -105.130954 to 38.745778, -105.130240, good to about 120 ft. That the bar is the footbridge is inferred: a library's caption to a photograph of 1900 says the bridge joined the two halves of the park over the parallel tracks, and the program of July 1901 (a transcription) speaks of 'a magnificent rustic bridge of three spans, fifty feet in height'. The photograph of 1900 (Pikes Peak Library District 001-5301) shows two rustic arches, one over the track, which lies in a shallow cut 5 to 6 ft deep, and one over a graded strip beside it, with towers and flagpoles. Scaled from an assumed arch span, the deck stood 21 to 30 ft above the rail, the towers 28 to 38 ft and the flagpoles' tips 40 to 56 ft: so the '50 ft' was most likely to the flagpoles and not a clearance over the tracks. The sources do not agree on the number of spans and tracks (three in the program, two arches in 1900, two tracks on the 1903 map). It crossed the Midland Terminal at about the railway's station 66+20; the railway's own track map of about 1915 to 1920 draws nothing here, so it had gone by then. The site is under 85 to 125 ft of mine dump. Added later on 3 Dec 2026: against the park as the plat of 1900 outlines it, placed from the plat at full size, this bar lies inside the park, about 260 ft along the railway from where the line enters it at the north-west. The plat itself draws no bridge. The bar is taken from the 1903 map's railway detail, which is rightly placed; the remark above about Acacia Avenue rests on that map's streets, which are 275 ft too far south, and by the plat Acacia Avenue meets the railway about 38.7469, -105.1318, north-west of the bridge. Note of 3 Dec 2026, from a survey of the lidar: the bridge's site is about 350 ft inside the toe of the dumps, under about 87 ft of waste. Depths of dump are the lidar less the ground of 1950 read from the USGS sheet's 20 ft contours, good to 15 to 30 ft.",
+    "error_ft": 80,
+    "basis": "The park's rustic footbridge over the railways, at its entrance from the town. The USGS map of 1903 draws a heavy bar about 210 ft long across both tracks here, its north-east end about 60 ft from the line of Acacia Avenue; that bar is what is placed, from about 38.745633, -105.130954 to 38.745778, -105.130240, good to about 120 ft. That the bar is the footbridge is inferred: a library's caption to a photograph of 1900 says the bridge joined the two halves of the park over the parallel tracks, and the program of July 1901 (a transcription) speaks of 'a magnificent rustic bridge of three spans, fifty feet in height'. The photograph of 1900 (Pikes Peak Library District 001-5301) shows two rustic arches, one over the track, which lies in a shallow cut 5 to 6 ft deep, and one over a graded strip beside it, with towers and flagpoles. Scaled from an assumed arch span, the deck stood 21 to 30 ft above the rail, the towers 28 to 38 ft and the flagpoles' tips 40 to 56 ft: so the '50 ft' was most likely to the flagpoles and not a clearance over the tracks. The sources do not agree on the number of spans and tracks (three in the program, two arches in 1900, two tracks on the 1903 map). It crossed the Midland Terminal at about the railway's station 66+20; the railway's own track map of about 1915 to 1920 draws nothing here, so it had gone by then. The site is under 85 to 125 ft of mine dump. Added later on 3 Dec 2026: against the park as the plat of 1900 outlines it, placed from the plat at full size, this bar lies inside the park, about 260 ft along the railway from where the line enters it at the north-west. The plat itself draws no bridge. The bar is taken from the 1903 map's railway detail, which is rightly placed; the remark above about Acacia Avenue rests on that map's streets, which are 275 ft too far south, and by the plat Acacia Avenue meets the railway about 38.7469, -105.1318, north-west of the bridge. Note of 3 Dec 2026, from a survey of the lidar: the bridge's site is about 350 ft inside the toe of the dumps, under about 87 ft of waste. Depths of dump are the lidar less the ground of 1950 read from the USGS sheet's 20 ft contours, good to 15 to 30 ft. Redrawn on 4 Dec 2026. A research helper scaled the photograph of 1900 from the rails' gauge where they pass under the bridge: two round log arches, each about 18 ft clear, their crowns about 19 ft over the rail, the handrail 25 ft, the tower caps 30 ft and the flagpole tips about 42 ft (all to 15 or 20 per cent); the towers' outer faces about 57 ft apart; with the stair and lower landing on the town side about 120 ft in all. So 'fifty feet in height' is the flagpoles, and the bridge had two spans in 1900, as a second view in the program of 1901 also shows; the program's 'three spans' is not borne out. The map's bar was read again: it ends sharply on the town side at the point now drawn, runs nearly square to the tracks (about 84 degrees, not 62), and is 130 to 210 ft long as drawn. The line drawn is the photograph's 120 ft, from the map's town end. The track is under the south-western arch and a graded strip under the north-eastern one.",
     "sources": [
      "source:usgs-pp54-plate1",
      "source:ppld-001-5301-caption",
@@ -649,7 +653,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "notes": "From research/victor/v68-pinnacle-park.md. A footbridge for the park, not a railway's bridge. valid_from is the photograph's year (an architect is said to have asked bids for it in July 1899, second-hand); valid_to is only 'gone by the railway's track map of about 1915 to 1920'.",
     "place": "place:cameron",
     "kind": "other",
@@ -657,7 +661,11 @@
     "material": "timber",
     "use": "footbridge over railway tracks",
     "dims": {
-     "length_ft": 210
+     "length_ft": 120,
+     "arch_clear_ft": 18,
+     "towers_apart_ft": 57,
+     "deck_rail_above_track_ft": 25,
+     "flagpole_tips_above_track_ft": 42
     }
    }
   },
@@ -3971,6 +3979,219 @@
     "kind": "other",
     "placeholder": false,
     "use": "edge of modern mine dumps"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.130684,
+      38.744552
+     ],
+     [
+      -105.130502,
+      38.744485
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:pinnacle-park-bear-dens",
+    "name": "Pinnacle Park's bear dens (stone wall with a row of den mouths, standing until 2012)",
+    "valid_to": 2012,
+    "grade": "inferred",
+    "error_ft": 20,
+    "basis": "An air photograph of 11 September 2010 (0.3 m) shows a pale stone wall about 58 ft long with a row of dark openings about 11 ft apart, facing south-south-west, standing among young spruce with the mine's bare ground 60 to 100 ft away and a long straight conveyor 150 to 200 ft to the west. A research helper counts six openings; the atlas's editor, looking at the enlargement, is sure of five and thinks a sixth likely. Nothing on the picture names it. That it is the park's bear dens is inferred from three things that agree: Steven Veatch's photographs of 1 August 2010, six weeks earlier (second-hand, seen on a slide), show a mortared stone wall with arched den mouths among young spruce with the mine's heaps and a conveyor close behind; the government map of 1903 draws a small building 23 ft from this spot, on the uphill side of the tracks; and the program of 1901 puts the bear pit on that side. The wall is on the south edge of the park as the plat of 1900 outlines it. The photograph of 4 September 2011 still shows it, faintly; that of 26 September 2013 shows fresh dump over it. Coarser satellite pictures show the meadow 150 ft to the north green until 17 October 2012 and bare by 6 June 2013, so the dens were very likely covered in that winter; they may have been taken down before the ground was covered. The place is good to about 20 ft: the 2010 picture agrees with the 2011 one to 3 to 6 ft and with the lidar to about 10 ft.",
+    "sources": [
+     "source:air-imagery-cameron-2010-2023",
+     "source:usgs-pp54-plate1",
+     "source:lidar-3dep"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-04",
+    "notes": "From research/victor/v74-features.json (v74:dens-wall). Built with the park, about 1900 to 1901: no building date has been read at a source, so none is given. Today under about 220 ft of mine waste (the radar heights of 2000 against the lidar). The air photographs are not held or shown.",
+    "place": "place:cameron",
+    "kind": "other",
+    "placeholder": false,
+    "use": "bear dens of an amusement park",
+    "dims": {
+     "length_ft": 58
+    },
+    "material": "mortared rubble stone, brick arches (from the photographs of 2010)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.13043,
+       38.745976
+      ],
+      [
+       -105.130209,
+       38.746133
+      ],
+      [
+       -105.130444,
+       38.746337
+      ],
+      [
+       -105.130665,
+       38.74618
+      ],
+      [
+       -105.13043,
+       38.745976
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:pinnacle-park-dancing-pavilion",
+    "name": "Pinnacle Park's dancing pavilion (inferred: the largest building the map of 1903 draws in the park)",
+    "valid_from": 1900,
+    "valid_to": 1910,
+    "grade": "inferred",
+    "error_ft": 80,
+    "basis": "The government map of 1903 draws its largest building in the park here, about 120 by 60 ft as drawn, its long side along the tracks, 80 to 130 ft north-east of them and about 130 ft north-west of the footbridge's town end. That it is the dancing pavilion is inferred: the program of July 1901 (a transcription) gives a pavilion 85 by 100 ft, the largest thing in the park, and pictures it with Pikes Peak behind; the photograph 'View of Pinnacle Park' shows one large building with two pyramid-roofed lanterns. The outline is the map's, which is not to scale for single buildings.",
+    "sources": [
+     "source:usgs-pp54-plate1",
+     "source:trans-mississippi-programme-1901-transcript",
+     "source:dpl-x-609-view"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-04",
+    "notes": "From research/victor/v75-structures.json (v75:dancing-pavilion). Years are the park's: laid out by 1900, given up as a resort by April 1910; this building's own dates are not known. Today under the mine's dumps.",
+    "place": "place:cameron",
+    "kind": "building",
+    "placeholder": false,
+    "use": "dancing pavilion",
+    "dims": {
+     "note": "85 by 100 ft by the program of 1901"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.129604,
+       38.745458
+      ],
+      [
+       -105.129501,
+       38.745531
+      ],
+      [
+       -105.129887,
+       38.745865
+      ],
+      [
+       -105.12999,
+       38.745793
+      ],
+      [
+       -105.129604,
+       38.745458
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:pinnacle-park-cafe-row",
+    "name": "Long building south-east of the pavilion in Pinnacle Park (a guess: the cafe and buffet)",
+    "valid_from": 1900,
+    "valid_to": 1910,
+    "grade": "conjecture",
+    "error_ft": 80,
+    "basis": "The map of 1903 draws a long narrow building, about 165 by 40 ft as drawn, north-east of the tracks and 160 to 300 ft south-east of the pavilion. The program of 1901 (a transcription) has a buffet between the pavilion and a cafe of 40 by 60 ft. That this is them is a guess; it could as well be the grandstand.",
+    "sources": [
+     "source:usgs-pp54-plate1",
+     "source:trans-mississippi-programme-1901-transcript"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-04",
+    "notes": "From research/victor/v75-structures.json (v75:cafe-and-buffet). Years are the park's: laid out by 1900, given up as a resort by April 1910; this building's own dates are not known. Today under the mine's dumps.",
+    "place": "place:cameron",
+    "kind": "building",
+    "placeholder": false,
+    "use": "not known; perhaps cafe and buffet"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.128853,
+     38.745734
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:pinnacle-park-carousel",
+    "name": "Many-sided pavilion at the park's south-east corner (a guess: the carousel)",
+    "valid_from": 1900,
+    "valid_to": 1910,
+    "grade": "conjecture",
+    "error_ft": 150,
+    "basis": "The photograph 'View of Pinnacle Park' shows a many-sided pavilion with a lantern at its left. From the camera direction fitted to that picture its line runs here, where the map of 1903 draws a small building 115 ft further on. The program of 1901 puts a carousel pavilion 'in the southeast corner'. The direction is fair; the distance along it is loose, and the camera's own place is not settled. It falls about 130 ft outside the park as the plat of 1900 outlines it.",
+    "sources": [
+     "source:dpl-x-609-view",
+     "source:usgs-pp54-plate1",
+     "source:trans-mississippi-programme-1901-transcript",
+     "source:pre-mining-height-model"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-04",
+    "notes": "From research/victor/v75-structures.json (v75:carousel-pavilion). Years are the park's: laid out by 1900, given up as a resort by April 1910; this building's own dates are not known. Today under the mine's dumps.",
+    "place": "place:cameron",
+    "kind": "building",
+    "placeholder": false,
+    "use": "not known; perhaps the carousel pavilion"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.12868,
+     38.74418
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:building-with-two-stacks",
+    "name": "Building with two tall stacks beside the tracks south-east of the park (power house or mine boiler house: not settled)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 100,
+    "basis": "The map of 1903 draws a hatched building with dump marks here, beside the tracks just south-east of the park, and the map from photographs of 1950 letters 'Cameron Mine' within 160 ft. In the photograph 'View of Pinnacle Park' two tall stacks stand behind the many-sided pavilion, and from the camera direction fitted to that picture their line runs through this building. The library's caption calls the stacks the Short Line's power house, and Engineering News of 1902 puts a steam plant at Cameron; the map's dump marks and the later name point to a mine's boiler house. Which it was is not settled.",
+    "sources": [
+     "source:usgs-pp54-plate1",
+     "source:dpl-x-609-view",
+     "source:usgs-cripple-creek-24k-first-printing-1954",
+     "source:engineering-news-1902-05-01-short-line",
+     "source:pre-mining-height-model"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-04",
+    "notes": "From research/victor/v75-structures.json (v75:stacks-building). Years are the park's: laid out by 1900, given up as a resort by April 1910; this building's own dates are not known. Today under the mine's dumps.",
+    "place": "place:cameron",
+    "kind": "building",
+    "placeholder": false,
+    "use": "steam plant: a power house or a mine's boiler house"
    }
   }
  ]
