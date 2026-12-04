@@ -12,7 +12,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "place": "place:victor",
   "kind": "usgs-topo",
   "date": "1951",
@@ -31,7 +31,7 @@
    "method": "reprojection",
    "note": "as published; the year is the edition in the file name, not the survey"
   },
-  "notes": "Corrected on 3 Dec 2026: the Cripple Creek printing held is the map of 1951 photorevised in 1975, as its margin says. The black, brown, blue and green detail is the map of 1951 (photographs of about 1950); anything printed in purple was added in 1975 and is not evidence for 1951."
+  "notes": "Corrected on 3 Dec 2026: the Cripple Creek printing held is the map of 1951 photorevised in 1975, as its margin says. The black, brown, blue and green detail is the map of 1951 (photographs of about 1950); anything printed in purple was added in 1975 and is not evidence for 1951. Checked on 4 Dec 2026: the mine names the atlas cites from this sheet (Portland, Ajax, Last Dollar, Vindicator, Golden Cycle, Cresson, Elkton) are all on the first printing of 1954 too. The first printing also letters 'Ruins' in two places near the Portland and the Elkton that this revised printing drops; not yet followed up."
  },
  {
   "id": "overlay:victor:usgs-1894-125000",

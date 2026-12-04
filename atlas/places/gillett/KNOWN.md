@@ -113,7 +113,7 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 | Sanborn insurance sheet, 1900 | 1900 | 10 ft |
 | USGS Pikes Peak, 1:125,000, edition of 1901 (reprinted 1909) | 1901 | 200 ft |
 | Sanborn insurance sheet, 1908 | 1908 | 10 ft |
-| USGS Cripple Creek North and Pikes Peak, 1:24,000, 1951, photorevised 1985 | 1951 | 40 ft |
+| USGS Cripple Creek North and Pikes Peak, 1:24,000, 1951, first printings | 1951 | 40 ft |
 | Aerial photograph, 29 October 1953 (Army Map Service, frame 133-2193) | 1953 | 115 ft |
 | Aerial photograph, 17 September 1962 (USGS, frame FR-18-19) | 1962 | 50 ft |
 | USGS Cripple Creek North and Pikes Peak, 1:24,000, 1994 | 1994 | 40 ft |

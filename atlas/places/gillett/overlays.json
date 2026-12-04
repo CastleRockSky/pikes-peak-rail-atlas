@@ -268,19 +268,19 @@
  },
  {
   "id": "overlay:gillett:usgs-1951",
-  "name": "USGS Cripple Creek North and Pikes Peak, 1:24,000, 1951, photorevised 1985",
+  "name": "USGS Cripple Creek North and Pikes Peak, 1:24,000, 1951, first printings",
   "valid_from": 1951,
   "valid_to": 1951,
   "grade": "measured",
   "error_ft": 40,
-  "basis": "Reprojected from the USGS GeoTIFF with the NAD27 shift applied. ",
+  "basis": "Reprojected from the USGS GeoTIFFs (Cripple_Creek_North_400737_1951_24000.tif and Pikes_Peak_234099_1951_24000.tif) with the NAD27 shift applied.",
   "sources": [
    "source:usgs-topo"
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-03",
-  "notes": "From aerial photographs of about 1947-49: the last buildings, the lake below the Monte Carlo and the reservoirs, before the 1965 flood. Corrected on 3 Dec 2026: the Cripple Creek printing held is the map of 1951 photorevised in 1985, as its margin says. The black, brown, blue and green detail is the map of 1951 (photographs of about 1950); anything printed in purple was added in 1985 from photographs of 1983 and is not evidence for 1951.",
+  "updated": "2026-12-04",
+  "notes": "From aerial photographs of 1950, field-checked in 1951 (the sheets' own margins): the last buildings, the lake below the Monte Carlo and the reservoirs, before the 1965 flood. Both halves are first printings: Pikes Peak (file copy stamped 1962) east of 105 07 30 W and Cripple Creek North (imprint 1954) west of it. Until 4 Dec 2026 the western strip was cut from the printing photorevised in 1985 and showed purple detail of 1983; it was recut that day. The western strip is paler, the scan being of a faded copy.",
   "place": "place:gillett",
   "kind": "usgs-topo",
   "date": "1951",
@@ -303,7 +303,7 @@
    "viewer": {
     "year": "1951",
     "title": "USGS Cripple Creek North and Pikes Peak, 1:24,000, 1951",
-    "note": "From aerial photographs of about 1947-49: the last buildings, the lake below the Monte Carlo and the reservoirs, before the 1965 flood.",
+    "note": "From aerial photographs of 1950, field-checked in 1951 (the sheets' own margins): the last buildings, the lake below the Monte Carlo and the reservoirs, before the 1965 flood.",
     "file": "img/usgs-1951.jpg"
    }
   }

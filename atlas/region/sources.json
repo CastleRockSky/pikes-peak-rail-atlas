@@ -9,7 +9,7 @@
  {
   "id": "source:usgs-topo",
   "kind": "map series",
-  "title": "USGS historical topographic maps: Pikes Peak 1894 and 1901, Cripple Creek North 1951 and 1994",
+  "title": "USGS historical topographic maps: Pikes Peak 1894 and 1901, Cripple Creek North 1951 and 1994 The Pikes Peak sheet of 1951 held is the first printing (photographs 1950, field check 1951); the Cripple Creek North sheet of 1951 held is photorevised 1985.",
   "holder": "U.S. Geological Survey"
  },
  {
@@ -184,7 +184,7 @@
  {
   "id": "source:usgs-big-bull-mountain-1951",
   "kind": "map",
-  "title": "U.S. Geological Survey, Big Bull Mountain, Colo., 7.5-minute topographic map, 1:24,000, 1951 (Historical Topographic Map Collection)",
+  "title": "U.S. Geological Survey, Big Bull Mountain, Colo., 7.5-minute topographic map, 1:24,000, 1951 (Historical Topographic Map Collection) The printing held is photorevised 1984 (purple detail from photographs of 1983); what the atlas cites from it is in the black and blue of 1951 (checked 4 Dec 2026). No first printing is held.",
   "holder": "U.S. Geological Survey; copy in research/maps/usgs/",
   "date": "1951",
   "accessed": "2026-11-25"
@@ -216,7 +216,7 @@
  {
   "id": "source:usgs-cripple-creek-north-1951",
   "kind": "map",
-  "title": "U.S. Geological Survey, Cripple Creek North, Colo., 7.5-minute topographic map, 1:24,000, 1951 (and the 1994 edition for comparison)",
+  "title": "U.S. Geological Survey, Cripple Creek North, Colo., 7.5-minute topographic map, 1:24,000, 1951 (and the 1994 edition for comparison) The printing held is photorevised 1985 (purple detail from photographs of 1983); the first printing (photographs 1950, field check 1951, imprint 1954) is held beside it, and what the atlas cites is on that first printing (checked 4 Dec 2026).",
   "holder": "U.S. Geological Survey; copies in research/maps/usgs/",
   "date": "1951",
   "accessed": "2026-11-25"
