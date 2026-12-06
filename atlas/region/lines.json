@@ -28179,7 +28179,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "notes": "From Poor's 1902: chartered 13 April 1897 as the Cripple Creek District Railway, present name adopted 17 November 1897; the electric line from Cripple Creek to Victor opened 1 January 1898, the line via Anaconda 9 September 1900, 'the other lines in 1901'; main line Colorado Springs to Cripple Creek 45.82 miles; standard gauge. From Moody's 1917: leased to the Florence and Cripple Creek from the Colorado and Southern on 1 November 1911. Still from secondary sources: the opening day of 8 April 1901, and the end, about 1920, with the rails lifted by 1922 and the grade sold for a toll road, later Gold Camp Road.",
   "railway": "Colorado Springs and Cripple Creek District Railway",
   "gauge": "standard",
@@ -38672,8 +38672,8 @@
        38.749143
       ],
       [
-       -105.129098,
-       38.749244
+       -105.129122,
+       38.749198
       ],
       [
        -105.129429,
@@ -38684,12 +38684,12 @@
        38.749429
       ],
       [
-       -105.130061,
-       38.749546
+       -105.130083,
+       38.749504
       ],
       [
-       -105.130372,
-       38.749663
+       -105.130402,
+       38.749606
       ]
      ]
     },
@@ -38697,7 +38697,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 60,
-    "basis": "Mile 36 to 37 from the east end of the trace at the edge of Colorado Springs, going west, slid onto the bench. On the 1 m lidar 88% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 0.6 ft). From the OpenStreetMap trace; parts are off the grade, in tunnel or disturbed. Not settled. On 1 Dec 2026 its west 0.57 mile was cut off, at the point where the main track traced from the 1903 map meets it: beyond that point this OpenStreetMap trace ran 65 to 150 ft south of the map's main track and then down the start of the Victor branch. The line goes on in the route from Cripple Creek.",
+    "basis": "Mile 36 to 37 from the east end of the trace at the edge of Colorado Springs, going west, slid onto the bench. On the 1 m lidar 88% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 0.6 ft). From the OpenStreetMap trace; parts are off the grade, in tunnel or disturbed. Not settled. On 1 Dec 2026 its west 0.57 mile was cut off, at the point where the main track traced from the 1903 map meets it: beyond that point this OpenStreetMap trace ran 65 to 150 ft south of the map's main track and then down the start of the Victor branch. The line goes on in the route from Cripple Creek. Note of 5 Dec 2026: three vertices at its west end were moved about 20 ft to meet the line across the flat at Cameron.",
     "from_route": "routes/short-line-colorado-springs-to-cameron.json"
    },
    {
@@ -39857,12 +39857,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -105.133896,
-       38.75075
+       -105.133914,
+       38.750704
       ],
       [
-       -105.133847,
-       38.750733
+       -105.133863,
+       38.750692
       ],
       [
        -105.13376,
@@ -39885,132 +39885,132 @@
        38.750589
       ],
       [
-       -105.133254,
-       38.750573
+       -105.133279,
+       38.750524
       ],
       [
-       -105.133157,
-       38.750553
+       -105.133187,
+       38.750495
       ],
       [
-       -105.13306,
-       38.750527
+       -105.133092,
+       38.750465
       ],
       [
-       -105.132963,
-       38.750498
-      ],
-      [
-       -105.132866,
-       38.750466
-      ],
-      [
-       -105.13277,
+       -105.132996,
        38.750434
       ],
       [
-       -105.132673,
-       38.750405
+       -105.132899,
+       38.750403
       ],
       [
-       -105.132576,
-       38.75038
+       -105.132802,
+       38.750372
       ],
       [
-       -105.132479,
-       38.750356
+       -105.132706,
+       38.750341
       ],
       [
-       -105.132382,
-       38.75033
+       -105.132612,
+       38.750311
       ],
       [
-       -105.132285,
-       38.750296
+       -105.132518,
+       38.750281
       ],
       [
-       -105.132188,
-       38.750263
+       -105.132423,
+       38.750251
       ],
       [
-       -105.132092,
-       38.750234
+       -105.132325,
+       38.75022
       ],
       [
-       -105.131995,
-       38.750211
+       -105.132227,
+       38.750189
       ],
       [
-       -105.131898,
-       38.750205
+       -105.132131,
+       38.750158
       ],
       [
-       -105.13179,
-       38.750206
+       -105.132038,
+       38.750128
       ],
       [
-       -105.131712,
-       38.750146
+       -105.131952,
+       38.750101
       ],
       [
-       -105.131631,
-       38.750109
+       -105.13186,
+       38.750071
       ],
       [
-       -105.131535,
-       38.750087
+       -105.131766,
+       38.750042
       ],
       [
-       -105.131438,
-       38.750061
+       -105.13168,
+       38.750014
       ],
       [
-       -105.131341,
-       38.750026
+       -105.131588,
+       38.749985
       ],
       [
-       -105.131244,
-       38.74999
-      ],
-      [
-       -105.131147,
+       -105.131493,
        38.749954
       ],
       [
-       -105.13105,
-       38.749922
+       -105.131395,
+       38.749923
       ],
       [
-       -105.130954,
-       38.749898
+       -105.131295,
+       38.749891
       ],
       [
-       -105.130861,
-       38.749892
+       -105.131196,
+       38.74986
       ],
       [
-       -105.130765,
-       38.749864
+       -105.131099,
+       38.749829
       ],
       [
-       -105.130662,
-       38.749792
+       -105.131006,
+       38.749799
       ],
       [
-       -105.130566,
-       38.749753
+       -105.130923,
+       38.749773
       ],
       [
-       -105.13047,
-       38.749709
+       -105.130828,
+       38.749742
       ],
       [
-       -105.130373,
-       38.749665
+       -105.130708,
+       38.749704
       ],
       [
-       -105.130374,
-       38.749662
+       -105.130608,
+       38.749672
+      ],
+      [
+       -105.130506,
+       38.749639
+      ],
+      [
+       -105.130403,
+       38.749607
+      ],
+      [
+       -105.130403,
+       38.749606
       ]
      ]
     },
@@ -40018,7 +40018,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 100,
-    "basis": "From the north-west corner of the town east across the Midland Terminal, 0.21 mile: traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed and set 50 ft north here to fit the lidar benches at Cameron, which draws this railway crossing the Midland Terminal's loop on the level at about 38.75063, -105.13359 and going on as the lower of the two tracks on the north side of the town, to meet the line from Colorado Springs. The Midland Terminal's own valuation sheet puts the crossing within 130 ft of that point.",
+    "basis": "From the north-west corner of the town east across the Midland Terminal, 0.21 mile: traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed and set 50 ft north here to fit the lidar benches at Cameron, which draws this railway crossing the Midland Terminal's loop on the level at about 38.75063, -105.13359 and going on as the lower of the two tracks on the north side of the town, to meet the line from Colorado Springs. The Midland Terminal's own valuation sheet puts the crossing within 130 ft of that point. Note of 5 Dec 2026: redrawn to pass through the crossing as placed from the ground (the Midland Terminal's station 91+01) and straight across the flat to the lower grade. The crossing end is measured; across the middle of the flat nothing is raised, and the line rests on the plat of 1900 and the map of 1903, which lie 0 to 50 ft north of it, and on a faint two-track band on air photographs, which may be a later road.",
     "from_route": "routes/short-line-cripple-creek-to-cameron.json"
    },
    {
@@ -40158,88 +40158,88 @@
        38.750905
       ],
       [
-       -105.135774,
-       38.750946
+       -105.135739,
+       38.750873
       ],
       [
-       -105.135684,
-       38.750981
+       -105.135678,
+       38.750875
       ],
       [
-       -105.135591,
-       38.750998
+       -105.135585,
+       38.750878
       ],
       [
-       -105.135495,
-       38.751003
+       -105.135489,
+       38.750881
       ],
       [
-       -105.135398,
-       38.751016
+       -105.135407,
+       38.75088
       ],
       [
-       -105.135301,
-       38.751023
+       -105.135311,
+       38.750876
       ],
       [
        -105.135204,
-       38.75102
+       38.750873
       ],
       [
        -105.135107,
-       38.751015
+       38.750873
       ],
       [
-       -105.13501,
-       38.751013
+       -105.134985,
+       38.750877
       ],
       [
-       -105.134913,
-       38.751004
+       -105.134892,
+       38.750887
       ],
       [
-       -105.134816,
-       38.750989
+       -105.134799,
+       38.750898
       ],
       [
-       -105.134719,
-       38.750966
+       -105.134744,
+       38.750895
       ],
       [
-       -105.134622,
-       38.750946
+       -105.134647,
+       38.750874
       ],
       [
-       -105.134525,
-       38.75093
+       -105.134554,
+       38.750853
       ],
       [
-       -105.134428,
-       38.750914
+       -105.134459,
+       38.750831
       ],
       [
-       -105.134331,
-       38.750891
+       -105.134362,
+       38.750809
       ],
       [
-       -105.134234,
-       38.750859
+       -105.134262,
+       38.750785
       ],
       [
-       -105.134138,
-       38.750823
+       -105.134161,
+       38.750762
       ],
       [
-       -105.134041,
-       38.750794
+       -105.134062,
+       38.750739
       ],
       [
-       -105.133944,
-       38.750765
+       -105.133963,
+       38.750715
       ],
       [
-       -105.133896,
-       38.75075
+       -105.133914,
+       38.750704
       ]
      ]
     },
@@ -40247,7 +40247,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 50,
-    "basis": "North up the west side of the town plat and round its north-west corner, 0.28 mile: traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed and set 50 ft north here to fit the lidar benches at Cameron, and lying within 30 to 85 ft of smooth strips on the 1 m lidar, the ground falling 2.5 to 3.3 per cent toward the crossing. The strips are measured; that this is the main track and not the Victor branch, which leaves it by a switch on the west side at about 38.74934, -105.13619, is read from the map.",
+    "basis": "North up the west side of the town plat and round its north-west corner, 0.28 mile: traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed and set 50 ft north here to fit the lidar benches at Cameron, and lying within 30 to 85 ft of smooth strips on the 1 m lidar, the ground falling 2.5 to 3.3 per cent toward the crossing. The strips are measured; that this is the main track and not the Victor branch, which leaves it by a switch on the west side at about 38.74934, -105.13619, is read from the map. Note of 5 Dec 2026: its last vertices were moved 15 to 40 ft onto the centre of the bench west of the loop as measured on the lidar (a railway's bed on an even 3 per cent grade).",
     "from_route": "routes/short-line-cripple-creek-to-cameron.json"
    },
    {
@@ -44637,7 +44637,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "notes": "Incorporated 9 August 1892 under Colorado laws; 29.4 miles from Divide to Cripple Creek with a branch to Victor; controlled by the Cripple Creek Central from 1904 (Moody's 1917). The timetable of 14 July 1895 runs Divide, Gillett, Grassy, Independence, Victor, with a stage from Grassy to Cripple Creek; by the table of 26 September 1909 Cripple Creek is a station at 30 miles. From 1920 the tables run from Colorado Springs; from January 1945 they are marked freight service only; the last read is March 1948. Still from secondary sources: rails to Midland in December 1893 and Gillett on 4 July 1894, into Cripple Creek in December 1895, last run February 1949. The drawn line is dated from 1894.",
   "railway": "Midland Terminal Railway",
   "gauge": "standard",
@@ -53953,7 +53953,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "notes": "Narrow gauge (3 ft). Poor's 1895 gives incorporation on 11 May 1893; Poor's 1899 says chartered 10 May 1893 and road opened 1 September 1894; Florence to Cripple Creek 40.3 miles. Moody's 1917: dissolved 1 May 1915, its assets conveyed to the Golden Circle Railroad, renamed the Cripple Creek and Colorado Springs. Secondary sources give other days (first train into Cripple Creek 1 July 1894; dissolved 27 April 1915) and the flood of 21 July 1912 that wrecked the canyon line; the drawn tunnels are dated to 1912 on that account.",
   "railway": "Florence and Cripple Creek Railroad",
   "gauge": "narrow",

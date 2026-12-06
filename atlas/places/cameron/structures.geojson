@@ -43,32 +43,32 @@
       38.748886
      ],
      [
-      -105.128538,
-      38.749281
+      -105.1285,
+      38.749353
      ],
      [
-      -105.129114,
-      38.749479
+      -105.129074,
+      38.749551
      ],
      [
-      -105.129689,
-      38.749686
+      -105.129629,
+      38.74975
      ],
      [
-      -105.130265,
-      38.749973
+      -105.130276,
+      38.749962
      ],
      [
-      -105.130841,
-      38.750225
+      -105.130869,
+      38.750179
      ],
      [
-      -105.131417,
-      38.750522
+      -105.13149,
+      38.75042
      ],
      [
-      -105.131993,
-      38.7508
+      -105.131997,
+      38.750623
      ],
      [
       -105.132568,
@@ -111,7 +111,7 @@
     "valid_to": 1949,
     "grade": "measured",
     "error_ft": 15,
-    "basis": "On the 1 m lidar a bench comes round the hill spur east of the flat, runs north-west along the foot of the north slope and then turns west and south as a curved bank of roughly 450 ft radius: 5060 ft traced. Its crest was found on a dozen ground profiles; between them the line is by eye, good to about 15 ft. The bench is 40 to 60 ft wide on the hillside. It climbs westward all the way: about 9,945 ft where the trace starts, 9,962 and 9,981 ft round the spur, 10,014 ft north of the flat, 10,027 ft at the top of the loop and 10,036 ft where the bank is cut off by a modern square pit about 150 ft across. On the loop the bank stands 5 to 7 ft above the flat inside it and is level with the ground outside, and for about 300 ft of the curve there are two crests about 30 ft apart (a second track, or a later line: not known). Two gullies have cut the bench north of the flat. South of the pit a bank carries on round the curve at about 10,046 ft, but a modern ditch and road follow it and it is not traced; beyond that the mine's waste dumps cover the line towards Bull Hill. It follows the OpenStreetMap way tagged Midland Terminal within about 30 ft, and the 1901 map draws the Midland Terminal making this loop at the head of the gulch (the 1894 map has no railway), so it is taken to be the Midland Terminal's grade. Dates are the railway's: the 1895 timetable has trains running to Victor through Grassy; the last timetable read is March 1948 and the 1949 closing is from secondary sources. Note of 5 Dec 2026: the loop's radius is about 574 ft, not 450: the railway's map gives a 10-degree curve (573.7 ft) turning through 175 degrees from station 78+25 to 95+75, and a curve fitted freely to the bank on the lidar gives 577 to 594 ft.",
+    "basis": "On the 1 m lidar a bench comes round the hill spur east of the flat, runs north-west along the foot of the north slope and then turns west and south as a curved bank of roughly 450 ft radius: 5060 ft traced. Its crest was found on a dozen ground profiles; between them the line is by eye, good to about 15 ft. The bench is 40 to 60 ft wide on the hillside. It climbs westward all the way: about 9,945 ft where the trace starts, 9,962 and 9,981 ft round the spur, 10,014 ft north of the flat, 10,027 ft at the top of the loop and 10,036 ft where the bank is cut off by a modern square pit about 150 ft across. On the loop the bank stands 5 to 7 ft above the flat inside it and is level with the ground outside, and for about 300 ft of the curve there are two crests about 30 ft apart (a second track, or a later line: not known). Two gullies have cut the bench north of the flat. South of the pit a bank carries on round the curve at about 10,046 ft, but a modern ditch and road follow it and it is not traced; beyond that the mine's waste dumps cover the line towards Bull Hill. It follows the OpenStreetMap way tagged Midland Terminal within about 30 ft, and the 1901 map draws the Midland Terminal making this loop at the head of the gulch (the 1894 map has no railway), so it is taken to be the Midland Terminal's grade. Dates are the railway's: the 1895 timetable has trains running to Victor through Grassy; the last timetable read is March 1948 and the 1949 closing is from secondary sources. Note of 5 Dec 2026: the loop's radius is about 574 ft, not 450: the railway's map gives a 10-degree curve (573.7 ft) turning through 175 degrees from station 78+25 to 95+75, and a curve fitted freely to the bank on the lidar gives 577 to 594 ft. Note of 5 Dec 2026 (second): east of the loop the line was checked on cross-profiles of the lidar and 7 of its points were moved 25 to 65 ft onto the centre of the bench, which is about 26 ft wide and falls east at an even 2.0 per cent from the end of the loop's curve (station 95+75, about 10,022 ft) along the bearing the railway's map gives. Two of the old points had strayed north onto a road and three south onto the fill slope. The Short Line ran on the flat 115 to 166 ft south of this bench and 9 to 15 ft below it; east of the loop the two never shared a bed.",
     "sources": [
      "source:lidar-3dep",
      "source:osm-railways",
@@ -261,7 +261,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 30,
-    "basis": "The top of the loop, where the bench going west leaves the Midland Terminal's bank and where the OpenStreetMap trace of the Short Line crosses the Midland Terminal's. No switch, crossing or connecting track can be told apart on the ground, so this is a point within about 300 ft (judgement), not a located junction. Both railways' timetables of 26 September 1909 call the station Cameron Junction, and the Midland Terminal's shows two trains a day coming 'Via C. S. & C. C. D. Ry.' to Cameron Junction and going on over its own line, so by then trains passed from one railway to the other here. Whether the lines also crossed on the level, and how the Short Line's branch to Victor (5.13 miles from Cameron, Poor's 1902) left, is not known. The Cripple Creek Times book of 1903 says of the Short Line that 'At Cameron the lines of the road diverge', one to the right over Hoosier Pass and the other 'to the left at Cameron' through Pinnacle Park to Independence and Victor. That fits a line going on west from the top of the loop and a branch turning south with the Midland Terminal, but it does not fix the switch. Note of 3 Dec 2026: the townsite plat of 1900 draws a plain crossing of the two railways 80 ft from this point, with no junction (see its own record); the railway's map of about 1915 to 1920 letters a crossing 184 ft from the plat's and a connection further round the loop. Second note of 3 Dec 2026: three maps place the crossing and each has a record of its own or a note: the townsite plat of 1900, the USGS map of 1903 (about 38.750632, -105.133587, some 50 ft from the plat's) and the railway's map of about 1915 to 1920 (station 89+85, 160 to 190 ft west of those along the loop). All three draw a crossing on the level, not a junction. The tracks that joined the two railways were elsewhere: a connection from the station siding at 80+00 and a track from the inside of the loop at 84+94, both drawn only on the latest map. Note of 5 Dec 2026: placed from the ground. Measured on the lidar, the bench west of the loop is a railway's bed (a flat top 20 to 26 ft wide, a cut face up to 15 ft, a fill slope, an even grade of 3.0 to 3.2 per cent falling east) and it reaches the top of the loop's bank at 10,028.6 ft, where the bank's top is 10,028.5 to 10,028.7 ft: the two beds meet at one height, as a crossing on the level needs. Inside the loop a low bank, 1 to 2 ft high, carries the same straight on. Bench and bank fit one straight line over about 750 ft, which cuts the loop at about 40 degrees at the Midland Terminal's station 91+01 as measured by distance along the track. That is 17 ft from the crossing of the USGS map of 1903 and 57 ft from the plat's of 1900, and the point is good to about 30 ft along the loop. That the line is the Short Line's is inferred from the bench's form and the two early maps, not from rails or ties. Two cautions: a road has run on this same line through the crossing since at least 1950 (the USGS map of 1951 draws it), so the low bank inside the loop may be partly the road's; and for the first 80 ft inside the loop the ground falls faster than the bench's grade. The railway's own map of about 1915 to 1920 letters the crossing 115 ft further south-west (station 89+85; see its record); nothing on the ground bears that out. The atlas's editor looked at the map and the level profiles. No written source describing the crossing has been found.",
+    "basis": "The top of the loop, where the bench going west leaves the Midland Terminal's bank and where the OpenStreetMap trace of the Short Line crosses the Midland Terminal's. No switch, crossing or connecting track can be told apart on the ground, so this is a point within about 300 ft (judgement), not a located junction. Both railways' timetables of 26 September 1909 call the station Cameron Junction, and the Midland Terminal's shows two trains a day coming 'Via C. S. & C. C. D. Ry.' to Cameron Junction and going on over its own line, so by then trains passed from one railway to the other here. Whether the lines also crossed on the level, and how the Short Line's branch to Victor (5.13 miles from Cameron, Poor's 1902) left, is not known. The Cripple Creek Times book of 1903 says of the Short Line that 'At Cameron the lines of the road diverge', one to the right over Hoosier Pass and the other 'to the left at Cameron' through Pinnacle Park to Independence and Victor. That fits a line going on west from the top of the loop and a branch turning south with the Midland Terminal, but it does not fix the switch. Note of 3 Dec 2026: the townsite plat of 1900 draws a plain crossing of the two railways 80 ft from this point, with no junction (see its own record); the railway's map of about 1915 to 1920 letters a crossing 184 ft from the plat's and a connection further round the loop. Second note of 3 Dec 2026: three maps place the crossing and each has a record of its own or a note: the townsite plat of 1900, the USGS map of 1903 (about 38.750632, -105.133587, some 50 ft from the plat's) and the railway's map of about 1915 to 1920 (station 89+85, 160 to 190 ft west of those along the loop). All three draw a crossing on the level, not a junction. The tracks that joined the two railways were elsewhere: a connection from the station siding at 80+00 and a track from the inside of the loop at 84+94, both drawn only on the latest map. Note of 5 Dec 2026: placed from the ground. Measured on the lidar, the bench west of the loop is a railway's bed (a flat top 20 to 26 ft wide, a cut face up to 15 ft, a fill slope, an even grade of 3.0 to 3.2 per cent falling east) and it reaches the top of the loop's bank at 10,028.6 ft, where the bank's top is 10,028.5 to 10,028.7 ft: the two beds meet at one height, as a crossing on the level needs. Inside the loop a low bank, 1 to 2 ft high, carries the same straight on. Bench and bank fit one straight line over about 750 ft, which cuts the loop at about 40 degrees at the Midland Terminal's station 91+01 as measured by distance along the track. That is 17 ft from the crossing of the USGS map of 1903 and 57 ft from the plat's of 1900, and the point is good to about 30 ft along the loop. That the line is the Short Line's is inferred from the bench's form and the two early maps, not from rails or ties. Two cautions: a road has run on this same line through the crossing since at least 1950 (the USGS map of 1951 draws it), so the low bank inside the loop may be partly the road's; and for the first 80 ft inside the loop the ground falls faster than the bench's grade. The railway's own map of about 1915 to 1920 letters the crossing 115 ft further south-west (station 89+85; see its record); nothing on the ground bears that out. The atlas's editor looked at the map and the level profiles. No written source describing the crossing has been found. Note of 5 Dec 2026 (second): a second look bears the placing out: the Short Line's bed can be followed from the bench through this point and on across the flat (a record of its own), the route lines are redrawn through it, and the railway map's different station is best read as the other company's track set about 130 ft out of place on the sheet (see the record of station 89+85).",
     "sources": [
      "source:lidar-3dep",
      "source:osm-railways",
@@ -3583,7 +3583,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 80,
-    "basis": "The railway's own right-of-way and track map (valuation sheet 8) draws a track leaving the inside of the loop at a switch at station 84+94 and curving round, about 600 ft, to meet the line of the Short Line just inside the loop. It is drawn as heavily as a track and is not lettered. The atlas's editor looked at the sheet here. Its place is inferred, good to about 80 ft. What it was for is a guess: an interchange track between the two railways is the likeliest. On the lidar a low straight bank lies 30 to 50 ft from the sheet's line near its switch (a record of its own); the two are 30 to 100 ft apart elsewhere, so the tie is loose. Neither the plat of 1900 nor the map of 1903 draws it. Note of 5 Dec 2026: its switch at 84+94, by distance along the track on the lidar, falls at 38.749358, -105.134867, good to about 30 ft. When it was laid is still not known (see the open question on how the railways were joined).",
+    "basis": "The railway's own right-of-way and track map (valuation sheet 8) draws a track leaving the inside of the loop at a switch at station 84+94 and curving round, about 600 ft, to meet the line of the Short Line just inside the loop. It is drawn as heavily as a track and is not lettered. The atlas's editor looked at the sheet here. Its place is inferred, good to about 80 ft. What it was for is a guess: an interchange track between the two railways is the likeliest. On the lidar a low straight bank lies 30 to 50 ft from the sheet's line near its switch (a record of its own); the two are 30 to 100 ft apart elsewhere, so the tie is loose. Neither the plat of 1900 nor the map of 1903 draws it. Note of 5 Dec 2026: its switch at 84+94, by distance along the track on the lidar, falls at 38.749358, -105.134867, good to about 30 ft. When it was laid is still not known (see the open question on how the railways were joined). Note of 5 Dec 2026 (second): if the sheet's Short Line is set right by sliding it 131 ft, this track as drawn stops about 110 ft short of the Short Line, so its east end is not placed. Its switch holds.",
     "sources": [
      "source:mt-valuation-sheets-2-8",
      "source:lidar-3dep"
@@ -3606,8 +3606,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.133991,
-     38.750472
+     -105.134032,
+     38.750449
     ]
    },
    "properties": {
@@ -3617,7 +3617,7 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 25,
-    "basis": "The railway's own right-of-way and track map (valuation sheet 8) letters 'C.S.&C.C.D. CROSSING' at station 89+85 on the north-west arc of the loop: one plain line across the main track at about 60 degrees, with no bridge drawn. The atlas's editor looked at the sheet here. Its place is inferred, good to about 60 ft. It does not agree with the two older maps: the USGS map of 1903 has the crossing about 160 ft further east along the loop and the townsite plat of 1900 about 190 ft, both at a flatter angle (about 40 and 35 degrees), and those two agree with each other to about 50 ft. On the lidar there is both a higher bench, where the older maps have the Short Line, and a faint lower band reaching the loop at the sheet's point; the ground cannot choose. Either the Short Line was re-laid between 1903 and about 1915, or the sheet, which draws only a short piece of the other railway, draws it loosely. Not settled. Note of 5 Dec 2026: the point was moved 32 ft, to where station 89+85 falls by distance along the track on the lidar. The sheet's own curve (10 degrees, 175 degrees of turn, from 78+25 to 95+75) and its section-line station fit the bank on the ground to 10 to 40 ft, so its stations are good and this point is good to about 25 ft as a station. But the ground does not bear out a crossing here: along the sheet's line there is no graded bed outside the loop, and inside it the ground lies 6 to 8 ft below the top of the bank with no bank across it, on ground an air photograph of 2010 shows undisturbed. The 'faint lower band' seen here before is the natural hollow of Grassy Creek (flat, wet, with no built edges), which reaches the loop at about 89+50 to 90+25. The crossing the ground shows is at 91+01, 115 ft north-east, where the two older maps have it (see the crossing's record). Why the sheet letters it here is not known; the sheet's drawing and its lettering agree to 11 ft, so it is not a slip of the pen. No other foreign railway's crossing is drawn on the Midland Terminal's sheets 2 to 11, so its practice could not be tested. A crossing moved between 1903 and about 1915 is not ruled out, but nothing on the ground supports it.",
+    "basis": "The railway's own right-of-way and track map (valuation sheet 8) letters 'C.S.&C.C.D. CROSSING' at station 89+85 on the north-west arc of the loop: one plain line across the main track at about 60 degrees, with no bridge drawn. The atlas's editor looked at the sheet here. Its place is inferred, good to about 60 ft. It does not agree with the two older maps: the USGS map of 1903 has the crossing about 160 ft further east along the loop and the townsite plat of 1900 about 190 ft, both at a flatter angle (about 40 and 35 degrees), and those two agree with each other to about 50 ft. On the lidar there is both a higher bench, where the older maps have the Short Line, and a faint lower band reaching the loop at the sheet's point; the ground cannot choose. Either the Short Line was re-laid between 1903 and about 1915, or the sheet, which draws only a short piece of the other railway, draws it loosely. Not settled. Note of 5 Dec 2026: the point was moved 32 ft, to where station 89+85 falls by distance along the track on the lidar. The sheet's own curve (10 degrees, 175 degrees of turn, from 78+25 to 95+75) and its section-line station fit the bank on the ground to 10 to 40 ft, so its stations are good and this point is good to about 25 ft as a station. But the ground does not bear out a crossing here: along the sheet's line there is no graded bed outside the loop, and inside it the ground lies 6 to 8 ft below the top of the bank with no bank across it, on ground an air photograph of 2010 shows undisturbed. The 'faint lower band' seen here before is the natural hollow of Grassy Creek (flat, wet, with no built edges), which reaches the loop at about 89+50 to 90+25. The crossing the ground shows is at 91+01, 115 ft north-east, where the two older maps have it (see the crossing's record). Why the sheet letters it here is not known; the sheet's drawing and its lettering agree to 11 ft, so it is not a slip of the pen. No other foreign railway's crossing is drawn on the Midland Terminal's sheets 2 to 11, so its practice could not be tested. A crossing moved between 1903 and about 1915 is not ruled out, but nothing on the ground supports it. Note of 5 Dec 2026 (second): the sheet was read again at full size here. The figures '89+85' are plain, beside one ruled line across the main track lettered 'C.S.&C.C.D. CROSSING'; nothing is drawn or lettered at 91+01, and there is no erasure, later hand or change of stationing. Carried to the ground by the sheet's own curve and stations, the ruled line cuts the loop at 89+71 (this point, moved 12 ft) and runs parallel to the Short Line's bed on the ground, 115 to 120 ft from it. Slid 131 ft along the loop it falls within 6 to 13 ft of the low bank inside the loop and within 20 ft of the bench outside it. So the sheet has the right line at nearly the right bearing, set about 130 ft too far back along the loop: the likeliest reading is that the draughtsman placed the other company's track carelessly, while the Midland Terminal's own stations on the sheet hold on the ground. That is inferred, and where the 130 ft came from is not explained. The other idea, that by then the Short Line was joined to the Midland Terminal and no longer crossed it, finds no bed on the ground.",
     "sources": [
      "source:mt-valuation-sheets-2-8",
      "source:usgs-pp54-plate1",
@@ -3658,7 +3658,7 @@
     "name": "Low bank inside the loop, running north-east from its north-west arc",
     "grade": "measured",
     "error_ft": 15,
-    "basis": "A low bank on the lidar leaves the inside of the loop's north-west arc and runs north-east about 230 ft; its crest is about 2 ft below the loop's and 46 ft inside it at its end. Its shape is measured. That it is a track bed is inferred; whose, and when, is not known. It does not follow the inner track the railway's map of about 1915 to 1920 draws. Note of 5 Dec 2026: it leaves the inside of the main track at about station 88+00 to 88+25 and falls north-east at 3.1 per cent, steeper than the loop. It does not lead to either crossing point at the level of the track, and it is not the Short Line.",
+    "basis": "A low bank on the lidar leaves the inside of the loop's north-west arc and runs north-east about 230 ft; its crest is about 2 ft below the loop's and 46 ft inside it at its end. Its shape is measured. That it is a track bed is inferred; whose, and when, is not known. It does not follow the inner track the railway's map of about 1915 to 1920 draws. Note of 5 Dec 2026: it leaves the inside of the main track at about station 88+00 to 88+25 and falls north-east at 3.1 per cent, steeper than the loop. It does not lead to either crossing point at the level of the track, and it is not the Short Line. Note of 5 Dec 2026 (second): this is the second of the 'two crests' on the loop: it parts from the main crest at about station 87+50 and runs 26 to 46 ft inside it to about 90+00. It bears on neither the crossing nor the track from 84+94.",
     "sources": [
      "source:lidar-3dep",
      "source:mt-valuation-sheets-2-8"
@@ -3887,11 +3887,11 @@
    },
    "properties": {
     "id": "structure:cameron:lower-grade-continuation",
-    "name": "Low bank and faint lines carrying the lower grade on toward the loop (probably the Short Line)",
+    "name": "Low bank and faint lines first taken for the lower grade's continuation (its eastern part is the Midland Terminal's fill slope; superseded)",
     "valid_from": 1901,
-    "grade": "measured",
+    "grade": "conjecture",
     "error_ft": 30,
-    "basis": "From where the atlas's lower grade stops, a low bank 1 to 2 ft high runs on north-west for about 500 ft, some 13 ft below the Midland Terminal's grade, and then two faint parallel lines, under half a foot high, carry on across the flat inside the loop: about 1,350 ft in all. The shape is measured on the lidar, faintly. The townsite plat of 1900 draws the Short Line 15 to 100 ft from these lines, which is the only reason to call them the Short Line's: inferred, and not strongly. Walking it for ties, spikes or ballast would settle railway against road. Note of 5 Dec 2026: only the western part of this line, the low bank inside the loop, lies on the straight through the crossing and the bench west of the loop. Its eastern points sit on the bench the atlas gives to the Midland Terminal, so how the Short Line ran between the lower grade and the low bank, east of about -105.1325, is not settled; a bend of about 5 degrees would join them (a guess).",
+    "basis": "From where the atlas's lower grade stops, a low bank 1 to 2 ft high runs on north-west for about 500 ft, some 13 ft below the Midland Terminal's grade, and then two faint parallel lines, under half a foot high, carry on across the flat inside the loop: about 1,350 ft in all. The shape is measured on the lidar, faintly. The townsite plat of 1900 draws the Short Line 15 to 100 ft from these lines, which is the only reason to call them the Short Line's: inferred, and not strongly. Walking it for ties, spikes or ballast would settle railway against road. Note of 5 Dec 2026: only the western part of this line, the low bank inside the loop, lies on the straight through the crossing and the bench west of the loop. Its eastern points sit on the bench the atlas gives to the Midland Terminal, so how the Short Line ran between the lower grade and the low bank, east of about -105.1325, is not settled; a bend of about 5 degrees would join them (a guess). Note of 5 Dec 2026 (second): the eastern points of this line lie on the Midland Terminal's fill slope, not on a bed of their own, and are withdrawn as the Short Line's: see the record of the Short Line across the flat, which replaces this one east of the low bank inside the loop. The geometry is left as first drawn.",
     "sources": [
      "source:lidar-3dep",
      "source:hills-official-manual-1900"
@@ -4253,6 +4253,52 @@
     "placeholder": false,
     "dims": {
      "length_ft": 1010
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.133644,
+      38.750641
+     ],
+     [
+      -105.128889,
+      38.749123
+     ],
+     [
+      -105.128538,
+      38.749056
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:cameron:short-line-across-flat",
+    "name": "The Short Line across the flat, from the crossing to the lower grade",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "inferred",
+    "error_ft": 40,
+    "basis": "From the crossing (the Midland Terminal's station 91+01) the Short Line ran east-south-east across the flat to the west end of the lower grade: about 1,570 ft, falling about 44 ft, 2.8 per cent on the average (about 3.4 per cent on the west part and 2.1 on the east), which the Short Line's grades elsewhere allow. Its two ends are measured on the lidar: the low bank inside the loop at the west, and a low bank with a ditch where the lower grade begins at the east. Between them nothing is raised: the track seems to have been laid on the ground. The line there is inferred from the townsite plat of 1900 and the USGS map of 1903, which agree with each other and lie 0 to 50 ft north of it, and from a faint two-track band on government air photographs within about 25 ft of it. The band's age is not known, and the USGS map of 1951 draws a road along here, so the band may be the road's; walking it for ties, spikes or cinders would settle it. The Midland Terminal's bench lies 115 to 166 ft north and 9 to 15 ft higher throughout. The atlas's editor looked at the map.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:hills-official-manual-1900",
+     "source:usgs-pp54-plate1",
+     "source:usgs-cripple-creek-24k-first-printing-1954",
+     "source:air-imagery-cameron-2010-2023"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-05",
+    "notes": "From research/victor/v79-features.json (v79-short-line-across-flat). The ends are good to about 15 ft; 40 ft is for the middle. The Army's air photograph of 1953 shows Cameron only on its edge strip and the Geological Survey's of 1962 does not cover it.",
+    "place": "place:cameron",
+    "kind": "earthwork",
+    "placeholder": false,
+    "dims": {
+     "length_ft": 1570
     }
    }
   }

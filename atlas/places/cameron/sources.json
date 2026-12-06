@@ -278,5 +278,23 @@
   "url": "https://archive.org/details/dc_circ_1925_4357_us_ex_rel_cripple_creek_colo_springs_rr_v_icc",
   "date": "1925",
   "accessed": "2026-12-05"
+ },
+ {
+  "id": "source:icc-valuation-docket-673-midland-terminal",
+  "kind": "report",
+  "title": "Interstate Commerce Commission, Valuation Docket No. 673, Midland Terminal Railway Company et al., 110 I.C.C. 451-511, decided 30 April 1926; property valued as of 30 June 1919; read on the page by a research helper on 5 December 2026",
+  "holder": "Google Books (scan)",
+  "url": "https://books.google.com/books?id=lU90BuTNG_4C",
+  "date": "1926",
+  "accessed": "2026-12-05"
+ },
+ {
+  "id": "source:nara-rg134-valuation-maps-catalogue",
+  "kind": "catalogue",
+  "title": "National Archives catalogue, Record Group 134 (Interstate Commerce Commission, Bureau of Valuation): railroad valuation maps. The Colorado Springs and Cripple Creek District Railway's maps are file unit 1242646 (37 maps, of which ten are described; their pictures did not load); the Midland Terminal's are file unit 1350400 (sheet 8 is item 100307073). Read by a research helper on 5 December 2026",
+  "holder": "National Archives at College Park, Cartographic",
+  "url": "https://catalog.archives.gov/id/1242646",
+  "date": "about 1919",
+  "accessed": "2026-12-05"
  }
 ]
