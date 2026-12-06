@@ -11930,5 +11930,30 @@
     }
    ]
   }
+ },
+ {
+  "id": "photo:region:sublunar-skaguay-2021",
+  "name": "The Skaguay power plant in 2021 (photographs by SubLunar Photography)",
+  "grade": "measured",
+  "basis": "The photographer's web article, read on 2026-12-05; the pictures were looked at by the atlas's editor.",
+  "sources": [
+   "source:sublunar-skaguay-2021"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-05",
+  "notes": "About thirty photographs of the plant as it stood in 2021: the brick power house, its generators, water wheels and switchboard frame inside, and the houses beside it. The same page shows about twenty old views and drawings without credits; most are figures from the engineering journals of 1900 to 1903 that the atlas shows from the journals themselves. Linked, not shown.",
+  "holder": "SubLunar Photography",
+  "date": "2021",
+  "url": "https://www.sublunarphoto.com/the-skaguay-hydroelectric-power-plant",
+  "rights": "link-only",
+  "rights_note": "In copyright (the photographer, 2021): linked, not shown.",
+  "shows": [
+   "place:skaguay-power-plant"
+  ],
+  "topics": [
+   "other"
+  ],
+  "kind": "photograph"
  }
 ]

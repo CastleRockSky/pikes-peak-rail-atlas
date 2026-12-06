@@ -907,5 +907,23 @@
   "title": "Thirteen slides supplied by the atlas's owner on 1 December 2026: social-media images, most lettered with another collection's name (Linda Irene Tingvik, Steven Veatch, the Oklahoma Historical Society, the Miriam Birmingham Collection); catalogued in research/34-slides-from-the-owner.md. Second-hand: what the slides say or reproduce, not read at the source. Private study copies; none is shown.",
   "holder": "the project (study copies)",
   "date": "2026-12-01"
+ },
+ {
+  "id": "source:sublunar-skaguay-2021",
+  "kind": "web page",
+  "title": "SubLunar Photography, 'The Skaguay Hydroelectric Power Plant', 22 September 2021: a photographer's visit to the plant in 2021, with a history that names Winfred Clark's booklet 'Skaguay: The Miracle of the Gold Camp' as its source, old views without credits, and readers' comments of 2023 to 2026. Read in full by the atlas's editor on 5 December 2026. A later writer: second-hand. In copyright; linked, not shown",
+  "holder": "The photographer (sublunarphoto.com)",
+  "url": "https://www.sublunarphoto.com/the-skaguay-hydroelectric-power-plant",
+  "date": "2021-09-22",
+  "accessed": "2026-12-05"
+ },
+ {
+  "id": "source:twitty-electrification-1998",
+  "kind": "journal article",
+  "title": "Eric Roy Twitty, 'From Steam Engines to Electric Motors: Electrification in the Cripple Creek Mining District', Mining History Journal 5 (1998), pp. 103-117. Read in full by the atlas's editor on 5 December 2026. A later writer, resting on the mining journals of the time, the Sanborn maps and his own field survey of 1995 to 1997: second-hand. In copyright; linked, not shown",
+  "holder": "Mining History Association",
+  "url": "https://www.mininghistoryassociation.org/Journal/MHJ-v5-1998-Twitty.pdf",
+  "date": "1998",
+  "accessed": "2026-12-05"
  }
 ]
