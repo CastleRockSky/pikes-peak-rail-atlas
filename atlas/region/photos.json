@@ -11948,12 +11948,208 @@
   "url": "https://www.sublunarphoto.com/the-skaguay-hydroelectric-power-plant",
   "rights": "link-only",
   "rights_note": "In copyright (the photographer, 2021): linked, not shown.",
-  "shows": [
-   "place:skaguay-power-plant"
-  ],
+  "shows": [],
   "topics": [
    "other"
   ],
   "kind": "photograph"
+ },
+ {
+  "id": "photo:region:cassiers1906-incline-top",
+  "name": "PART OF A PIPE LINE SUSPENDED OVER ROUGH GROUND. IN THE BACK GROUND A WOODEN-STAVE STAND-PIPE IS SHOWN. SEE PAGE 499",
+  "grade": "measured",
+  "basis": "Printed in Cassier's Magazine, October 1906, p. 494; the Internet Archive's scan of the page read on 2026-12-07 and the picture itself looked at before use. What it shows is from its printed caption and the article; where it was taken has not been solved.",
+  "sources": [
+   "source:birkinbine-cassiers-1906"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "notes": "Seen: The top of the inclined railway. A narrow-gauge track with a guard rail curves gently across a levelled yard of broken rock toward a dark opening at the foot of a cliff; small flat cars stand on it. The banded wood-stave pipe crosses the foreground hung by rods from a cable, and at the cliff a tall banded standpipe, guyed by cables, rises beside the opening, with ladders against the rock. Two frame buildings stand on the ledge above, one with steam or smoke rising behind it; a tall mast at the top left. A shed roof at the right edge. Printed caption: 'PART OF A PIPE LINE SUSPENDED OVER ROUGH GROUND. IN THE BACK GROUND A WOODEN-STAVE STAND-PIPE IS SHOWN. SEE PAGE 499' (no figure number). The dark opening is taken to be the south mouth of the Skaguay water tunnel, and the buildings above to be the hoist house and steam plant of the accounts; neither is named in the caption. A like view from nearer the track is printed in the Electrical Review, 26 January 1907, p. 143.",
+  "holder": "Internet Archive (scan of the printed journal)",
+  "url": "https://archive.org/details/cassiersmagazi301906newy/page/n505/",
+  "photographer": "not credited",
+  "date": "1906",
+  "date_basis": "published in Cassier's Magazine, October 1906, p. 494",
+  "rights": "public-domain",
+  "rights_note": "Published in the United States in 1906: public domain by age.",
+  "credit": "Cassier's Magazine, October 1906 (Internet Archive)",
+  "image": "img/collection/cassiers1906-incline-top.jpg",
+  "thumb": "img/collection/t/cassiers1906-incline-top.jpg",
+  "w": 1465,
+  "h": 2200,
+  "shows": [
+   "place:skaguay-power-plant",
+   "place:skaguay-pipeline"
+  ],
+  "topics": [
+   "water works",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "half-tone in a printed journal",
+   "library": true,
+   "source_file": "research/library/skaguay/cassiers1906-incline-top.jpg",
+   "places": [
+    {
+     "place": "place:skaguay-power-plant",
+     "name": "Skaguay power plant (Pikes Peak Power Company), site",
+     "how": "probable",
+     "note": "The top of the plant's inclined railway, at the south end of the Skaguay tunnel; the caption does not name the place, which is read from the article (p. 499) and the like view in the Electrical Review of 1907."
+    },
+    {
+     "place": "place:skaguay-pipeline",
+     "name": "Skaguay pipeline: wood-stave pipe seen here",
+     "how": "probable",
+     "note": "The wood-stave pipe hung from cables, and its standpipe, at the south end of the Skaguay tunnel."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:cassiers1906-trestle-curve",
+  "name": "THE LOWER PART OF THE PIPE LINE OF THE PIKE'S PEAK POWER COMPANY IS OF STEEL AND IS CARRIED ON AN INCLINED TRESTLE AND AROUND A SHARP CURVE",
+  "grade": "measured",
+  "basis": "Printed in Cassier's Magazine, October 1906, p. 497; the Internet Archive's scan of the page read on 2026-12-07 and the picture itself looked at before use. What it shows is from its printed caption and the article; where it was taken has not been solved.",
+  "sources": [
+   "source:birkinbine-cassiers-1906"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "notes": "Seen: Seen from across a gulch: a timber trestle of five or six tiers stands at the foot of a great wall of jointed granite and carries the track steeply up to the right. Below it the track comes down onto a fill and swings sharply toward the camera at the lower left; above it the track goes on, steep and straight, along a ledge cut in the cliff to a notch at the upper right. Poles with cross-arms beside the track. Printed caption: 'THE LOWER PART OF THE PIPE LINE OF THE PIKE'S PEAK POWER COMPANY IS OF STEEL AND IS CARRIED ON AN INCLINED TRESTLE AND AROUND A SHARP CURVE' (no figure number). The same negative, uncropped and lettered 'TRESTLE & TRACK - POWER PLANT AT SKAGWAY', is on a commercial print reproduced by a later writer; the Denver Public Library's 'High trestle, Skaguay' (Z-6286) and the journals' 'Forty per cent. trestle' show the same structure from other sides.",
+  "holder": "Internet Archive (scan of the printed journal)",
+  "url": "https://archive.org/details/cassiersmagazi301906newy/page/n508/",
+  "photographer": "not credited",
+  "date": "1906",
+  "date_basis": "published in Cassier's Magazine, October 1906, p. 497",
+  "rights": "public-domain",
+  "rights_note": "Published in the United States in 1906: public domain by age.",
+  "credit": "Cassier's Magazine, October 1906 (Internet Archive)",
+  "image": "img/collection/cassiers1906-trestle-curve.jpg",
+  "thumb": "img/collection/t/cassiers1906-trestle-curve.jpg",
+  "w": 1698,
+  "h": 2118,
+  "shows": [
+   "place:skaguay-power-plant"
+  ],
+  "topics": [
+   "water works",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "half-tone in a printed journal",
+   "library": true,
+   "source_file": "research/library/skaguay/cassiers1906-trestle-curve.jpg",
+   "places": [
+    {
+     "place": "place:skaguay-power-plant",
+     "name": "Skaguay power plant (Pikes Peak Power Company), site",
+     "how": "probable",
+     "note": "The 70 ft trestle on the plant's inclined railway. Where on the incline it stood is not established; no fit to the ground has succeeded."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:er1907-standpipe-tunnel",
+  "name": "PUEBLO & SUBURBAN TRACTION AND LIGHTING COMPANY - RELIEF STAND-PIPE AND PIPE EMERGING FROM TUNNEL.",
+  "grade": "measured",
+  "basis": "Printed in Electrical Review, 26 January 1907, p. 143; the Internet Archive's scan of the page read on 2026-12-07 and the picture itself looked at before use. What it shows is from its printed caption and the article; where it was taken has not been solved.",
+  "sources": [
+   "source:electrical-review-1907"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "notes": "Seen: Looking along the wood-stave pipe to the foot of a cliff, where a tall standpipe rises with guy cables fanning from its top; the inclined railway's track curves in from the lower left; a small shed at the right and two buildings on the ledge above at the left. A dark, coarse half-tone. Printed caption: 'PUEBLO & SUBURBAN TRACTION AND LIGHTING COMPANY - RELIEF STAND-PIPE AND PIPE EMERGING FROM TUNNEL.' (no figure number). The same place as Cassier's Magazine, October 1906, p. 494, from nearer the track.",
+  "holder": "Internet Archive (scan of the printed journal)",
+  "url": "https://archive.org/details/sim_factory_1907-01-26_50_4/page/n10/",
+  "photographer": "not credited",
+  "date": "1907",
+  "date_basis": "published in Electrical Review, 26 January 1907, p. 143",
+  "rights": "public-domain",
+  "rights_note": "Published in the United States in 1907: public domain by age.",
+  "credit": "Electrical Review, 26 January 1907 (Internet Archive)",
+  "image": "img/collection/er1907-standpipe-tunnel.jpg",
+  "thumb": "img/collection/t/er1907-standpipe-tunnel.jpg",
+  "w": 928,
+  "h": 1916,
+  "shows": [
+   "place:skaguay-power-plant",
+   "place:skaguay-pipeline"
+  ],
+  "topics": [
+   "water works",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "half-tone in a printed journal",
+   "library": true,
+   "source_file": "research/library/skaguay/er1907-standpipe-tunnel.jpg",
+   "places": [
+    {
+     "place": "place:skaguay-power-plant",
+     "name": "Skaguay power plant (Pikes Peak Power Company), site",
+     "how": "probable",
+     "note": "The top of the plant's inclined railway, at the south end of the Skaguay tunnel."
+    },
+    {
+     "place": "place:skaguay-pipeline",
+     "name": "Skaguay pipeline: wood-stave pipe seen here",
+     "how": "named",
+     "note": "The relief standpipe and the pipe at the south end of the Skaguay tunnel."
+    }
+   ]
+  }
+ },
+ {
+  "id": "photo:region:we1900-fig8-pipe-line-grade",
+  "name": "FIG 8 PIKE'S PEAK POWER COMPANY.-PIPE-LINE GRADE BELOW SKAGWAY TUNNEL. (SEE PAGE 111.)",
+  "grade": "measured",
+  "basis": "Printed in Western Electrician, 24 February 1900, p. 112; the Internet Archive's scan of the page read on 2026-12-07 and the picture itself looked at before use. What it shows is from its printed caption and the article; where it was taken has not been solved.",
+  "sources": [
+   "source:western-electrician-1900"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "notes": "Seen: Three or four men stand on a newly cut bench of broken rock under a wall of steep jointed granite, with timber above; the bench climbs away up the picture. A small half-tone. Printed caption: 'FIG 8 PIKE'S PEAK POWER COMPANY.-PIPE-LINE GRADE BELOW SKAGWAY TUNNEL. (SEE PAGE 111.)' (Fig. 8). The earliest view found of the grade later used by the inclined railway and the steel pipe, taken while the tunnel was still being driven.",
+  "holder": "Internet Archive (scan of the printed journal)",
+  "url": "https://archive.org/details/westernelectrici26chic/page/n123/",
+  "photographer": "not credited",
+  "date": "1900",
+  "date_basis": "published in Western Electrician, 24 February 1900, p. 112",
+  "rights": "public-domain",
+  "rights_note": "Published in the United States in 1900: public domain by age.",
+  "credit": "Western Electrician, 24 February 1900 (Internet Archive)",
+  "image": "img/collection/we1900-fig8-pipe-line-grade.jpg",
+  "thumb": "img/collection/t/we1900-fig8-pipe-line-grade.jpg",
+  "w": 770,
+  "h": 871,
+  "shows": [
+   "place:skaguay-power-plant"
+  ],
+  "topics": [
+   "water works",
+   "photograph"
+  ],
+  "kind": "photograph",
+  "local": {
+   "form": "half-tone in a printed journal",
+   "library": true,
+   "source_file": "research/library/skaguay/we1900-fig8-pipe-line-grade.jpg",
+   "places": [
+    {
+     "place": "place:skaguay-power-plant",
+     "name": "Skaguay power plant (Pikes Peak Power Company), site",
+     "how": "probable",
+     "note": "On the grade of the pipe and inclined railway between the Skaguay tunnel and the plant, in early 1900; where on it is not known."
+    }
+   ]
+  }
  }
 ]

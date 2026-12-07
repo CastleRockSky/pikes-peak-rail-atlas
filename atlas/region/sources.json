@@ -925,5 +925,41 @@
   "url": "https://www.mininghistoryassociation.org/Journal/MHJ-v5-1998-Twitty.pdf",
   "date": "1998",
   "accessed": "2026-12-05"
+ },
+ {
+  "id": "source:birkinbine-cassiers-1906",
+  "kind": "engineering article",
+  "title": "John Birkinbine, 'Engineering in the Pike's Peak Region', Cassier's Magazine, vol. 30, no. 6, October 1906, pp. 491-513; read on the page by a research helper on 7 December 2026; pp. 494 and 497 by the atlas's editor",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/cassiersmagazi301906newy",
+  "date": "1906",
+  "accessed": "2026-12-07"
+ },
+ {
+  "id": "source:western-electrician-1900",
+  "kind": "engineering article",
+  "title": "W. M., 'Great Explosion at Vesuvius Butte by Pike's Peak Power Company', Western Electrician (Chicago), vol. 26, no. 8, 24 February 1900, pp. 111-113: the text machine-read by a research helper on 7 December 2026, p. 111 and the pictures read on the page",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/westernelectrici26chic",
+  "date": "1900",
+  "accessed": "2026-12-07"
+ },
+ {
+  "id": "source:electrical-review-1903",
+  "kind": "engineering article",
+  "title": "J. H. Ruby, 'The Pueblo & Suburban Traction and Lighting Company, Pueblo, Col.', Electrical Review (New York), vol. 42, no. 24, 13 June 1903, pp. 847-851: machine-read by a research helper on 7 December 2026, p. 848 and the pictures read on the page",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/sim_factory_1903-06-13_42_24",
+  "date": "1903",
+  "accessed": "2026-12-07"
+ },
+ {
+  "id": "source:holbrook-compressed-air-1958",
+  "kind": "magazine article",
+  "title": "Carey Holbrook, 'Secluded Skaguay', Compressed Air Magazine, vol. 63, no. 2, February 1958: machine-read by a research helper on 7 December 2026. A later writer: second-hand. In copyright; linked, not shown",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/sim_compressed-air_1958-02_63_2",
+  "date": "1958",
+  "accessed": "2026-12-07"
  }
 ]

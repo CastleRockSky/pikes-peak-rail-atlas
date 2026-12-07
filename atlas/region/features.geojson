@@ -243,20 +243,60 @@
     "type": "LineString",
     "coordinates": [
      [
-      -105.048808,
-      38.635157
+      -105.048817,
+      38.635153
      ],
      [
-      -105.050371,
-      38.635625
+      -105.049229,
+      38.635321
      ],
      [
-      -105.051406,
-      38.636346
+      -105.049683,
+      38.635443
      ],
      [
-      -105.052555,
-      38.637111
+      -105.050152,
+      38.635549
+     ],
+     [
+      -105.050531,
+      38.635753
+     ],
+     [
+      -105.050902,
+      38.635966
+     ],
+     [
+      -105.051261,
+      38.636192
+     ],
+     [
+      -105.051602,
+      38.636437
+     ],
+     [
+      -105.05199,
+      38.636631
+     ],
+     [
+      -105.05241,
+      38.636791
+     ],
+     [
+      -105.052815,
+      38.636967
+     ],
+     [
+      -105.053185,
+      38.637181
+     ],
+     [
+      -105.053459,
+      38.637499
+     ],
+     [
+      -105.053725,
+      38.637826
      ],
      [
       -105.053935,
@@ -266,24 +306,26 @@
    },
    "properties": {
     "id": "feature:skaguay-incline",
-    "name": "Inclined railway to the Skaguay power plant, lower part",
+    "name": "Inclined railway to the Skaguay power plant, lower part (the open cut)",
     "kind": "incline",
     "grade": "measured",
-    "error_ft": 20,
-    "length_ft": 1826,
-    "basis": "A dead-straight cut up the slope from the plant's pad, plain on the 1 m lidar and drawn on the 1951 USGS map. The engineering press of 1902-1907 describes an inclined railway from the tunnel's lower end to the power house, rising 1,165 ft in 3,100 ft, with the steel pressure pipe beside it; its steepest part, 56.6 per cent, is this lower stretch (56 per cent on the lidar).",
+    "error_ft": 15,
+    "length_ft": 1835,
+    "basis": "A dead-straight cut up the slope from the plant's pad, plain on the 1 m lidar and drawn on the 1951 USGS map. The engineering press of 1902-1907 describes an inclined railway from the tunnel's lower end to the power house, rising 1,165 ft in 3,100 ft, with the steel pressure pipe beside it; its steepest part, 56.6 per cent, is this lower stretch (56 per cent on the lidar). Note of 7 Dec 2026: traced again on a fine-relief picture of the 1 m lidar. The cut is not dead straight as first written: it is a narrow trench about 3 ft deep that leaves the plant's pad west-north-west, runsstraight up the slope for about 1,300 ft and then curves north to end against a rock knob, bowing up to 140 ft south-west of a straight line between its ends. Along it the line is 1,835 ft on the level and rises 754 ft (7,749 to about 8,505 ft), 41 per cent on the average: gentle for the first 150 ft off the pad, then 49 to 63 per cent for 750 ft, 24 to 36 per cent for the next 750 ft, and 46 to 56 per cent at the top. Its steepest 900 ft is 54 per cent measured level and 56 measured along the slope, beginning about 200 ft from the plant, which bears out Engineering News's '56.6% for 900 ft' ending 'about 100 ft. above the power house'. The accounts of the time, read on the page: a railway of 3 ft gauge worked by cable from a double hoisting engine in a small brick house over the end of the water tunnel, the loads held by a friction brake on a 3/4 inch steel cable; the steel pressure pipe 'laid just underneath the track of the railroad all the way, the grading and special structures serving for both'; 1,400 tons of building material went down it, and it was 'the only means of access to the power house'. So no separate bed for the pipe is to be looked for. The Electrical Review of 1907 says 'the track curves continually' on grades of 12.5 to 57 per cent. Later writers, second-hand: by 1958 an electric mine hoist at the top worked one small car, controlled from the plant (Holbrook); a reader of a web article reported in 2024 that the car still sat on the track part way up, not checked.",
     "sources": [
      "source:lidar-3dep",
      "source:usgs-big-bull-mountain-1951",
      "source:hardesty-1903",
      "source:jones-1902",
-     "source:electrical-review-1907"
+     "source:electrical-review-1907",
+     "source:birkinbine-cassiers-1906",
+     "source:holbrook-compressed-air-1958"
     ],
     "valid_from": 1901,
     "valid_to": 1965,
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-11-25"
+    "updated": "2026-12-07"
    }
   },
   {
@@ -292,20 +334,8 @@
     "type": "LineString",
     "coordinates": [
      [
-      -105.053935,
-      38.638057
-     ],
-     [
-      -105.054395,
-      38.639138
-     ],
-     [
-      -105.054763,
-      38.640039
-     ],
-     [
-      -105.054971,
-      38.64058
+      -105.055099,
+      38.63952
      ],
      [
       -105.054627,
@@ -315,23 +345,25 @@
    },
    "properties": {
     "id": "feature:skaguay-incline-upper",
-    "name": "Inclined railway to the Skaguay power plant, upper part (through its tunnel)",
+    "name": "Inclined railway to the Skaguay power plant, from the trestle to its top (course not found)",
     "kind": "incline",
-    "grade": "inferred",
-    "error_ft": 80,
-    "length_ft": 1307,
-    "basis": "Above the straight cut the line is rough, then meets a cliff where the ground jumps 260 ft in 170 ft: too steep for open track, and taken to be the inclined tunnel the sources give as 335 or 363 ft long, whose exact line is not found. It comes out on the plateau and ends at a terrace at 8,916 ft. Measured along this course the incline is about 3,130 ft on the level and rises 1,168 ft, against 3,100 and 1,165 in the sources. Note of 3 Dec 2026: the engineer's article of 1902 says the railway ran 'from the south end of the Skaguay tunnel', so its top is now drawn at the platform there and not on the terrace 70 ft above, which was the wagon landing. The same article puts on this upper part a 'bridge 70 feet in height' just above an inclined tunnel 335 ft long, both on a 40 per cent grade. Neither has been found on the lidar: one line fits the description loosely, among many, and is not drawn. So a high bridge and a tunnel stood on this stretch and their places are not known. The railway rose about 1,095 ft; the 1,163 to 1,165 ft of the accounts is the plant's head of water, from the full reservoir to the plant, not the railway's rise.",
+    "grade": "conjecture",
+    "error_ft": 150,
+    "length_ft": 684,
+    "basis": "Above the straight cut the line is rough, then meets a cliff where the ground jumps 260 ft in 170 ft: too steep for open track, and taken to be the inclined tunnel the sources give as 335 or 363 ft long, whose exact line is not found. It comes out on the plateau and ends at a terrace at 8,916 ft. Measured along this course the incline is about 3,130 ft on the level and rises 1,168 ft, against 3,100 and 1,165 in the sources. Note of 3 Dec 2026: the engineer's article of 1902 says the railway ran 'from the south end of the Skaguay tunnel', so its top is now drawn at the platform there and not on the terrace 70 ft above, which was the wagon landing. The same article puts on this upper part a 'bridge 70 feet in height' just above an inclined tunnel 335 ft long, both on a 40 per cent grade. Neither has been found on the lidar: one line fits the description loosely, among many, and is not drawn. So a high bridge and a tunnel stood on this stretch and their places are not known. The railway rose about 1,095 ft; the 1,163 to 1,165 ft of the accounts is the plant's head of water, from the full reservoir to the plant, not the railway's rise. Note of 7 Dec 2026: this record now covers only the last stretch, from the head of the trestle to the top; the tunnel and the trestle below it have records of their own, both conjecture. The line here is a straight join and is not the course: a straight line passes under about 100 ft of rock. Two readings are open. A gentle run of about 13 per cent round to the platform at the water tunnel's mouth fits the 12.5 per cent the Electrical Review gives as the least grade and the magazine view of the top, which shows the track curving gently across a yard at the cliff's foot to the tunnel mouth, with the wooden standpipe beside it and the hoist's buildings on the ledge above. A steep straight up the rock rib fits the magazine view of the trestle, where the track goes on steeply above it along the cliff, but needs a fill or second trestle of 130 ft or more across a side gully. Probably some of each: steep along the cliff, then easing onto the yard; that is a guess. The top itself stays at the platform (8,848 ft), where Engineering News puts the upper terminus, 'at the lower end of the tunnel'. The 1951 map's line above the bend runs about 250 ft east of all this and is taken to be drawn by eye.",
     "sources": [
      "source:lidar-3dep",
      "source:hardesty-1903",
      "source:jones-1902",
-     "source:electrical-review-1907"
+     "source:electrical-review-1907",
+     "source:birkinbine-cassiers-1906",
+     "source:usgs-big-bull-mountain-1951"
     ],
     "valid_from": 1901,
     "valid_to": 1965,
     "status": "draft",
     "contributor": "project",
-    "updated": "2026-12-03"
+    "updated": "2026-12-07"
    }
   },
   {
@@ -23119,6 +23151,87 @@
     "contributor": "project",
     "updated": "2026-11-27",
     "valid_from": 1879
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.053935,
+      38.638057
+     ],
+     [
+      -105.054361,
+      38.638806
+     ]
+    ]
+   },
+   "properties": {
+    "id": "feature:skaguay-incline-tunnel",
+    "name": "Inclined tunnel on the Skaguay incline (placed from the figures; neither mouth seen)",
+    "kind": "tunnel",
+    "grade": "conjecture",
+    "error_ft": 100,
+    "length_ft": 322,
+    "basis": "The accounts of the time put an inclined tunnel on the railway, on a 40 per cent grade, directly below a high trestle: 363 ft long by Engineering News (1903), 335 ft by the company's engineer (1902, 1907). It is a different tunnel from the 1,536 ft water tunnel above. Its lower mouth is inferred: the open cut from the plant ends against a rock knob that stands 67 to 87 ft above a 40 per cent line, with no cut over it, and that is the only place on the railway where the line has to go underground (38.638057, -105.053935, about 8,509 ft, good to about 40 ft). Its direction and upper mouth are conjecture: a research helper tried every straight tunnel of 300 to 400 ft at 40 per cent from there that comes out where a 40 per cent trestle need stand no more than 55 to 85 ft high, and all the answers run north-north-west (bearing 330 to 344 degrees) to mouths between 38.638769, -105.054567 and 38.638904, -105.054142. The line drawn is the middle one, 322 ft on the slope, coming out at about 8,628 ft. No portal, spoil or collapse shows on the lidar or on the government's air photographs of 2011 to 2023. The magazine photograph of the trestle shows open track curving sharply on a fill for 100 ft or more below it, so the upper mouth may lie lower or further back than drawn. A later writer (Holbrook, 1958, second-hand) gives a tunnel 10 by 8 ft and 185 ft long, against three figures of the time; not used. A visit should look at the top of the cut for a portal or a filled adit, and near 38.6388, -105.0544 at about 8,630 ft.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:hardesty-1903",
+     "source:jones-1902",
+     "source:electrical-review-1907",
+     "source:birkinbine-cassiers-1906",
+     "source:holbrook-compressed-air-1958"
+    ],
+    "valid_from": 1901,
+    "valid_to": 1965,
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.054361,
+      38.638806
+     ],
+     [
+      -105.054911,
+      38.639338
+     ],
+     [
+      -105.055099,
+      38.63952
+     ]
+    ]
+   },
+   "properties": {
+    "id": "feature:skaguay-incline-trestle",
+    "name": "High trestle on the Skaguay incline, 70 ft (placed from the figures; not seen on the ground)",
+    "kind": "trestle",
+    "grade": "conjecture",
+    "error_ft": 100,
+    "length_ft": 360,
+    "basis": "The accounts of the time: 'a high trestle, on a 40% grade, and with a maximum height of 70 ft', beginning 40 or 50 ft below the joint of the wood and steel pipes and followed, going down, by the inclined tunnel (Engineering News, 1903); 'a bridge 70 feet in height' just above the tunnel (the company's engineer, 1902); 74 ft (Cassier's, 1906). It carried the track with the steel pipe beneath it. Three photographs show it, two of them in the atlas from the journals and one from the Denver Public Library: a timber trestle of five or six tiers standing at the foot of a great cliff, the track coming onto its lower end round a sharp curve on a fill and going on above it, steeply and straight, along a ledge cut in the cliff. Where it stood is conjecture. The line drawn is a research helper's, from geometry alone: leaving the tunnel's upper mouth it climbs north-west at 40 per cent across the shallow head of a ravine, about 335 ft on the level, its deck at most about 62 ft above the ground (others of the same family give 69 to 78 ft), ending against rising rock at about 8,762 ft; further east the ravine is too deep for a 70 ft trestle. No timber, footing or bench shows on the lidar or the air photographs, and no photograph could be fitted to the ground: both tries failed. The photograph's open curve below the trestle is not in the line drawn, which starts the trestle at the tunnel's mouth. A later writer (Holbrook, 1958, second-hand) speaks of trestles, 'one of which is 110 feet above the bed of the creek'; not explained. Settling it wants a visit or a better photograph fit.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:hardesty-1903",
+     "source:jones-1902",
+     "source:electrical-review-1907",
+     "source:birkinbine-cassiers-1906",
+     "source:dpl-skaguay-photograph",
+     "source:holbrook-compressed-air-1958"
+    ],
+    "valid_from": 1901,
+    "valid_to": 1965,
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-07"
    }
   }
  ]
