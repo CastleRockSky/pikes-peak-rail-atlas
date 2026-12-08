@@ -28165,7 +28165,7 @@
   "valid_to": 1920,
   "grade": "measured",
   "error_ft": 40,
-  "basis": "From the edge of Colorado Springs to Cameron the line is one continuous route of 36.26 miles, tested against the 1 m lidar mile by mile: 90 per cent of what could be tested lies on smooth ground under 4.5 per cent, and each mile carries its own grade and error (see atlas/tools/once_route_shortline.py). It is the OpenStreetMap pieces put in order, with two gaps (1.1 and 6.2 miles) followed along Gold Camp Road, which runs on the grade. Against the timetable of 26 September 1909, Duffields, Rosemont and Cameron Junction each fall 2.9 to 3.0 miles later on the route than their printed miles from Colorado Springs Yard, so the route's length agrees with the timetable to a tenth of a mile over 21 miles, and it begins about 3 miles out from the yard (that first stretch is the next route). Part of the route has no 1 m lidar and is untested. West of Cameron the pieces are as OpenStreetMap has them. Inside Colorado Springs the line is 2.82 miles from the yards south of the city centre to the start of the route above (63 per cent smooth on the 1 m lidar, weighted by length). The only map read that draws the railway here is the USGS sheet of 1909 at 1:125,000, good to about 400 ft. West of 8th Street a road on the USGS sheet of 1948 lies along that line: a long S-curve, a section-line road and diagonal now built over, and Lower Gold Camp Road, whose bench tests 80 per cent smooth. All of it is inferred. The drawn length is 2.79 miles against the 2.95 the timetable of 1909 implies; the yard itself is not located, and the branch to the Colorado City mills, which the 1909 sheet draws leaving near Colorado City Junction, is not traced (see atlas/tools/once_route_shortline_colorado_springs.py). West of Cameron the main line into Cripple Creek (by Hoosier Pass, Fairview and Poverty Gulch) is a trace of 5.29 miles from the USGS district map surveyed in 1894 and revised in 1902-1903 (Professional Paper 54, plate 1), which letters it with the railway's name. It is inferred and good to about 250 to 300 ft, except as said below (the map was first laid about 725 ft too far east-north-east; the trace was moved on 1 Dec 2026 by the measured correction): 28 per cent of it reads as a smooth grade on the 1 m lidar, because east of Poverty Gulch all of it is now inside the open-pit mine. Its length has no clean check: Poor's 1902 gives 45.82 miles from Colorado Springs to Cripple Creek and the 1909 timetable puts Cameron Junction 39.5 miles from the yard, which would make this run about 6.3 miles against roughly 4.4 to 4.6 traced; the two figures are counted from different points and the difference is not explained (see atlas/tools/once_route_district.py). The branch from Cameron to Victor and the electric lines are not traced. Other pieces west of Cameron are as OpenStreetMap has them. Redrawn on 29 November 2026 between the town and the Poverty Gulch horseshoe: the first trace there followed a second railway on the other side of the gulch, taken to be the High Line electric, and now follows the line the map letters (good to about 300 ft). Between the horseshoe and Fairview the trace is probably still on the electric line; the steam road's route there is not found and that stretch is conjecture (see atlas/tools/once_shortline_poverty_gulch_redraw.py). A camera fitted to Harlan's photograph of the Poverty Gulch trestle had pointed about 1,000 ft west-south-west of the map's crossing as first placed; the corrected crossing lies about 760 ft that way, so the two may agree (see the Poverty Gulch trestle's own notes). At Cameron the line goes round a horseshoe south-west of the town (now under mine waste; from the map alone, 150 ft), up the west side of the town, across the Midland Terminal on the level and east to meet the line from Colorado Springs (traced on 1 Dec 2026; see atlas/tools/once_shortline_cameron_loop.py). From 1 Dec 2026 the first 1.3 miles, from the edge of Cripple Creek up Poverty Gulch, over the trestle and round the horseshoe, are no longer from the map but lie on the bench found on the 1 m lidar, good to about 20 ft, with the trestle's two ends placed to 35 to 50 ft (see atlas/tools/once_mt_valuation_line_and_poverty_gulch_bench.py). The branch from Cameron to Victor is 4.27 miles traced from the USGS map of 1903, correctly placed (74 per cent of it on smooth ground on the 1 m lidar); Poor's Manual of 1902 gives 5.13 miles, and with the 0.4 mile at Cameron not traced about half a mile is unexplained. The map letters the railway beside the Midland Terminal from Pinnacle Park to Victor Pass. Near Victor Pass the trace reverses direction at a point beside the Midland Terminal: a switchback inferred from the map's sharp junction and from levels, which no written source mentions. Through Goldfield it is the bench the atlas had already tested (measured, 20 ft), and the loop east of Goldfield, about 300 degrees, is drawn on the map and lies on a bench. Below it the line passes the Taylor and Brunton sampler and the east side of the Independence mill, where the Sanborn sheets letter 'C. S. & C. C. D. RY. (MAIN LINE)', and ends at Second Street and Diamond Avenue. The papers have it reach Victor on 6 to 10 November 1901. Where a bench survives the piece is inferred to about 40 ft; elsewhere 160 to 200 ft. The year 1920 is a later writer's (see atlas/tools/once_electric_lines_golden_circle_victor_branch.py). At Colorado Springs a connection of 1.16 miles ran from the Short Line's yard to the Santa Fe's main track (smoothness on the lidar: not yet tested). Poor's Manual of 1902 prints it as a 'branch connection with Atchison System, 1.05 m.', and by 1907 the Short Line's passenger trains used it to reach the Santa Fe union depot. Its middle part is read from the Sanborn map of 1907 and its two ends are conjecture; each piece carries its own grade.",
+  "basis": "From the edge of Colorado Springs to Cameron the line is one continuous route of 36.26 miles, tested against the 1 m lidar mile by mile: 90 per cent of what could be tested lies on smooth ground under 4.5 per cent, and each mile carries its own grade and error (see atlas/tools/once_route_shortline.py). It is the OpenStreetMap pieces put in order, with two gaps (1.1 and 6.2 miles) followed along Gold Camp Road, which runs on the grade. Against the timetable of 26 September 1909, Duffields, Rosemont and Cameron Junction each fall 2.9 to 3.0 miles later on the route than their printed miles from Colorado Springs Yard, so the route's length agrees with the timetable to a tenth of a mile over 21 miles, and it begins about 3 miles out from the yard (that first stretch is the next route). Part of the route has no 1 m lidar and is untested. West of Cameron the pieces are as OpenStreetMap has them. Inside Colorado Springs the line is 2.82 miles from the yards south of the city centre to the start of the route above (63 per cent smooth on the 1 m lidar, weighted by length). The only map read that draws the railway here is the USGS sheet of 1909 at 1:125,000, good to about 400 ft. West of 8th Street a road on the USGS sheet of 1948 lies along that line: a long S-curve, a section-line road and diagonal now built over, and Lower Gold Camp Road, whose bench tests 80 per cent smooth. All of it is inferred. The drawn length is 2.79 miles against the 2.95 the timetable of 1909 implies; the yard itself is not located, and the branch to the Colorado City mills, which the 1909 sheet draws leaving near Colorado City Junction, is not traced (see atlas/tools/once_route_shortline_colorado_springs.py). West of Cameron the main line into Cripple Creek (by Hoosier Pass, Fairview and Poverty Gulch) is a trace of 5.29 miles from the USGS district map surveyed in 1894 and revised in 1902-1903 (Professional Paper 54, plate 1), which letters it with the railway's name. It is inferred and good to about 250 to 300 ft, except as said below (the map was first laid about 725 ft too far east-north-east; the trace was moved on 1 Dec 2026 by the measured correction): 28 per cent of it reads as a smooth grade on the 1 m lidar, because east of Poverty Gulch all of it is now inside the open-pit mine. Its length has no clean check: Poor's 1902 gives 45.82 miles from Colorado Springs to Cripple Creek and the 1909 timetable puts Cameron Junction 39.5 miles from the yard, which would make this run about 6.3 miles against roughly 4.4 to 4.6 traced; the two figures are counted from different points and the difference is not explained (see atlas/tools/once_route_district.py). The branch from Cameron to Victor and the electric lines are not traced. Other pieces west of Cameron are as OpenStreetMap has them. Redrawn on 29 November 2026 between the town and the Poverty Gulch horseshoe: the first trace there followed a second railway on the other side of the gulch, taken to be the High Line electric, and now follows the line the map letters (good to about 300 ft). Between the horseshoe and Fairview the trace is probably still on the electric line; the steam road's route there is not found and that stretch is conjecture (see atlas/tools/once_shortline_poverty_gulch_redraw.py). A camera fitted to Harlan's photograph of the Poverty Gulch trestle had pointed about 1,000 ft west-south-west of the map's crossing as first placed; the corrected crossing lies about 760 ft that way, so the two may agree (see the Poverty Gulch trestle's own notes). At Cameron the line goes round a horseshoe south-west of the town (now under mine waste; from the map alone, 150 ft), up the west side of the town, across the Midland Terminal on the level and east to meet the line from Colorado Springs (traced on 1 Dec 2026; see atlas/tools/once_shortline_cameron_loop.py). From 1 Dec 2026 the first 1.3 miles, from the edge of Cripple Creek up Poverty Gulch, over the trestle and round the horseshoe, are no longer from the map but lie on the bench found on the 1 m lidar, good to about 20 ft, with the trestle's two ends placed to 35 to 50 ft (see atlas/tools/once_mt_valuation_line_and_poverty_gulch_bench.py). The branch from Cameron to Victor is 4.77 miles traced from the USGS map of 1903, correctly placed (74 per cent of it on smooth ground on the 1 m lidar); Poor's Manual of 1902 gives 5.13 miles, and with the 0.4 mile at Cameron not traced about half a mile is unexplained. The map letters the railway beside the Midland Terminal from Pinnacle Park to Victor Pass. Near Victor Pass the trace reverses direction at a point beside the Midland Terminal: a switchback inferred from the map's sharp junction and from levels, which no written source mentions. Through Goldfield it is the bench the atlas had already tested (measured, 20 ft), and the loop east of Goldfield, about 300 degrees, is drawn on the map and lies on a bench. Below it the line passes the Taylor and Brunton sampler and the east side of the Independence mill, where the Sanborn sheets letter 'C. S. & C. C. D. RY. (MAIN LINE)', and ends at Second Street and Diamond Avenue. The papers have it reach Victor on 6 to 10 November 1901. Where a bench survives the piece is inferred to about 40 ft; elsewhere 160 to 200 ft. The year 1920 is a later writer's (see atlas/tools/once_electric_lines_golden_circle_victor_branch.py). At Colorado Springs a connection of 1.16 miles ran from the Short Line's yard to the Santa Fe's main track (smoothness on the lidar: not yet tested). Poor's Manual of 1902 prints it as a 'branch connection with Atchison System, 1.05 m.', and by 1907 the Short Line's passenger trains used it to reach the Santa Fe union depot. Its middle part is read from the Sanborn map of 1907 and its two ends are conjecture; each piece carries its own grade.",
   "sources": [
    "source:osm-railways",
    "source:wikipedia-cscc",
@@ -28179,7 +28179,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "notes": "From Poor's 1902: chartered 13 April 1897 as the Cripple Creek District Railway, present name adopted 17 November 1897; the electric line from Cripple Creek to Victor opened 1 January 1898, the line via Anaconda 9 September 1900, 'the other lines in 1901'; main line Colorado Springs to Cripple Creek 45.82 miles; standard gauge. From Moody's 1917: leased to the Florence and Cripple Creek from the Colorado and Southern on 1 November 1911. Still from secondary sources: the opening day of 8 April 1901, and the end, about 1920, with the rails lifted by 1922 and the grade sold for a toll road, later Gold Camp Road.",
   "railway": "Colorado Springs and Cripple Creek District Railway",
   "gauge": "standard",
@@ -42869,140 +42869,24 @@
        38.731925
       ],
       [
-       -105.120266,
-       38.729757
+       -105.119629,
+       38.731245
       ],
       [
-       -105.120338,
-       38.729687
+       -105.119824,
+       38.730524
       ],
       [
-       -105.120398,
-       38.729611
+       -105.120283,
+       38.729937
       ],
       [
-       -105.120444,
-       38.729529
+       -105.1208,
+       38.729666
       ],
       [
-       -105.120508,
-       38.729454
-      ],
-      [
-       -105.120578,
-       38.729384
-      ],
-      [
-       -105.120669,
-       38.729328
-      ],
-      [
-       -105.120753,
-       38.729267
-      ],
-      [
-       -105.120843,
-       38.72921
-      ],
-      [
-       -105.120931,
-       38.729153
-      ],
-      [
-       -105.121018,
-       38.729094
-      ],
-      [
-       -105.121095,
-       38.729027
-      ],
-      [
-       -105.121178,
-       38.728964
-      ],
-      [
-       -105.121277,
-       38.728921
-      ],
-      [
-       -105.121379,
-       38.72888
-      ],
-      [
-       -105.121461,
-       38.728817
-      ],
-      [
-       -105.121538,
-       38.728751
-      ],
-      [
-       -105.121621,
-       38.728689
-      ],
-      [
-       -105.121731,
-       38.728669
-      ],
-      [
-       -105.121807,
-       38.728694
-      ],
-      [
-       -105.121732,
-       38.728638
-      ],
-      [
-       -105.121781,
-       38.72856
-      ],
-      [
-       -105.121787,
-       38.728473
-      ],
-      [
-       -105.121812,
-       38.728389
-      ],
-      [
-       -105.121892,
-       38.728324
-      ],
-      [
-       -105.121978,
-       38.728265
-      ],
-      [
-       -105.122074,
-       38.728215
-      ],
-      [
-       -105.122172,
-       38.728168
-      ],
-      [
-       -105.12227,
-       38.728121
-      ],
-      [
-       -105.12237,
-       38.728077
-      ],
-      [
-       -105.122469,
-       38.72803
-      ],
-      [
-       -105.122571,
-       38.727989
-      ],
-      [
-       -105.122677,
-       38.727953
-      ],
-      [
-       -105.12345,
-       38.727449
+       -105.121237,
+       38.729468
       ]
      ]
     },
@@ -43010,7 +42894,84 @@
     "valid_to": 1920,
     "grade": "inferred",
     "error_ft": 100,
-    "basis": "The same branch through the yard at Victor Pass and down to the wye below it, 0.40 miles: the plate of 1903 draws four tracks fanning south-west from the pass; the Short Line is taken to be the north-western, by following on from the lettered track. The line is the middle of the bundle, and the error covers its width. The ground at the summit is regraded flat. The plate draws the arc toward Goldfield leaving this bundle facing west, so a train from the pass could enter it only by backing.",
+    "basis": "The Short Line's branch from Cameron to Victor, redrawn on 7 Dec 2026 between Victor Pass and the top of the arc to Goldfield (research/victor/v86-lillie-loop-ground.md). From the summit at Victor Pass to the head of the upper bench, 0.21 mile: the Geological Survey's map of 1903 (Professional Paper 54, plate 1) draws a line leaving the yard at the pass on its north-west side. The ground at the summit is regraded flat (about 10,197 to 10,207 ft), so nothing can be measured here.",
+    "from_route": "routes/short-line-victor-branch.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -105.121237,
+       38.729468
+      ],
+      [
+       -105.121501,
+       38.729278
+      ],
+      [
+       -105.121754,
+       38.729089
+      ],
+      [
+       -105.12203,
+       38.728917
+      ],
+      [
+       -105.122306,
+       38.728737
+      ],
+      [
+       -105.122582,
+       38.728574
+      ],
+      [
+       -105.122743,
+       38.728502
+      ],
+      [
+       -105.123214,
+       38.72833
+      ],
+      [
+       -105.123559,
+       38.728231
+      ],
+      [
+       -105.123881,
+       38.72814
+      ],
+      [
+       -105.124203,
+       38.728059
+      ],
+      [
+       -105.124536,
+       38.727986
+      ],
+      [
+       -105.124916,
+       38.727923
+      ],
+      [
+       -105.125261,
+       38.727904
+      ],
+      [
+       -105.125606,
+       38.727922
+      ],
+      [
+       -105.125859,
+       38.727913
+      ]
+     ]
+    },
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "measured",
+    "error_ft": 30,
+    "basis": "The Short Line's branch from Cameron to Victor, redrawn on 7 Dec 2026 between Victor Pass and the top of the arc to Goldfield (research/victor/v86-lillie-loop-ground.md). West along an upper bench, 0.28 mile: a graded bench on the 1 m lidar, found in cross-sections every 50 ft, rising west at a steady 1.2 per cent from about 10,212 to 10,227 ft while the Midland Terminal's bench below it falls the other way; today's road runs on it. The 1903 map's line lies on it within about 15 ft. The bench is measured; that it was the Short Line's is inferred, from the map, from the junction at the Lillie mine (Engineering News of 1902 names a 'Lilly Junction' on this railway) and from the height: the railway's published 'Victor Pass, 10,230 ft' fits the top of this bench (about 10,228 ft) and not today's ground at the pass (about 10,200 ft). The railway's other published heights agree with the lidar within about 4 ft at Cameron, Hoosier Pass and Victor.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -43462,6 +43423,35 @@
      "type": "LineString",
      "coordinates": [
       [
+       -105.123718,
+       38.727149
+      ],
+      [
+       -105.123546,
+       38.727284
+      ],
+      [
+       -105.123374,
+       38.72742
+      ],
+      [
+       -105.12345,
+       38.727449
+      ]
+     ]
+    },
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "inferred",
+    "error_ft": 20,
+    "basis": "The Short Line's branch from Cameron to Victor, redrawn on 7 Dec 2026 between Victor Pass and the top of the arc to Goldfield (research/victor/v86-lillie-loop-ground.md). Along a narrow bank on the outer lip of the Midland Terminal's bench to the top of the arc to Goldfield, 0.03 mile: the bank is measured on the lidar, 25 to 35 ft wide at the base, its crest rising south-west at 3.3 per cent while the bench beside it falls, and ending abruptly 9 ft above the bench; its other end meets the arc at the arc's own level and grade. That it carried the Short Line up to the bridge is inferred; it could also be the tail of a backing track or a ramp to the foundations beside its end.",
+    "from_route": "routes/short-line-victor-branch.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
        -105.124332,
        38.717289
       ],
@@ -43660,6 +43650,162 @@
     "grade": "measured",
     "error_ft": 20,
     "basis": "The Short Line's branch from Cameron to Victor, piece 7 of 13 (0.60 mile): traced from the USGS map of 1903 (Professional Paper 54, plate 1), correctly placed. A graded bench survives on the 1 m lidar under this stretch and the trace is slid onto it. It is the bench through Goldfield that the atlas tested and entered on 24 Nov 2026 (96 per cent smooth). The bench climbs or falls at about 3.7 per cent.",
+    "from_route": "routes/short-line-victor-branch.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -105.124362,
+       38.726662
+      ],
+      [
+       -105.12404,
+       38.726905
+      ],
+      [
+       -105.123718,
+       38.727149
+      ]
+     ]
+    },
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "conjecture",
+    "error_ft": 100,
+    "basis": "The Short Line's branch from Cameron to Victor, redrawn on 7 Dec 2026 between Victor Pass and the top of the arc to Goldfield (research/victor/v86-lillie-loop-ground.md). Over the Midland Terminal and on to the end of a surviving bank, 0.05 mile: the bank's straight crest carried on south-west. This is where the 48 ft girder is thought to have stood (structure:victor:short-line-girder-over-mt); nothing of it or of this approach survives.",
+    "from_route": "routes/short-line-victor-branch.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -105.125859,
+       38.727913
+      ],
+      [
+       -105.12617,
+       38.72784
+      ],
+      [
+       -105.126503,
+       38.727777
+      ],
+      [
+       -105.126722,
+       38.727723
+      ],
+      [
+       -105.126929,
+       38.727659
+      ],
+      [
+       -105.127101,
+       38.72756
+      ]
+     ]
+    },
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "inferred",
+    "error_ft": 40,
+    "basis": "The Short Line's branch from Cameron to Victor, redrawn on 7 Dec 2026 between Victor Pass and the top of the arc to Goldfield (research/victor/v86-lillie-loop-ground.md). From the bench to the junction of lines north-east of the Lillie mine, 0.07 mile: the 1903 map's line leaves the bench and curves south-west; a curved terrace edge on the lidar follows it. The branch's summit, about 10,228 ft, is at the start of this piece (38.72793, -105.12580, to about 40 ft).",
+    "from_route": "routes/short-line-victor-branch.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -105.126201,
+       38.725921
+      ],
+      [
+       -105.125856,
+       38.726038
+      ],
+      [
+       -105.125396,
+       38.726201
+      ],
+      [
+       -105.124821,
+       38.726445
+      ],
+      [
+       -105.124362,
+       38.726662
+      ]
+     ]
+    },
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "conjecture",
+    "error_ft": 100,
+    "basis": "The Short Line's branch from Cameron to Victor, redrawn on 7 Dec 2026 between Victor Pass and the top of the arc to Goldfield (research/victor/v86-lillie-loop-ground.md). From the bottom of the loop north-east to the Midland Terminal, 0.11 mile: as the 1903 map draws it. Nothing survives: sections every 30 ft show no bank or cut over 2 ft on an open hillside. A track falling at about 3 per cent would have stood 3 to 20 ft above today's ground, on timber or on a bank since removed. The loop's east side is not found on the ground either.",
+    "from_route": "routes/short-line-victor-branch.json"
+   },
+   {
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -105.127101,
+       38.72756
+      ],
+      [
+       -105.127193,
+       38.727425
+      ],
+      [
+       -105.12725,
+       38.727253
+      ],
+      [
+       -105.127273,
+       38.727046
+      ],
+      [
+       -105.127249,
+       38.726731
+      ],
+      [
+       -105.127226,
+       38.726551
+      ],
+      [
+       -105.12718,
+       38.726334
+      ],
+      [
+       -105.127064,
+       38.72619
+      ],
+      [
+       -105.126903,
+       38.726064
+      ],
+      [
+       -105.126684,
+       38.726001
+      ],
+      [
+       -105.126466,
+       38.725957
+      ],
+      [
+       -105.126201,
+       38.725921
+      ]
+     ]
+    },
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "inferred",
+    "error_ft": 50,
+    "basis": "The Short Line's branch from Cameron to Victor, redrawn on 7 Dec 2026 between Victor Pass and the top of the arc to Goldfield (research/victor/v86-lillie-loop-ground.md). Round the west side of a loop past the Lillie mine to its bottom, 0.15 mile: the 1903 map draws a loop round the Lillie and the next shaft south. Its upper part is under the Lillie's dump and cannot be tested; below that a raised curved bank survives on the lidar under the map's loop, falling at about 4 per cent to a flat at about 10,186 ft.",
     "from_route": "routes/short-line-victor-branch.json"
    },
    {
@@ -44637,7 +44783,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "notes": "Incorporated 9 August 1892 under Colorado laws; 29.4 miles from Divide to Cripple Creek with a branch to Victor; controlled by the Cripple Creek Central from 1904 (Moody's 1917). The timetable of 14 July 1895 runs Divide, Gillett, Grassy, Independence, Victor, with a stage from Grassy to Cripple Creek; by the table of 26 September 1909 Cripple Creek is a station at 30 miles. From 1920 the tables run from Colorado Springs; from January 1945 they are marked freight service only; the last read is March 1948. Still from secondary sources: rails to Midland in December 1893 and Gillett on 4 July 1894, into Cripple Creek in December 1895, last run February 1949. The drawn line is dated from 1894.",
   "railway": "Midland Terminal Railway",
   "gauge": "standard",
@@ -53953,7 +54099,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "notes": "Narrow gauge (3 ft). Poor's 1895 gives incorporation on 11 May 1893; Poor's 1899 says chartered 10 May 1893 and road opened 1 September 1894; Florence to Cripple Creek 40.3 miles. Moody's 1917: dissolved 1 May 1915, its assets conveyed to the Golden Circle Railroad, renamed the Cripple Creek and Colorado Springs. Secondary sources give other days (first train into Cripple Creek 1 July 1894; dissolved 27 April 1915) and the flood of 21 July 1912 that wrecked the canyon line; the drawn tunnels are dated to 1912 on that account.",
   "railway": "Florence and Cripple Creek Railroad",
   "gauge": "narrow",
@@ -84255,40 +84401,40 @@
        38.720608
       ],
       [
-       -105.13024,
-       38.720239
+       -105.130199,
+       38.720237
       ],
       [
-       -105.130412,
+       -105.130395,
        38.719842
       ],
       [
-       -105.130561,
-       38.719608
+       -105.130544,
+       38.719606
       ],
       [
-       -105.130859,
+       -105.130853,
        38.71913
       ],
       [
-       -105.1311,
-       38.718724
+       -105.131093,
+       38.718723
       ],
       [
-       -105.131352,
-       38.718327
+       -105.131421,
+       38.718325
       ],
       [
-       -105.131479,
-       38.718066
+       -105.131667,
+       38.718067
       ],
       [
-       -105.131846,
-       38.717705
+       -105.131765,
+       38.717965
       ],
       [
-       -105.132144,
-       38.717389
+       -105.132336,
+       38.717363
       ]
      ]
     },
@@ -84296,7 +84442,7 @@
     "valid_to": 1915,
     "grade": "inferred",
     "error_ft": 80,
-    "basis": "The Golden Circle Railroad: the loop and the west leg past the Eagle sampler (no. 256) (0.38 mile). Traced on the plate's ink with map_trace.ink (true-ground waypoints) and slid onto the lidar bench: 3,022 to 3,042 m, smooth (rms 0.1-0.8 m), climbing 2.5-4.2 per cent to the south, as a 4 per cent railway climbing from Goldfield toward the Portland should.",
+    "basis": "The Golden Circle Railroad: the loop and the west leg past the Eagle sampler (no. 256) (0.38 mile). Traced on the plate's ink with map_trace.ink (true-ground waypoints) and slid onto the lidar bench: 3,022 to 3,042 m, smooth (rms 0.1-0.8 m), climbing 2.5-4.2 per cent to the south, as a 4 per cent railway climbing from Goldfield toward the Portland should. Note of 8 Dec 2026: its upper part was traced again on the 1 m lidar as one bench climbing a steady 4.0 per cent for 1,070 ft, and its last vertices were moved 2 to 100 ft onto it. The bench ends at 38.717965, -105.131765 (about 9,982 ft), against the inside of the curved bench taken for the Midland Terminal's; the last vertex is the far side of the 275 ft gap in which the steel viaduct is thought to have stood.",
     "from_route": "routes/golden-circle.json"
    },
    {
@@ -84304,28 +84450,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       -105.132144,
-       38.717389
+       -105.132336,
+       38.717363
       ],
       [
-       -105.132627,
-       38.71719
+       -105.132625,
+       38.717207
       ],
       [
-       -105.133271,
-       38.717054
+       -105.133273,
+       38.71708
       ],
       [
-       -105.1338,
-       38.717126
+       -105.133801,
+       38.717125
       ],
       [
-       -105.134444,
-       38.717044
+       -105.134445,
+       38.717063
       ],
       [
-       -105.134824,
-       38.716872
+       -105.134826,
+       38.716885
       ]
      ]
     },
@@ -84333,7 +84479,7 @@
     "valid_to": 1915,
     "grade": "conjecture",
     "error_ft": 150,
-    "basis": "The Golden Circle Railroad: the junction of lines north-east of the Taylor & Brunton sampler, and on past the sampler (0.15 mile). The plate's lines meet and cross here; the lidar has a 3,042 m curved bench and a 3,050 m bench that ends above it; the line is put on the 3,050 m bench past the sampler (3,050-3,054 m, rising west 3.5-4.7 per cent).",
+    "basis": "The Golden Circle Railroad: the junction of lines north-east of the Taylor & Brunton sampler, and on past the sampler (0.15 mile). The plate's lines meet and cross here; the lidar has a 3,042 m curved bench and a 3,050 m bench that ends above it; the line is put on the 3,050 m bench past the sampler (3,050-3,054 m, rising west 3.5-4.7 per cent). Note of 8 Dec 2026: its vertices were moved 1 to 56 ft onto a curved bench that begins at 38.717363, -105.132336 (about 10,000 ft) and lies within 3 to 8 ft of the Golden Circle's 4 per cent grade carried on from the end of its bench below. That this bench was the Golden Circle's is inferred from that fit alone, and weakly: it is level for 300 ft beside the sampler and is lost under haul roads further on.",
     "from_route": "routes/golden-circle.json"
    },
    {
@@ -84407,8 +84553,8 @@
      "type": "LineString",
      "coordinates": [
       [
-       -105.134824,
-       38.716872
+       -105.134826,
+       38.716885
       ],
       [
        -105.138768,
@@ -84424,10 +84570,10 @@
     "valid_to": 1915,
     "grade": "conjecture",
     "error_ft": 300,
-    "basis": "From the Taylor and Brunton sampler up to and through the steel tunnel at the Portland No. 1 shaft: a straight guess joining the bench at the sampler to the tunnel as placed from photographs on 1 Dec 2026 (see the tunnel's own record, good to 150 to 200 ft). The course between is not known: the ground is the open pit and its haul roads. It replaces a guess that ran to the Portland No. 2 dump, 400 to 600 ft further north, which the photographs do not support.",
+    "basis": "From the Taylor and Brunton sampler up to and through the steel tunnel at the Portland No. 1 shaft: a straight guess joining the bench at the sampler to the tunnel as placed from photographs on 1 Dec 2026 (see the tunnel's own record, good to 150 to 200 ft). The course between is not known: the ground is the open pit and its haul roads. It replaces a guess that ran to the Portland No. 2 dump, 400 to 600 ft further north, which the photographs do not support. Note of 8 Dec 2026: its first vertex moved 5 ft to stay joined to the piece before. Carried on at 4 per cent the line would reach the tunnel's lower portal 25 to 45 ft higher than the portal as placed from the photographs; not explained.",
     "from_route": "routes/golden-circle.json"
    }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-07"
  }
 ]

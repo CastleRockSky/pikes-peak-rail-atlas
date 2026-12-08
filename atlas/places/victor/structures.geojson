@@ -12154,7 +12154,7 @@
     "valid_to": 1915,
     "grade": "inferred",
     "error_ft": 200,
-    "basis": "The Golden Circle Railroad's steel tunnel through the west dump of the Portland No. 1 (Burns) shaft: by Engineering News of 1898, as a helper read it, 242 ft long and 14 ft wide on a 4 per cent grade, of steel posts and arches lined with plate, driven from December 1897 to April 1898. It was built in an open cut and buried. The Denver library's photographs of the work (X-62559 to X-62569, Z-5649) show the ribs standing in the cut under a timber trestle; one (X-62564, looked at by the atlas's editor) shows them beside a shaft house lettered 'PORTLAND G.M.Co.' with three stacks, which a helper matched to the Burns plant as the Sanborn sheet of 1900 draws it. Placed from two of those pictures: their cameras' directions are fixed by the far skyline on the lidar (to 2.5 and 4 degrees), and their distances by the lettered building's width and a man's height, which is the weaker part. Lower (south-east) portal about 38.716192, -105.138768, good to 150 ft; upper (north-west) portal about 38.716687, -105.139332, good to 200 ft; the line bears about 138 degrees from upper to lower. The length drawn is the printed 242 ft, not a measurement. A check the placing did not use: 4 per cent down from the lower portal reaches the railway's bench at the Taylor and Brunton sampler. No Sanborn sheet letters the tunnel. Nothing shows on the lidar: the upper end has been dug away by the open pit and the lower end lies under 25 to 45 ft of haul-road fill, where it may survive buried, which is a guess.",
+    "basis": "The Golden Circle Railroad's steel tunnel through the west dump of the Portland No. 1 (Burns) shaft: by Engineering News of 1898, as a helper read it, 242 ft long and 14 ft wide on a 4 per cent grade, of steel posts and arches lined with plate, driven from December 1897 to April 1898. It was built in an open cut and buried. The Denver library's photographs of the work (X-62559 to X-62569, Z-5649) show the ribs standing in the cut under a timber trestle; one (X-62564, looked at by the atlas's editor) shows them beside a shaft house lettered 'PORTLAND G.M.Co.' with three stacks, which a helper matched to the Burns plant as the Sanborn sheet of 1900 draws it. Placed from two of those pictures: their cameras' directions are fixed by the far skyline on the lidar (to 2.5 and 4 degrees), and their distances by the lettered building's width and a man's height, which is the weaker part. Lower (south-east) portal about 38.716192, -105.138768, good to 150 ft; upper (north-west) portal about 38.716687, -105.139332, good to 200 ft; the line bears about 138 degrees from upper to lower. The length drawn is the printed 242 ft, not a measurement. A check the placing did not use: 4 per cent down from the lower portal reaches the railway's bench at the Taylor and Brunton sampler. No Sanborn sheet letters the tunnel. Nothing shows on the lidar: the upper end has been dug away by the open pit and the lower end lies under 25 to 45 ft of haul-road fill, where it may survive buried, which is a guess. Note of 8 Dec 2026: a doubt on the height. The Golden Circle's bench traced on the lidar, carried on at 4 per cent from the junction north-east of the sampler, would reach this portal 25 to 45 ft higher than the rail level got from the photographs. One of the two is off, or the grade eased; not settled.",
     "sources": [
      "source:victor-research-notes-2026",
      "source:lidar-3dep",
@@ -12162,7 +12162,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-07",
     "notes": "From research/victor/v34-steel-tunnel.md. 1898 is from Engineering News; 1915 is the railway's last year by later writers, not a date for the tunnel. Earlier placings east of the shaft and beside Portland No. 2 are withdrawn. If the lettered building's width was misread the whole would lie about 80 ft further east.",
     "place": "place:victor",
     "kind": "tunnel",
@@ -12237,7 +12237,7 @@
     "valid_from": 1903,
     "grade": "inferred",
     "error_ft": 150,
-    "basis": "A short bridge on timber bents, about 50 ft long, carrying a track across a cut over another track, seen in F. L. Ransome's photograph of the Battle Mountain mines of 1903 (USGS rfl00518; looked at in an enlargement by the atlas's editor). The track beneath it curves through the cut with a string of ore cars standing beside a long timber crib wall. That it stood in 1903 is evidence. Its place is inferred: the sight line from the fitted camera to the track under the deck meets the 1 m lidar at 3,032 m (9,948 ft), on the bench of the Midland Terminal's line round the hillside above Victor, so the lower track is taken to be the Midland Terminal's; across the camera's own error the point moves 40 to 150 ft. Which railway crossed on the deck is not known: the Golden Circle, climbing to its tunnel at the Portland about 550 ft to the north, is the likelier, the High Line electric the other candidate. Engineering News says the Golden Circle crossed the Midland Terminal on a STEEL trestle built in 1898; this one is timber, so it may not be that crossing.",
+    "basis": "A short bridge on timber bents, about 50 ft long, carrying a track across a cut over another track, seen in F. L. Ransome's photograph of the Battle Mountain mines of 1903 (USGS rfl00518; looked at in an enlargement by the atlas's editor). The track beneath it curves through the cut with a string of ore cars standing beside a long timber crib wall. That it stood in 1903 is evidence. Its place is inferred: the sight line from the fitted camera to the track under the deck meets the 1 m lidar at 3,032 m (9,948 ft), on the bench of the Midland Terminal's line round the hillside above Victor, so the lower track is taken to be the Midland Terminal's; across the camera's own error the point moves 40 to 150 ft. Which railway crossed on the deck is not known: the Golden Circle, climbing to its tunnel at the Portland about 550 ft to the north, is the likelier, the High Line electric the other candidate. Engineering News says the Golden Circle crossed the Midland Terminal on a STEEL trestle built in 1898; this one is timber, so it may not be that crossing. Note of 8 Dec 2026: the levels were taken again on the lidar. The Midland Terminal's bench below it is at about 9,945 to 9,950 ft and a level platform 100 to 165 ft north at about 9,970 to 9,975 ft. As the Golden Circle the deck would need 9 to 16 per cent to reach the steel tunnel, against that railway's 4, so the Golden Circle is now the less likely; the High Line electric or a mine's track fits better. Inferred; nothing points to the lower track being other than the Midland Terminal's.",
     "sources": [
      "source:usgs-rfl00518",
      "source:victor-research-notes-2026",
@@ -12245,7 +12245,7 @@
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
+    "updated": "2026-12-07",
     "notes": "From research/victor/v31-seen.json, no. 1. valid_from is the year it is seen. An earlier guess for the Golden Circle's viaduct lies about 1,500 ft east of here, near the Taylor and Brunton sampler; whether there were two crossings is open.",
     "place": "place:victor",
     "kind": "trestle",
@@ -13554,6 +13554,74 @@
     "placeholder": false,
     "material": "iron clad",
     "use": "mine (closed in 1908 and 1919)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.132912,
+     38.717176
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:golden-circle-viaduct-over-mt",
+    "name": "Golden Circle Railroad steel viaduct over the Midland Terminal, 1898 (not placed: somewhere on this 600 ft)",
+    "valid_from": 1898,
+    "valid_to": 1915,
+    "grade": "conjecture",
+    "error_ft": 400,
+    "basis": "A steel viaduct carried the Golden Circle (3 ft gauge) over the Midland Terminal on the east side of Battle Mountain: 'a complicated overhead steel trestle crossing the Midland Terminal Ry.' (Engineering News, 8 September 1898); 'the steel viaduct at the crossing of the Midland Terminal road near the Taylor & Brunton sampler' (Victor Daily Record, 24 May 1898, as a helper read it). A timber trestle came first, put up on New Year's night 1897-98, by one reading 'twenty-five feet above the ground' at the sampler. That it stood is evidence. Where it stood is not found, and this point marks a stretch, not a spot. Two readings are open, about 600 ft apart. (1) On the 1 m lidar the Golden Circle's own bench climbs from the loop at a steady 4 per cent and ends at the junction of lines north-east of the sampler (38.717965, -105.131765), against the inside of a curved bench taken for the Midland Terminal's; a higher curved bench begins 275 ft on (38.717363, -105.132336) on the same 4 per cent grade. So the line seems to change sides in that gap, meeting the other at 22 to 32 degrees, a long slanting crossing on a curve. But there the Golden Circle stands only 0 to 13 ft over the lower bench, where a bridge over a standard-gauge track needs about 22 ft; the ground at the junction is regraded and built on today, and nothing is known of its level in 1898. (2) The accounts point further on: the railway's chief engineer wrote in January 1897 that the track then ended at the sampler, a year before the crossing was built, and Engineering News puts the trestle 'in this same vicinity' as the steel tunnel in the Portland's dump; a line climbing 4 per cent beside a Midland Terminal falling 2.6 per cent would stand 22 ft over it about 500 ft past the junction, at the sampler (about 38.716688, -105.133772). Against that, by the sampler the higher curved bench is already on the uphill side. The insurance map of August 1900 draws the sampler between two stub tracks with the Midland Terminal's two tracks on the downhill side, and no trestle and no track at another level; the atlas's editor looked at it. No footing, abutment or fill end shows on the lidar or the government's air photographs at either place. No length, height, number of spans, builder or date of removal was found in the engineering press, and no picture or plan; only the tunnel's steel is credited (Missouri Valley Bridge & Iron Works). The point is set between the two readings. A photograph of this bridge is credited in a local history source, as an earlier helper read it, under the number CHS.X7554, which is in the style of the Colorado Historical Society (now History Colorado) and whose scans the Denver Public Library has carried; the atlas's owner searched for it on 8 December 2026 and did not find it. It has not been seen and would settle the place.",
+    "sources": [
+     "source:hardesty-engineering-news-1898",
+     "source:engineering-news-supplement-1897-01-07",
+     "source:emj-1898-09-17-cripple-creek-railroads",
+     "source:sanborn-victor-1896-1919",
+     "source:lidar-3dep",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "From research/victor/v83-golden-circle-viaduct-sources.md and v84-golden-circle-viaduct-ground.md. The steel is said by a later writer (Wilkins, 1976, second-hand) to have been finished on 15 May 1898. The end date is the railway's, about 1915; when the viaduct came down is not known.",
+    "place": "place:victor",
+    "kind": "trestle",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.124362,
+     38.726662
+    ]
+   },
+   "properties": {
+    "id": "structure:victor:short-line-girder-over-mt",
+    "name": "Short Line 48 ft steel girder over the Midland Terminal, 1901 (place not proved)",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "conjecture",
+    "error_ft": 150,
+    "basis": "'On the branch to Victor there is a steel girder bridge of 48-ft. span, making an overhead crossing of the Midland Terminal R. R. on a skew' (Engineering News, 1 May 1902, p. 348). That it stood is evidence; where is conjecture, and this is the best-supported place, not a found one. For it: (1) the company's own small map in the same article draws the branch coming down beside the Midland Terminal from the pass, turning back in a hairpin, and the Midland Terminal passing through the hairpin's throat (the atlas's editor looked at it); (2) the Geological Survey's map of 1903 draws a line leaving Victor Pass on an upper bench, a loop past the Lillie mine, and two lines crossing in an X on the Midland Terminal's bench about 100 to 130 ft north-east of this point; the Midland Terminal's own valuation map of about 1915-20 draws no switch here, as a helper read it; (3) the upper bench and part of the loop survive on the 1 m lidar, and the railway's published summit, 10,230 ft, fits the top of that bench and not the pass; (4) a narrow bank on the outer lip of the Midland Terminal's bench rises toward this point at 3.3 per cent and ends abruptly 245 ft short of it; carried on at the branch's grade from that side and from the loop's bottom on the other, a track would stand at about 10,171 ft here, 21 to 24 ft above the Midland Terminal's bench (about 10,148 ft), meeting it at 25 to 45 degrees; (5) joining the Midland Terminal on the level here instead would need about 8 per cent; (6) the branch drawn this way comes to the published 5.1 miles, where the old drawing was half a mile short. Against it: no abutment, footing or approach bank survives on either side; about 560 ft of approach is simply not on today's ground (timber, or banks since removed); the surviving bank could be the tail of a backing track or a ramp to the foundations beside its end; the loop could have been the Golden Circle's narrow gauge, built to the Lillie in 1899, and not the Short Line's; and 21 to 24 ft rail to rail is tight for a girder under a track. The newspapers of 1901 that could be searched say the branch ran 'via Goldfield and Independence' and do not say where the bridge was. No photograph shows it: the Geological Survey's view of 7 October 1903 (rfl00525) was fitted and this spot is outside its frame; another of the same series (rfl00527) sees it end-on and is not decisive.",
+    "sources": [
+     "source:hardesty-engineering-news-1902",
+     "source:usgs-pp54-plate1",
+     "source:lidar-3dep",
+     "source:colorado-springs-gazette-1901-victor-branch",
+     "source:usgs-rfl00527",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "From research/victor/v85-short-line-girder-written.md and v86-lillie-loop-ground.md (v86-map.png). The Midland Terminal's station here is about 20+35 on its Victor chain. The end date is the railway's; when the girder came down is not known. Heights are today's lidar ground and a grade carried across a gap, not a survey of the bridge. Earlier guesses, at Victor Pass itself and on Battle Mountain's east flank, are set aside: the pass has no difference of level, and the track on Battle Mountain in July 1901 was the spur to the Portland mine (Colorado Springs Gazette, 25 July 1901).",
+    "place": "place:victor",
+    "kind": "trestle",
+    "placeholder": false
    }
   }
  ]
