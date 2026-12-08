@@ -23,6 +23,7 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 | Long timber trestle west of the La Bella power plant, seen in 1900 (probably the narrow gauge's) | 1900 to ? | inferred | 250 ft |  |  |
 | Curved railway bank across the creek at the south-west corner of Goldfield (Short Line) | 1901 to 1920 | measured | 20 ft |  |  |
 | Golden Circle (Florence and Cripple Creek) depot at the foot of Ninth Street, seen in 1903 | 1903 to ? | inferred | 80 ft | 304° |  |
+| Low timber trestle on the narrow gauge over the creek west of the depot, seen in October 1903 | 1903 to ? | inferred | 200 ft |  |  |
 
 ### What each rests on
 
@@ -39,10 +40,11 @@ Grades: **measured** = read from a survey, insurance sheet, lidar or a solved ph
 - **Long timber trestle west of the La Bella power plant, seen in 1900 (probably the narrow gauge's)** (inferred): The plate 'The Town of Goldfield - 1900' in Hill's manual (looked at in an enlargement by the atlas's editor) shows a long timber trestle on many bents just left, that is west, of the La Bella plant's tall iron stack and its arch-windowed building, with a railway grade and strings of cars on the slope beyond. That a trestle stood there in 1900 is evidence. Its place is inferred: the Geological ...
 - **Curved railway bank across the creek at the south-west corner of Goldfield (Short Line)** (measured): Measured on the 1 m lidar by the atlas's editor on 7 Dec 2026. A railway bench climbs north-east along the hillside at a steady 3.8 per cent (from 2,987.0 m to 2,995.8 m in 229 m), then swings east across a draw on a bank about 260 ft long and 30 ft wide on top, standing about 28 ft above the floor of the draw on its downhill side and 10 to 19 ft above the ground behind it. The bank is whole; no ...
 - **Golden Circle (Florence and Cripple Creek) depot at the foot of Ninth Street, seen in 1903** (inferred): The Denver Public Library's photograph X-9758, dated 1903 by the library (looked at closely by the atlas's editor), shows a long low depot with a hipped roof, a dormer and wide eaves, standing beside a single track with a string of short boxcars, at the lower end of a business street; south of it the track runs on a stone-faced bank. That the depot stood in 1903 is evidence; the library's own ...
+- **Low timber trestle on the narrow gauge over the creek west of the depot, seen in October 1903** (inferred): F. L. Ransome's photograph of Goldfield for the Geological Survey, 7 October 1903 (the Survey's full-size file, looked at in enlargements by the atlas's editor), shows at its lower left edge a low timber trestle: a dark deck on short bents, seen side-on, with its track running off south behind a dump of broken rock in the foreground. It lies in the hollow west of the town, below a road with a ...
 
 ## Photographs
 
-2 records. By rights: public-domain 2.
+3 records. By rights: public-domain 3.
 Only `public-domain` and `licensed` images may be shown on a public site; the rest are linked to their holder or withheld.
 
 ## Camera stations
@@ -63,9 +65,9 @@ Only `public-domain` and `licensed` images may be shown on a public site; the re
 ## Still open
 
 - What was the small 'R.R. Depot' the 1900 insurance map draws beside the National sampler, and where exactly did it stand? It is not the depot at the foot of Ninth Street.
-- Did the Short Line have a depot or only a stop at Goldfield, and where? No insurance map draws one; a photograph in Wolfe's book (1988) is said to show one beside the track.
-- Where was the Short Line's 'trestle across Wilson creek' on which the first train stopped on 9 November 1901? The curved bank at the south-west corner of town is a candidate, not proved.
-- Was the long trestle west of the La Bella plant in the 1900 picture the Florence and Cripple Creek's trestle of October 1899 'direct into the depot'?
+- Did the Short Line have a depot or only a stop at Goldfield, and where? No insurance map draws one, and the Geological Survey's photograph of 7 October 1903 shows none along the east edge of town, only a siding with boxcars and a street crossing. A photograph in Wolfe's book (1988) is said to show one beside the track.
+- Where was the Short Line's 'trestle across Wilson creek' on which the first train stopped on 9 November 1901? The photograph of October 1903 shows no trestle on the Short Line along the east edge of town. The curved bank at the south-west corner of town is a candidate, not proved.
+- Which trestle was the Florence and Cripple Creek's of October 1899 'direct into the depot': the long one west of the La Bella plant in the 1900 picture, or the low one over the creek seen in October 1903? And are those two one trestle? The atlas has them about 300 ft apart, within the doubt of either.
 - Where was the 'big cut near the Goldfield school house' that held up the Short Line in July 1901? Neither school has a deep cut beside it on the lidar; the Jefferson School has the loop's high bank.
 - What route did the electric cars take through Goldfield after 1902, and where did they stop?
 - When was the town platted and by whom (4 August 1894, Portland Town and Mineral Company, or January 1895; both secondary), when was it incorporated, and when did the city dissolve (the 1940 census still lists it; the Register nomination says the 1930s)?

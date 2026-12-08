@@ -71,5 +71,41 @@
   "thumb": "img/places/goldfield/dpl-x-9758-t.jpg",
   "w": 2000,
   "h": 1162
+ },
+ {
+  "id": "photo:goldfield:usgs-rfl00532",
+  "name": "Goldfield from the west, 7 October 1903",
+  "valid_from": 1903,
+  "grade": "measured",
+  "basis": "The U.S. Geological Survey's own record of the photograph, as saved with the copy on 2026-12-01.",
+  "sources": [
+   "source:usgs-rfl00532"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "notes": "USGS: 'Goldfield from east side of Battle Mountain.' Looked at before use: a dump of broken rock in the foreground; at the lower left edge a low timber trestle in the hollow west of the town; a street running away up the middle past the Catholic church; the narrow gauge's banked track crossing the foot of that street; and along the far edge of the town the Short Line on a low bench with a pole line, a string of boxcars on a siding at the left and a crossing sign where a street goes over the track. No depot, platform or trestle is seen beside the Short Line in the stretch the picture covers. The Denver Public Library holds the same picture as X-9754. No caption or mark on the copy. Reduced from the Survey's 4,580 px file.",
+  "place": "place:goldfield",
+  "holder": "U.S. Geological Survey, Denver Library Photographic Collection",
+  "call_number": "rfl00532",
+  "url": "https://www.sciencebase.gov/catalog/item/51dda686e4b0f72b4471e711",
+  "photographer": "Ransome, F. L. (Frederick Leslie)",
+  "date": "1903-10-07",
+  "rights": "public-domain",
+  "rights_note": "A work of the U.S. Geological Survey, made in 1903: in the public domain (the Survey's record says so). Published on the owner's go-ahead of 8 December 2026.",
+  "credit": "U.S. Geological Survey, F. L. Ransome, rfl00532",
+  "shows": [
+   "structure:goldfield:fcc-trestle-over-creek-1903",
+   "structure:goldfield:catholic-church"
+  ],
+  "topics": [
+   "trestle",
+   "panorama"
+  ],
+  "kind": "photograph",
+  "image": "img/places/goldfield/usgs-rfl00532.jpg",
+  "thumb": "img/places/goldfield/usgs-rfl00532-t.jpg",
+  "w": 2000,
+  "h": 1359
  }
 ]

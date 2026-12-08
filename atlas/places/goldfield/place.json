@@ -18,7 +18,8 @@
   "source:poors-manual-1898-golden-circle",
   "source:victor-daily-record-goldfield-1899-1901",
   "source:goldfield-research-notes-2026",
-  "source:dpl-x-9758-record"
+  "source:dpl-x-9758-record",
+  "source:usgs-rfl00532"
  ],
  "status": "reviewed",
  "contributor": "project",
@@ -44,9 +45,9 @@
  },
  "open_questions": [
   "What was the small 'R.R. Depot' the 1900 insurance map draws beside the National sampler, and where exactly did it stand? It is not the depot at the foot of Ninth Street.",
-  "Did the Short Line have a depot or only a stop at Goldfield, and where? No insurance map draws one; a photograph in Wolfe's book (1988) is said to show one beside the track.",
-  "Where was the Short Line's 'trestle across Wilson creek' on which the first train stopped on 9 November 1901? The curved bank at the south-west corner of town is a candidate, not proved.",
-  "Was the long trestle west of the La Bella plant in the 1900 picture the Florence and Cripple Creek's trestle of October 1899 'direct into the depot'?",
+  "Did the Short Line have a depot or only a stop at Goldfield, and where? No insurance map draws one, and the Geological Survey's photograph of 7 October 1903 shows none along the east edge of town, only a siding with boxcars and a street crossing. A photograph in Wolfe's book (1988) is said to show one beside the track.",
+  "Where was the Short Line's 'trestle across Wilson creek' on which the first train stopped on 9 November 1901? The photograph of October 1903 shows no trestle on the Short Line along the east edge of town. The curved bank at the south-west corner of town is a candidate, not proved.",
+  "Which trestle was the Florence and Cripple Creek's of October 1899 'direct into the depot': the long one west of the La Bella plant in the 1900 picture, or the low one over the creek seen in October 1903? And are those two one trestle? The atlas has them about 300 ft apart, within the doubt of either.",
   "Where was the 'big cut near the Goldfield school house' that held up the Short Line in July 1901? Neither school has a deep cut beside it on the lidar; the Jefferson School has the loop's high bank.",
   "What route did the electric cars take through Goldfield after 1902, and where did they stop?",
   "When was the town platted and by whom (4 August 1894, Portland Town and Mineral Company, or January 1895; both secondary), when was it incorporated, and when did the city dissolve (the 1940 census still lists it; the Register nomination says the 1930s)?",

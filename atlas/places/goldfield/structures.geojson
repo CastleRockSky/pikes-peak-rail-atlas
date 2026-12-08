@@ -425,6 +425,37 @@
     "placeholder": false,
     "facing_deg": 304
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.129114,
+     38.720889
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:fcc-trestle-over-creek-1903",
+    "name": "Low timber trestle on the narrow gauge over the creek west of the depot, seen in October 1903",
+    "valid_from": 1903,
+    "grade": "inferred",
+    "error_ft": 200,
+    "basis": "F. L. Ransome's photograph of Goldfield for the Geological Survey, 7 October 1903 (the Survey's full-size file, looked at in enlargements by the atlas's editor), shows at its lower left edge a low timber trestle: a dark deck on short bents, seen side-on, with its track running off south behind a dump of broken rock in the foreground. It lies in the hollow west of the town, below a road with a lone false-fronted store, and nearer the camera than the narrow gauge's banked track beside Main Avenue. That a low trestle stood there in October 1903 is evidence. Its place is inferred. The Survey's map of 1903 draws, in that hollow, a straight north-south track joining the narrow gauge's loop to the tracks by the La Bella works, and it crosses the creek at this point, about 500 ft west of the depot at the foot of Ninth Street; a second track off the loop crosses the same creek within 100 ft. A track running north and south is what a camera to the west would see side-on, as the picture has it, and the trestle's bearing from the camera (about 103 degrees, from a camera on the slope about 800 ft west) passes through the crossing. The camera was not solved: as with the library's view of the depot, the skyline fits but the foreground comes out about 3 degrees off in height, so the bearing is good only to a few degrees and the distance comes from the map, not the picture. The hollow has since been filled and reshaped (the lidar ground here is 9,870 to 9,890 ft, and level filled ground begins about 150 ft east) and nothing of the trestle or the creek shows. Good to about 200 ft. It is a narrow-gauge trestle by the map (the Short Line ran on the far, east side of the town). Whether it is the Florence and Cripple Creek's trestle of October 1899 'direct into the depot', or the same trestle as the long one in the 1900 picture, which the atlas has about 300 ft further north, is not proved.",
+    "sources": [
+     "source:usgs-rfl00532",
+     "source:usgs-pp54-plate1",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is the year it is seen. At least 50 ft of deck shows before the picture's edge cuts it; the full length is not seen. The bents look 5 to 8 ft high.",
+    "place": "place:goldfield",
+    "kind": "trestle",
+    "placeholder": false
+   }
   }
  ]
 }
