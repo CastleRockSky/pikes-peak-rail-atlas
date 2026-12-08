@@ -12505,31 +12505,34 @@
     "type": "LineString",
     "coordinates": [
      [
-      -105.131899,
-      38.722439
+      -105.13182,
+      38.722562
      ],
      [
-      -105.131816,
-      38.722445
+      -105.131705,
+      38.722472
      ]
     ]
    },
    "properties": {
     "id": "structure:victor:mt-trestle-battle-mountain-east-1903",
-    "name": "Timber trestle on the line toward Independence, east side of Battle Mountain, seen in 1903 (taken to be the Midland Terminal's)",
+    "name": "Timber trestle on a sharply curved track east of Battle Mountain, seen in 1903 (on the line to the Golden Cycle mine; whose railway is not proved)",
     "valid_from": 1903,
     "grade": "inferred",
-    "error_ft": 200,
-    "basis": "A timber trestle on about five bents, its deck some 45 to 60 ft long, carrying a single track across a draw, with the track curving on to the north-north-east through a cut: seen in F. L. Ransome's photograph of 1903 (USGS rfl00527; looked at in an enlargement by the atlas's editor). That it stood in 1903 is evidence. Its place is inferred, from the sight line of the fitted camera met with the lidar ground, the deck taken 10 to 30 ft above it: about 38.72239, -105.13187, good to about 200 ft (the camera itself is good to 150 ft). That it is the Midland Terminal's is inferred, and only fair: the atlas's line for that railway, here from its valuation sheet and good to about 60 ft, passes about 100 ft from the point, and the track beyond the trestle bears as that line does. A second track curves round a white dump toward the trestle's west end in the picture; no line is drawn there in the atlas, and whether it passed under the trestle cannot be seen.",
+    "error_ft": 100,
+    "basis": "A timber trestle on about five bents, its deck some 45 to 60 ft long, carrying a single track across a draw; north of it the track climbs through a sharp reverse curve on a fill. It is seen in two of F. L. Ransome's photographs of 1903, taken in different directions from Battle Mountain (USGS rfl00527 and rfl00525; both looked at in enlargements by the atlas's editor). That it stood in 1903 is evidence. Its place is inferred: each picture's fitted camera was sighted onto the lidar ground, and the two answers fall 60 ft apart; the mean is used, about 38.72252, -105.13176, good to about 100 ft. Traced on 7 Dec 2026: the track is the line the US Geological Survey's map of 1903 draws, ticked as a railway and without a name, from the junction of lines north-east of the Eagle sampler north along the hillside, round a horseshoe of its own inside the Midland Terminal's, over a gulch on the short trestle, past the Golden Cycle and Theresa mines, and on to meet the Short Line's bench above Goldfield: about a mile. That it is this line is inferred: the map's line passes within 100 ft of both trestles and starts a stream at the short one. On the lidar the ground along the map's line lies between 3,047 and 3,063 m all the way, so the track was nearly level (under about 1.5 per cent); at its south end it is level with the Midland Terminal and with the top of the Golden Circle's sampler bench, and at its east end with the Short Line's bench. Whose track it was is still not proved (conjecture): the map joins it to all three railways' ground, and the fire-insurance plans of December 1908 (sheet 15) and August 1919 (sheet 11), read at full size by the atlas's editor on 7 Dec 2026, letter every track at the Golden Cycle and the Theresa 'siding' and name no railway. They draw the Golden Cycle's two sidings leaving the plant to the west, the way this line comes, and still in place in 1919; a separate pair of sidings runs north past the Theresa. The Midland Terminal's valuation sheet of about 1915 to 1920 draws no spur of its own to the mine. A track owned by the mining company itself would explain both silences; that is a guess. It is not the Midland Terminal's main line, which the second photograph shows as a separate track in a cut about 50 ft higher. It is probably not the Golden Circle's main line to Independence, which by that railway's station list of 1901 (as printed in a later history, a secondary source) went round by the Portland, Ajax and Modoc; and the Short Line's spur to the Portland of July 1901 came by the Last Dollar on the other side of the hill. The electric railway is unlikely: nothing read so far puts it here. The curves are sharp for a standard-gauge track, and the gauge could not be told from either picture. Until 7 Dec 2026 the atlas took this trestle to be the Midland Terminal's; that was a mistake, made before the second photograph was fitted.",
     "sources": [
      "source:usgs-rfl00527",
+     "source:usgs-rfl00525",
+     "source:usgs-pp54-plate1",
      "source:victor-research-notes-2026",
-     "source:lidar-3dep"
+     "source:lidar-3dep",
+     "source:sanborn-victor-1896-1919"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
-    "notes": "From research/victor/v42-seen.json (v42-1). valid_from is the year it is seen; the railway's valuation sheets of about 1915 to 1920 draw no bridge here, so it had probably been filled by then.",
+    "updated": "2026-12-07",
+    "notes": "From research/victor/v42-seen.json (v42-1) and the editor's sighting of rfl00525 on 7 Dec 2026 (research/32-district-audit.md). valid_from is the year it is seen. The record's id still says 'mt'; it is kept so that links do not break.",
     "place": "place:victor",
     "kind": "trestle",
     "placeholder": false,
@@ -12546,26 +12549,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.130458,
-     38.724878
+     -105.130295,
+     38.725006
     ]
    },
    "properties": {
     "id": "structure:victor:mt-trestle-below-independence-1903",
-    "name": "Short timber trestle further along the same track below Independence, seen in 1903",
+    "name": "Short timber trestle across a gulch head below Independence, seen in 1903 (on the line to the Golden Cycle mine; whose railway is not proved)",
     "valid_from": 1903,
     "grade": "inferred",
-    "error_ft": 200,
-    "basis": "A short timber trestle carrying the same track over a draw in the middle distance of F. L. Ransome's photograph of 1903 (USGS rfl00527; seen by the atlas's editor at reduced size). That it stood in 1903 is evidence. Its place is inferred from the fitted camera's sight line and the lidar ground: about 38.72488, -105.13046, good to about 200 ft. The atlas's Midland Terminal line passes 30 to 80 ft from the point; that it is that railway's is inferred, weakly.",
+    "error_ft": 150,
+    "basis": "A short timber trestle on three or four bents carrying a single track across the head of a gulch, seen in two of F. L. Ransome's photographs of 1903 (USGS rfl00527 and rfl00525; both looked at by the atlas's editor, the second in an enlargement). That it stood in 1903 is evidence. Its place is inferred: each picture's fitted camera was sighted onto the lidar ground, and the two answers fall 130 ft apart; the mean is used, about 38.72501, -105.13030, good to about 150 ft. The lidar still shows a gulch floor rising northward under the spot. It is taken to be on the same track as the curved trestle 950 ft to the south-south-west (inferred: the two lie at nearly the same level, about 3,050 m, and the track from the first heads this way, but the pictures do not show the rails all the way between). Traced on 7 Dec 2026: the track is the line the US Geological Survey's map of 1903 draws, ticked as a railway and without a name, from the junction of lines north-east of the Eagle sampler north along the hillside, round a horseshoe of its own inside the Midland Terminal's, over a gulch on the short trestle, past the Golden Cycle and Theresa mines, and on to meet the Short Line's bench above Goldfield: about a mile. That it is this line is inferred: the map's line passes within 100 ft of both trestles and starts a stream at the short one. On the lidar the ground along the map's line lies between 3,047 and 3,063 m all the way, so the track was nearly level (under about 1.5 per cent); at its south end it is level with the Midland Terminal and with the top of the Golden Circle's sampler bench, and at its east end with the Short Line's bench. Whose track it was is still not proved (conjecture): the map joins it to all three railways' ground, and the fire-insurance plans of December 1908 (sheet 15) and August 1919 (sheet 11), read at full size by the atlas's editor on 7 Dec 2026, letter every track at the Golden Cycle and the Theresa 'siding' and name no railway. They draw the Golden Cycle's two sidings leaving the plant to the west, the way this line comes, and still in place in 1919; a separate pair of sidings runs north past the Theresa. The Midland Terminal's valuation sheet of about 1915 to 1920 draws no spur of its own to the mine. A track owned by the mining company itself would explain both silences; that is a guess. It is not the Midland Terminal's main line, which the second photograph shows as a separate track in a cut about 50 ft higher. It is probably not the Golden Circle's main line to Independence, which by that railway's station list of 1901 (as printed in a later history, a secondary source) went round by the Portland, Ajax and Modoc; and the Short Line's spur to the Portland of July 1901 came by the Last Dollar on the other side of the hill. The electric railway is unlikely: nothing read so far puts it here. The curves are sharp for a standard-gauge track, and the gauge could not be told from either picture. Until 7 Dec 2026 the atlas took this trestle, weakly, to be the Midland Terminal's.",
     "sources": [
      "source:usgs-rfl00527",
+     "source:usgs-rfl00525",
+     "source:usgs-pp54-plate1",
      "source:victor-research-notes-2026",
-     "source:lidar-3dep"
+     "source:lidar-3dep",
+     "source:sanborn-victor-1896-1919"
     ],
     "status": "reviewed",
     "contributor": "project",
-    "updated": "2026-12-01",
-    "notes": "From research/victor/v42-seen.json (v42-4). valid_from is the year it is seen; the railway's valuation sheets of about 1915 to 1920 draw no bridge here, so it had probably been filled by then.",
+    "updated": "2026-12-07",
+    "notes": "From research/victor/v42-seen.json (v42-4), helper V86's sighting of rfl00525 and the editor's own on 7 Dec 2026. valid_from is the year it is seen. The record's id still says 'mt'; it is kept so that links do not break.",
     "place": "place:victor",
     "kind": "trestle",
     "placeholder": false,
@@ -13606,7 +13612,7 @@
     "valid_to": 1920,
     "grade": "conjecture",
     "error_ft": 150,
-    "basis": "'On the branch to Victor there is a steel girder bridge of 48-ft. span, making an overhead crossing of the Midland Terminal R. R. on a skew' (Engineering News, 1 May 1902, p. 348). That it stood is evidence; where is conjecture, and this is the best-supported place, not a found one. For it: (1) the company's own small map in the same article draws the branch coming down beside the Midland Terminal from the pass, turning back in a hairpin, and the Midland Terminal passing through the hairpin's throat (the atlas's editor looked at it); (2) the Geological Survey's map of 1903 draws a line leaving Victor Pass on an upper bench, a loop past the Lillie mine, and two lines crossing in an X on the Midland Terminal's bench about 100 to 130 ft north-east of this point; the Midland Terminal's own valuation map of about 1915-20 draws no switch here, as a helper read it; (3) the upper bench and part of the loop survive on the 1 m lidar, and the railway's published summit, 10,230 ft, fits the top of that bench and not the pass; (4) a narrow bank on the outer lip of the Midland Terminal's bench rises toward this point at 3.3 per cent and ends abruptly 245 ft short of it; carried on at the branch's grade from that side and from the loop's bottom on the other, a track would stand at about 10,171 ft here, 21 to 24 ft above the Midland Terminal's bench (about 10,148 ft), meeting it at 25 to 45 degrees; (5) joining the Midland Terminal on the level here instead would need about 8 per cent; (6) the branch drawn this way comes to the published 5.1 miles, where the old drawing was half a mile short. Against it: no abutment, footing or approach bank survives on either side; about 560 ft of approach is simply not on today's ground (timber, or banks since removed); the surviving bank could be the tail of a backing track or a ramp to the foundations beside its end; the loop could have been the Golden Circle's narrow gauge, built to the Lillie in 1899, and not the Short Line's; and 21 to 24 ft rail to rail is tight for a girder under a track. The newspapers of 1901 that could be searched say the branch ran 'via Goldfield and Independence' and do not say where the bridge was. No photograph shows it: the Geological Survey's view of 7 October 1903 (rfl00525) was fitted and this spot is outside its frame; another of the same series (rfl00527) sees it end-on and is not decisive.",
+    "basis": "'On the branch to Victor there is a steel girder bridge of 48-ft. span, making an overhead crossing of the Midland Terminal R. R. on a skew' (Engineering News, 1 May 1902, p. 348). That it stood is evidence; where is conjecture, and this is the best-supported place, not a found one. For it: (1) the company's own small map in the same article draws the branch coming down beside the Midland Terminal from the pass, turning back in a hairpin, and the Midland Terminal passing through the hairpin's throat (the atlas's editor looked at it); (2) the Geological Survey's map of 1903 draws a line leaving Victor Pass on an upper bench, a loop past the Lillie mine, and two lines crossing in an X on the Midland Terminal's bench about 100 to 130 ft north-east of this point; the Midland Terminal's own valuation map of about 1915-20 draws no switch here, as a helper read it; (3) the upper bench and part of the loop survive on the 1 m lidar, and the railway's published summit, 10,230 ft, fits the top of that bench and not the pass; (4) a narrow bank on the outer lip of the Midland Terminal's bench rises toward this point at 3.3 per cent and ends abruptly 245 ft short of it; carried on at the branch's grade from that side and from the loop's bottom on the other, a track would stand at about 10,171 ft here, 21 to 24 ft above the Midland Terminal's bench (about 10,148 ft), meeting it at 25 to 45 degrees; (5) joining the Midland Terminal on the level here instead would need about 8 per cent; (6) the branch drawn this way comes to the published 5.1 miles, where the old drawing was half a mile short. Against it: no abutment, footing or approach bank survives on either side; about 560 ft of approach is simply not on today's ground (timber, or banks since removed); the surviving bank could be the tail of a backing track or a ramp to the foundations beside its end; the loop could have been the Golden Circle's narrow gauge, built to the Lillie in 1899, and not the Short Line's; and 21 to 24 ft rail to rail is tight for a girder under a track. The newspapers of 1901 that could be searched say the branch ran 'via Goldfield and Independence' and do not say where the bridge was. No photograph shows it: the Geological Survey's view of 7 October 1903 (rfl00525) was fitted and this spot is outside its frame; another of the same series (rfl00527) sees it end-on and is not decisive. A held library view of a depot under the Vindicator's dump (Pikes Peak Library District 001-257) was looked at by the atlas's editor and does not show it: its bridge is a mine's timber trestle.",
     "sources": [
      "source:hardesty-engineering-news-1902",
      "source:usgs-pp54-plate1",
