@@ -1,0 +1,430 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.124074,
+     38.718436
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:city-hall-and-fire-station",
+    "name": "Goldfield City Hall and fire station (standing)",
+    "valid_from": 1899,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "The Sanborn sheet of December 1908 (sheet 20, inset) draws 'CITY HALL & HOSE HO.', 502 Ninth Street, at the south-east corner of Victor Avenue and Ninth Street (block 15): frame, two storeys, 'HOSE TOWER 40'', with a brick 'LOCK UP' joined to its east side and the Short Line's two tracks crossing Ninth Street just east of it (evidence; crop looked at by the editor). The 1919 sheet letters it 'CITY HALL & FIRE DEPT.'. The 1900 sheet has only a margin note there, 'FR. CITY HALL OPPOSITE'. Placed from the street corner and offsets read off the inset. The National Register nomination (1983) puts the standing building at the same corner, lot 1, block 15; its map reference, shifted from the 1927 datum, falls within about 30 ft of this point. Built in 1899 according to the nomination (a secondary statement; builder unknown).",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:nrhp-84000897",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is the National Register nomination's year, a secondary figure. Listed on the Register in 1984 (ref. 84000897).",
+    "place": "place:goldfield",
+    "kind": "building",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.124851,
+     38.720513
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:whittier-school",
+    "name": "Whittier School (the 'Public School' of 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Placed from the Sanborn sheet by a research helper on 7 Dec 2026: the December 1908 sheet 19 was fitted to seven street crossings that still show in the 1 m lidar and in OpenStreetMap (11 ft RMS, worst 17 ft); the atlas's editor looked at the sheet crops but did not re-run the fit. Block 40 at its Eighth Street end, fronting Portland Avenue. August 1900 (sheet 12): 'PUBLIC SCHOOL', one and a half storeys, with an 'Old School Ho' beside it. December 1908 and August 1919: 'WHITTIER SCHOOL' on the same lots (evidence). That the 1900 and 1908 buildings are one school is inferred.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is the first sheet that draws it. Whether this or the Jefferson School is the 'Goldfield school house' of the 1901 newspapers is not known.",
+    "place": "place:goldfield",
+    "kind": "building",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.128676,
+     38.714673
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:jefferson-school",
+    "name": "Jefferson School (brick; the second 'Public School' of 1900)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 60,
+    "basis": "Block 35, east side of Independence Avenue on the north side of Thirteenth Street. August 1900 (sheet 9): a brick 'PUBLIC SCHOOL', hot-water heat. December 1908 and August 1919: brick 'JEFFERSON SCHOOL' on the same spot (evidence). Placed by a research helper from the Independence and Twelfth crossing and the block's twenty lots; Thirteenth Street is not on the present map, so the corner is projected, not read.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "The Short Line's loop passes about 150 ft west of this point on a high bank.",
+    "place": "place:goldfield",
+    "kind": "building",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.124574,
+     38.720872
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:presbyterian-church",
+    "name": "Presbyterian church",
+    "valid_from": 1908,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Placed from the Sanborn sheet by a research helper on 7 Dec 2026: the December 1908 sheet 19 was fitted to seven street crossings that still show in the 1 m lidar and in OpenStreetMap (11 ft RMS, worst 17 ft); the atlas's editor looked at the sheet crops but did not re-run the fit. 'PRESBY'N CHURCH' on the sheets of December 1908 and August 1919: block 41 on Portland Avenue, the lot nearest Eighth Street, 14 ft to the eaves (evidence). Not on the 1900 sheet.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is the first sheet that draws it.",
+    "place": "place:goldfield",
+    "kind": "church",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.124762,
+     38.717589
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:catholic-church",
+    "name": "Roman Catholic church (St Joseph's)",
+    "valid_from": 1908,
+    "grade": "inferred",
+    "error_ft": 50,
+    "basis": "'R.C. CHURCH' on the sheets of December 1908 and August 1919: block 15, on Victor Avenue at the Tenth Street end, 16 ft to the eaves (evidence). Placed by a research helper with the Victor and Tenth crossing projected from the street grid. The Victor Daily Record of 12 December 1899, as a helper read it, has a Catholic church about complete at 'corner Ninth and Independence avenue': a different corner, one block away. The two are not reconciled; either the paper was loose or the church moved. The Catholic directory of 1900 lists Goldfield '(New Church)', and later ones name it St Joseph's.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026",
+     "source:victor-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is the first sheet that draws it at this spot.",
+    "place": "place:goldfield",
+    "kind": "church",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.128928,
+     38.71591
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:methodist-church",
+    "name": "Methodist Episcopal church",
+    "valid_from": 1908,
+    "valid_to": 1919,
+    "grade": "inferred",
+    "error_ft": 50,
+    "basis": "'M.E. CHURCH' on the sheet of December 1908 only: block 36, lots 5 and 6, fronting Portland Avenue south of Twelfth Street, 18 ft to the eaves (evidence). The lots are empty on the sheet of August 1919. Placed by a research helper from the Portland and Twelfth crossing and the lot numbers.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from and valid_to are the sheets that first show it and first show it gone.",
+    "place": "place:goldfield",
+    "kind": "church",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.126412,
+     38.720066
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:post-office-and-red-mens-hall",
+    "name": "Post office of 1908, with the Red Men's Hall above (brick)",
+    "valid_from": 1901,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Placed from the Sanborn sheet by a research helper on 7 Dec 2026: the December 1908 sheet 19 was fitted to seven street crossings that still show in the 1 m lidar and in OpenStreetMap (11 ft RMS, worst 17 ft); the atlas's editor looked at the sheet crops but did not re-run the fit. A brick two-storey building at 207 Ninth Street, north side, between Main and Portland avenues (block 55), lettered 'P.O.' with 'Hall 2nd' in December 1908; in August 1900 the lot is 'FOUNDATION FOR BR. BLD'G' (evidence). The Geological Survey's level line of about 1903 has a bench mark at 'north side of Ninth street, between Main and Portland, entrance to Red Mens Hall', 9,903 ft; the lidar ground at this point is 9,902 ft. So the hall upstairs was the Red Men's (inferred), and the old levels agree with today's ground here to about a foot. The post office moved about: in 1900 it was across the street at 211 Ninth (iron-clad, with a jewelry shop and lodge halls above), and in 1919 at 212 Ninth, with this building then 'HALL 2ND' over 'Coal & Feed'.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026",
+     "source:usgs-pp54-bench-marks"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is a guess between the foundation of August 1900 and the bench mark of about 1903. The other two post office sites are about 38.719797, -105.126649 (1900) and 38.719708, -105.126463 (1919), each good to about 30 ft.",
+    "place": "place:goldfield",
+    "kind": "building",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.12514,
+     38.719337
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:hall-837-independence",
+    "name": "Hall at 837 Independence Avenue",
+    "valid_from": 1908,
+    "grade": "inferred",
+    "error_ft": 30,
+    "basis": "Placed from the Sanborn sheet by a research helper on 7 Dec 2026: the December 1908 sheet 19 was fitted to seven street crossings that still show in the 1 m lidar and in OpenStreetMap (11 ft RMS, worst 17 ft); the atlas's editor looked at the sheet crops but did not re-run the fit. A two-storey frame 'HALL' at the north-west corner of Ninth Street and Independence Avenue (block 40), on the sheets of December 1908 and August 1919 (evidence). Whose hall it was is not lettered.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "place": "place:goldfield",
+    "kind": "building",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.126589,
+     38.721269
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:gold-belt-electric",
+    "name": "Gold Belt Electric Company's station",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 80,
+    "basis": "August 1900 (sheet 9): 'GOLD BELT ELEC. CO.', iron-clad, '3 MOTORS. 5 DYNAMOS', 'POWER FROM LA BELLA PLANT'; block 64, lot 34, on the west side of Main Avenue between Eighth and Ninth streets (evidence). Main Avenue no longer shows on the ground; a research helper placed it 102 m west of Portland Avenue from the sheet's block widths, and the inset's scale is assumed.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "place": "place:goldfield",
+    "kind": "building",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.1293,
+     38.7186
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:fcc-depot-1900",
+    "name": "Small 'R.R. Depot' on the Florence and Cripple Creek beside the National sampler, as drawn in 1900 (place not fixed)",
+    "valid_from": 1900,
+    "grade": "conjecture",
+    "error_ft": 400,
+    "basis": "The Sanborn sheet of August 1900 (sheet 9; crop looked at by the editor) draws a small one-storey frame 'R.R. DEPOT' inside a dashed 'PLATFORM', between the 'F. & C.C. R.R. (MAIN TRACK' and a siding, beside the office of the National Gold Extraction Company's sampler, in an inset lettered only '1/4 Mile S. of GOLDFIELD' (evidence). It is not the depot at the foot of Ninth Street that the photograph of 1903 shows, which was a much larger building about 900 ft further north and some 20 ft higher; whether this small one was a shelter for the samplers' stop, or an earlier station, is not known. WHERE it stood is conjecture: the point is a research helper's, from the 1908 sheet, which puts the National works in blocks 61 and 62 west of Main Avenue with the narrow gauge's main track crossing Eleventh Street there. The atlas's own point for the National sampler, from the 1903 map, lies about 250 ft further south-east. The sheets of 1908 and 1919 draw no depot here.",
+    "sources": [
+     "source:sanborn-goldfield-1900-1919",
+     "source:usgs-pp54-bench-marks",
+     "source:usgs-pp54-plate1",
+     "source:wilkins-fcc-1976",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is the sheet's year.",
+    "place": "place:goldfield",
+    "kind": "depot",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.129069,
+     38.721727
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:trestle-west-of-la-bella-1900",
+    "name": "Long timber trestle west of the La Bella power plant, seen in 1900 (probably the narrow gauge's)",
+    "valid_from": 1900,
+    "grade": "inferred",
+    "error_ft": 250,
+    "basis": "The plate 'The Town of Goldfield - 1900' in Hill's manual (looked at in an enlargement by the atlas's editor) shows a long timber trestle on many bents just left, that is west, of the La Bella plant's tall iron stack and its arch-windowed building, with a railway grade and strings of cars on the slope beyond. That a trestle stood there in 1900 is evidence. Its place is inferred: the Geological Survey's map of 1903 draws a spur running east from the narrow gauge's loop to the La Bella building, crossing the creek, and the point is that crossing read off the map as laid on the lidar (the map's streets fall on the streets in the ground here). The ground has since been reshaped and nothing of a trestle shows. Whose it was and what it carried is not proved. It may be the trestle over which the Florence and Cripple Creek ran its first train 'direct into the depot' on 16 October 1899 (conjecture), or a trestle of the plant's own for coal.",
+    "sources": [
+     "source:hill-official-manual-1900",
+     "source:usgs-pp54-plate1",
+     "source:victor-daily-record-goldfield-1899-1901",
+     "source:lidar-3dep",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is the year it is seen. Length not measured; the picture suggests some hundreds of feet.",
+    "place": "place:goldfield",
+    "kind": "trestle",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.129521,
+      38.717176
+     ],
+     [
+      -105.129291,
+      38.717239
+     ],
+     [
+      -105.129061,
+      38.717257
+     ],
+     [
+      -105.128831,
+      38.717258
+     ],
+     [
+      -105.128601,
+      38.71724
+     ],
+     [
+      -105.128371,
+      38.717195
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:short-line-curved-bank",
+    "name": "Curved railway bank across the creek at the south-west corner of Goldfield (Short Line)",
+    "valid_from": 1901,
+    "valid_to": 1920,
+    "grade": "measured",
+    "error_ft": 20,
+    "basis": "Measured on the 1 m lidar by the atlas's editor on 7 Dec 2026. A railway bench climbs north-east along the hillside at a steady 3.8 per cent (from 2,987.0 m to 2,995.8 m in 229 m), then swings east across a draw on a bank about 260 ft long and 30 ft wide on top, standing about 28 ft above the floor of the draw on its downhill side and 10 to 19 ft above the ground behind it. The bank is whole; no gap or culvert shows. The Geological Survey's map of 1903 draws a track on this curve and the creek passing under it. The atlas takes the bench to be the Short Line's Victor branch of 1901, as its route record does (inferred: the narrow gauge and its sampler spurs ran close by, and the 1903 map draws several tracks here). It is a candidate for the place where the Short Line's first train stopped 'on the trestle across Wilson creek' at Goldfield on 9 November 1901, the trestle having been filled afterwards; that is conjecture, and the loop south of the town crosses other draws. An earlier helper guessed the Florence and Cripple Creek's trestle of 1899 within 200 ft of this spot; that is not shown either.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:usgs-pp54-plate1",
+     "source:victor-daily-record-goldfield-1899-1901",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "Dates are the Short Line branch's, as the atlas has them. The measurement is of the bank as it lies today; whether a trestle stands buried in it cannot be told from the lidar.",
+    "place": "place:goldfield",
+    "kind": "earthwork",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.127227,
+     38.72081
+    ]
+   },
+   "properties": {
+    "id": "structure:goldfield:golden-circle-depot-1903",
+    "name": "Golden Circle (Florence and Cripple Creek) depot at the foot of Ninth Street, seen in 1903",
+    "valid_from": 1903,
+    "grade": "inferred",
+    "error_ft": 80,
+    "basis": "The Denver Public Library's photograph X-9758, dated 1903 by the library (looked at closely by the atlas's editor), shows a long low depot with a hipped roof, a dormer and wide eaves, standing beside a single track with a string of short boxcars, at the lower end of a business street; south of it the track runs on a stone-faced bank. That the depot stood in 1903 is evidence; the library's own summary calls it the 'narrow gauge Golden Circle Railroad depot'. Its place is inferred, from four things that agree. (1) The street is Ninth Street: the row of two-storey brick fronts on its north side and the frame buildings opposite match the insurance map of December 1908, sheet 19, which draws the only brick row in town on the north side of Ninth between Main and Portland, with a brick saloon at the Main Avenue corner. The depot stands beyond the west edge of that sheet, which is why no insurance map draws it. (2) The stone-faced bank is still in the ground: the 1 m lidar shows a railway bank running parallel to Main Avenue about 200 ft west of it, ending just where Ninth Street, carried on west, would meet it. (3) Bearings: from a camera about 1,500 ft west-north-west (the picture's skyline fits the hill east of the town from there to about 3 px), the depot lies about 6 degrees left of the Main and Ninth corner, and that bearing meets the line of the bank at this point; the depot stands just east of the track with its long side to it. The boxcars scale to about 30 ft, as narrow-gauge cars should, and the depot to roughly 75 ft long. (4) Levels: the Geological Survey's bench mark of about 1903 'in front of Florence and Cripple Creek Railroad station' is 9,882.8 ft; the lidar ground beside the track here is 9,880 to 9,886 ft, and the same survey's bench mark on Ninth Street agrees with the lidar to a foot. The camera itself was not solved: the skyline does not fix its distance, and its height did not come out consistently (the print is cropped, and the hillside it stood on has been reshaped), so the place rests on the bearings, the bank and the level, not on a sighting. Good to about 80 ft. The La Bella works stood about 300 ft north, which fits a secondary history's plant 'just north of the Goldfield depot'.",
+    "sources": [
+     "source:dpl-x-9758-record",
+     "source:sanborn-goldfield-1900-1919",
+     "source:usgs-pp54-bench-marks",
+     "source:lidar-3dep",
+     "source:wilkins-fcc-1976",
+     "source:goldfield-research-notes-2026"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "notes": "valid_from is the year it is seen. A secondary history has the Goldfield depot built in 1898. When it went is not known; the narrow gauge here was given up by 1915 as the atlas has it. The lidar shows no foundation that can be told apart from later disturbance.",
+    "place": "place:goldfield",
+    "kind": "depot",
+    "placeholder": false,
+    "facing_deg": 304
+   }
+  }
+ ]
+}

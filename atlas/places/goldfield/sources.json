@@ -1,0 +1,114 @@
+[
+ {
+  "id": "source:sanborn-goldfield-1900-1919",
+  "kind": "map",
+  "title": "Sanborn fire insurance maps of Victor, 'including Goldfield, Independence and Altman': August 1900 (sheets 9 and 12), December 1908 (sheets 15, 16, 19 and 20) and August 1919 (sheets 11, 13 and 14)",
+  "author": "Sanborn Map Company",
+  "holder": "Library of Congress, Geography and Map Division",
+  "url": "https://www.loc.gov/collections/sanborn-maps/?q=victor+colorado",
+  "date": "1900/1919",
+  "accessed": "2026-12-07",
+  "quote": "GOLDFIELD, TELLER CO. COLO. 1 MILE N.E. OF VICTOR. POPULATION: 1.800. [1900]  ...  COLORADO SPRINGS & CRIPPLE CREEK DISTRICT R'Y (SHORT LINE) [1908, sheet 19]  ...  R.R. DEPOT / PLATFORM [1900, sheet 9, on the F. & C.C. R.R. main track beside the National Gold Extraction Co.]"
+ },
+ {
+  "id": "source:hill-official-manual-1900",
+  "kind": "book",
+  "title": "The Official Manual of the Cripple Creek District, Colorado, U.S.A. (1900), plate on p. 79",
+  "author": "Hill, Fred",
+  "holder": "Internet Archive (officialmanualof00hill)",
+  "url": "https://archive.org/details/officialmanualof00hill/page/n80",
+  "date": "1900",
+  "accessed": "2026-12-07",
+  "quote": "THE TOWN OF GOLDFIELD - 1900. SHOWING BULL HILL AND TOWN OF INDEPENDENCE IN BACKGROUND."
+ },
+ {
+  "id": "source:usgs-pp54-bench-marks",
+  "kind": "report",
+  "title": "Geology and Gold Deposits of the Cripple Creek District, Colorado: USGS Professional Paper 54 (1906), p. 14, spirit-level bench marks",
+  "author": "Lindgren, W., and Ransome, F. L.",
+  "holder": "U.S. Geological Survey; Internet Archive (geologygolddepos00lind)",
+  "url": "https://archive.org/details/geologygolddepos00lind/page/14",
+  "date": "1906",
+  "accessed": "2026-12-07",
+  "quote": "Goldfield, in front of Florence and Cripple Creek Railroad station (line continued along railroad) . . 9,882.8  ...  Goldfield, north side of Ninth street, between Main and Portland, entrance to Red Mens Hall"
+ },
+ {
+  "id": "source:census-goldfield-1900-1940",
+  "kind": "census",
+  "title": "United States census, population of Goldfield, Teller County: Twelfth Census bulletins (1900), Colorado table 4, p. 10; Thirteenth Census (1910), Colorado table 2, p. 57; Sixteenth Census (1940), vol. I, Colorado table 4, p. 169 (with 1930 and 1920)",
+  "author": "U.S. Bureau of the Census",
+  "holder": "Internet Archive; census.gov",
+  "url": "https://archive.org/details/thirteenthcensus00unit_1/page/n62",
+  "date": "1900/1940",
+  "accessed": "2026-12-07",
+  "quote": "[Atlas note, not the source's words: read from the page images by a research helper on 7 Dec 2026: 1900 Goldfield town 2,191; 1910 Goldfield city 1,112; 1920 633; 1930 159; 1940 195.]"
+ },
+ {
+  "id": "source:nrhp-84000897",
+  "kind": "register listing",
+  "title": "Goldfield City Hall and Fire Station: National Register of Historic Places, reference 84000897; nomination prepared by Florence Ingraham and the state office, 12 October 1983",
+  "holder": "National Park Service",
+  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/84000897",
+  "date": "1983",
+  "accessed": "2026-12-07",
+  "quote": "The Goldfield Fire Station was built in 1899."
+ },
+ {
+  "id": "source:labor-disturbances-1905",
+  "kind": "report",
+  "title": "A Report on Labor Disturbances in the State of Colorado, from 1880 to 1904 (Senate Document 122, 58th Congress, 3rd session; 1905)",
+  "author": "U.S. Commissioner of Labor",
+  "holder": "Internet Archive (cu31924002400889)",
+  "url": "https://archive.org/details/cu31924002400889",
+  "date": "1905",
+  "accessed": "2026-12-07",
+  "quote": "confined in the old jail at Goldfield. This jail was an old wooden building, with a high stockade about it"
+ },
+ {
+  "id": "source:victor-daily-record-goldfield-1899-1901",
+  "kind": "newspaper",
+  "title": "Victor Daily Record, 17 October 1899 (the Florence and Cripple Creek's trestle into its Goldfield depot) and 10 November 1901 (the Short Line's first train stops on the trestle across Wilson creek at Goldfield)",
+  "holder": "Colorado Historic Newspapers Collection",
+  "date": "1899/1901",
+  "accessed": "2026-12-01",
+  "quote": "[Atlas note, not the source's words: as read by research helpers on 30 Nov and 1 Dec 2026 (research/victor/v15-newspapers.md, v17-newspapers.md, v20-newspapers-1901.md); the atlas's editor has not seen the pages.]"
+ },
+ {
+  "id": "source:goldfield-post-office-record",
+  "kind": "periodical",
+  "title": "The United States Daily, 29 October and 1 December 1926 (order to close Goldfield post office, then rescinded); Year Book of the State of Colorado, post office lists of 1933-34 (p. 392, Goldfield listed) and 1935-36 (p. 315, not listed)",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/yearbookofstateo00stat_13/page/392",
+  "date": "1926/1936",
+  "accessed": "2026-12-07",
+  "quote": "(Rescind): Goldfield, Teller County"
+ },
+ {
+  "id": "source:poors-manual-1898-golden-circle",
+  "kind": "book",
+  "title": "Poor's Manual of the Railroads of the United States, 31st edition (1898), p. 216, Florence and Cripple Creek",
+  "holder": "Internet Archive (poorsmanualofrai31newyuoft)",
+  "url": "https://archive.org/details/poorsmanualofrai31newyuoft/page/216",
+  "date": "1898",
+  "accessed": "2026-12-07",
+  "quote": "Leased: Golden Circle RR.; Victor to Goldfield, Col., 1.7m."
+ },
+ {
+  "id": "source:goldfield-research-notes-2026",
+  "kind": "research notes",
+  "title": "Pikes Peak Rail Atlas research notes on Goldfield, December 2026 (research/goldfield/g1-first-pass.md; Sanborn fit, lidar measurements, helper reports)",
+  "holder": "Pikes Peak Rail Atlas",
+  "date": "2026-12-07",
+  "accessed": "2026-12-07"
+ },
+ {
+  "id": "source:dpl-x-9758-record",
+  "kind": "library catalogue record",
+  "title": "Goldfield, Colo. (X-9758), 1903: the library's summary",
+  "holder": "Denver Public Library, Western History Collection",
+  "url": "https://digital.denverlibrary.org/nodes/view/1026767",
+  "date": "1903",
+  "accessed": "2026-11-27",
+  "quote": "View from Bull Hill of Goldfield, Teller County, Colorado, shows wood frame houses and false front businesses, narrow gauge Golden Circle Railroad depot, and the La Bella Mill, Water and Power Company plant."
+ }
+]

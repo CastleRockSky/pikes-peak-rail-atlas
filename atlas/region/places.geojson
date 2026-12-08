@@ -366,6 +366,69 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.126091,
+     38.717767
+    ]
+   },
+   "properties": {
+    "id": "place:goldfield",
+    "name": "Goldfield",
+    "grade": "inferred",
+    "error_ft": 600,
+    "basis": "The point is OpenStreetMap's and the federal names file's for Goldfield. It falls inside the street grid that the Geological Survey's map of 1903 letters 'Goldfield' and that still shows in the 1 m lidar, about 800 ft south-south-west of the post office of 1908 on Ninth Street. It stands for the town, not for a station.",
+    "sources": [
+     "source:usgs-gnis",
+     "source:usgs-pp54-plate1",
+     "source:lidar-3dep",
+     "source:sanborn-goldfield-1900-1919",
+     "source:census-goldfield-1900-1940",
+     "source:hill-official-manual-1900",
+     "source:usgs-pp54-bench-marks",
+     "source:nrhp-84000897",
+     "source:labor-disturbances-1905",
+     "source:goldfield-post-office-record",
+     "source:poors-manual-1898-golden-circle",
+     "source:victor-daily-record-goldfield-1899-1901",
+     "source:goldfield-research-notes-2026",
+     "source:dpl-x-9758-record"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-07",
+    "kind": "town",
+    "on_lines": [
+     {
+      "line": "line:cs-and-cc-district",
+      "milepost": null
+     },
+     {
+      "line": "line:golden-circle",
+      "milepost": null
+     }
+    ],
+    "summary": "Goldfield was laid out in 1894 or 1895 (secondary accounts differ) on the flat at the head of Wilson Creek, a mile north-east of Victor, below the Portland, Independence, Golden Cycle and Vindicator mines. The census counted 2,191 people in 1900, 1,112 in 1910, 633 in 1920, 159 in 1930 and 195 in 1940; the insurance maps' own estimates were 1,800 (1900), 2,000 (1908) and 1,400 (1919). Its avenues (Main, Portland, Independence, Victor) run north-north-east and its numbered streets, Eighth to Thirteenth, cross them; most of the grid still shows in the ground. Two railways served it. The narrow-gauge Golden Circle, worked by the Florence and Cripple Creek, reached Goldfield from Victor at the end of 1896 (1.7 miles, Poor's Manual of 1898), with a loop at the north-west corner of town, a depot, and spurs to the samplers and the La Bella power plant along the town's west edge. The Short Line's Victor branch came through in November 1901: down the east edge of town past the City Hall, crossing Eighth and Ninth streets on the level with a siding in block 31, round a long loop south of the town, and back up its west edge before turning for Victor. Electric cars also ran between Victor and Goldfield, in part over the Short Line; their own route here is not yet drawn. The Midland Terminal stayed on the far side of the gulch to the west. The narrow gauge's depot stood at the foot of Ninth Street, just west of Main Avenue, where a photograph of 1903 shows it; it lay off the edge of the insurance maps, which draw no depot, trestle or bridge inside the town blocks, only a small 'R.R. Depot' by the National sampler in 1900. In the strike of 1903-04 the town's aldermen, all union men, were arrested and made to resign, and prisoners were held in the old wooden jail known as the bull pen. The post office was ordered closed in 1926, reprieved, and is last listed in 1933-34. The City Hall and fire station of 1899 still stands and is on the National Register.",
+    "open_questions": [
+     "What was the small 'R.R. Depot' the 1900 insurance map draws beside the National sampler, and where exactly did it stand? It is not the depot at the foot of Ninth Street.",
+     "Did the Short Line have a depot or only a stop at Goldfield, and where? No insurance map draws one; a photograph in Wolfe's book (1988) is said to show one beside the track.",
+     "Where was the Short Line's 'trestle across Wilson creek' on which the first train stopped on 9 November 1901? The curved bank at the south-west corner of town is a candidate, not proved.",
+     "Was the long trestle west of the La Bella plant in the 1900 picture the Florence and Cripple Creek's trestle of October 1899 'direct into the depot'?",
+     "Where was the 'big cut near the Goldfield school house' that held up the Short Line in July 1901? Neither school has a deep cut beside it on the lidar; the Jefferson School has the loop's high bank.",
+     "What route did the electric cars take through Goldfield after 1902, and where did they stop?",
+     "When was the town platted and by whom (4 August 1894, Portland Town and Mineral Company, or January 1895; both secondary), when was it incorporated, and when did the city dissolve (the 1940 census still lists it; the Register nomination says the 1930s)?",
+     "Where did the Catholic church stand in 1899: at Ninth and Independence (the Victor paper) or where the 1908 map draws it, on Victor Avenue at Tenth?",
+     "The Golden Circle beyond Goldfield, east and north to Independence and Altman, is not traced.",
+     "When was the depot at the foot of Ninth Street built and when did it go? A secondary history says 1898; the photograph is of 1903."
+    ],
+    "local": {
+     "tier": 2
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -105.161651,
      38.858323
     ]

@@ -1,0 +1,130 @@
+[
+ {
+  "id": "overlay:goldfield:usgs-1901-125000",
+  "name": "USGS Pikes Peak, 1:125,000, 1901",
+  "valid_from": 1901,
+  "valid_to": 1901,
+  "grade": "measured",
+  "error_ft": 400,
+  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_402408_1901_125000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place.",
+  "sources": [
+   "source:usgs-topo"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "place": "place:goldfield",
+  "kind": "usgs-topo",
+  "date": "1901",
+  "image": "img/places/goldfield/usgs-1901-125000.jpg",
+  "bounds": [
+   [
+    38.70427,
+    -105.143361
+   ],
+   [
+    38.731264,
+    -105.108821
+   ]
+  ],
+  "fit": {
+   "method": "reprojection",
+   "note": "as published; the year is the edition in the file name, not the survey"
+  }
+ },
+ {
+  "id": "overlay:goldfield:usgs-1894-125000",
+  "name": "USGS Pikes Peak, 1:125,000, 1894",
+  "valid_from": 1894,
+  "valid_to": 1894,
+  "grade": "measured",
+  "error_ft": 400,
+  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_467143_1894_125000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place.",
+  "sources": [
+   "source:usgs-topo"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "place": "place:goldfield",
+  "kind": "usgs-topo",
+  "date": "1894",
+  "image": "img/places/goldfield/usgs-1894-125000.jpg",
+  "bounds": [
+   [
+    38.70427,
+    -105.143361
+   ],
+   [
+    38.731264,
+    -105.108821
+   ]
+  ],
+  "fit": {
+   "method": "reprojection",
+   "note": "as published; the year is the edition in the file name, not the survey"
+  }
+ },
+ {
+  "id": "overlay:goldfield:hillshade",
+  "name": "Shaded ground (1 m lidar)",
+  "grade": "measured",
+  "error_ft": 5,
+  "basis": "Cut from the USGS 1 m lidar elevation tiles USGS_1M_13_x48y429_CO_CONMGaps_D24.tif, USGS_1M_13_x48y429_CO_ParkFremontCuster_2018_C21.tif.",
+  "sources": [
+   "source:lidar-3dep"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "place": "place:goldfield",
+  "kind": "lidar-relief",
+  "date": "2026",
+  "image": "hillshade.png",
+  "bounds": [
+   [
+    38.711465,
+    -105.134158
+   ],
+   [
+    38.724065,
+    -105.118032
+   ]
+  ],
+  "fit": {
+   "method": "georeferenced at source",
+   "note": "UTM picture laid on its corner coordinates"
+  }
+ },
+ {
+  "id": "overlay:goldfield:relief",
+  "name": "Local relief (1 m lidar): banks, grades and foundations",
+  "grade": "measured",
+  "error_ft": 5,
+  "basis": "Cut from the USGS 1 m lidar elevation tiles USGS_1M_13_x48y429_CO_CONMGaps_D24.tif, USGS_1M_13_x48y429_CO_ParkFremontCuster_2018_C21.tif.",
+  "sources": [
+   "source:lidar-3dep"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-07",
+  "place": "place:goldfield",
+  "kind": "lidar-relief",
+  "date": "2026",
+  "image": "relief.png",
+  "bounds": [
+   [
+    38.711465,
+    -105.134158
+   ],
+   [
+    38.724065,
+    -105.118032
+   ]
+  ],
+  "fit": {
+   "method": "georeferenced at source",
+   "note": "UTM picture laid on its corner coordinates"
+  }
+ }
+]
