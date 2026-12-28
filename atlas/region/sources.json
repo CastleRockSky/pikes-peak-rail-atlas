@@ -961,5 +961,127 @@
   "url": "https://archive.org/details/sim_compressed-air_1958-02_63_2",
   "date": "1958",
   "accessed": "2026-12-07"
+ },
+ {
+  "id": "source:osm-colorado-old-railways",
+  "kind": "dataset",
+  "title": "OpenStreetMap: ways tagged as abandoned, razed or disused railway, and track in use, between 37 and 41 N and 104 and 107.2 W, fetched once through the Overpass service on 28 December 2026 (kept in atlas/region/_osm/overpass/); also the lines of US Highway 285, Colorado Highway 9, Chaffee County Road 162, Clear Creek, its North Fork and Cherry Creek, used as stand-ins",
+  "holder": "OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:usgs-sheets-colorado-1891-1910",
+  "kind": "map",
+  "title": "USGS topographic sheets: Platte Canyon 1:125,000 (1893), Colorado Springs 1:125,000 (1893), Pueblo 1:125,000 (1891), Georgetown 1:62,500 (1905), Central City 1:62,500 (1910), Blackhawk 1:62,500 (1906). The year is the edition in the file name, not the survey",
+  "holder": "US Geological Survey, Historical Topographic Map Collection; copies in research/maps/usgs/",
+  "date": "1891-1910",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:travelers-railway-guide-1910",
+  "kind": "timetable",
+  "title": "Travelers Railway Guide, Western Section, December 1910 (American Railway Guide Co., Chicago), pp. 170-172: 'The Colorado & Southern Lines', tables dated 5 June, 1 November and 6 November 1910. Read on the page images; transcribed in research/colorado-central-and-southern/stations.json. Mileages are whole miles",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/travelersrailway1910unse",
+  "date": "1910",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:colorado-business-directory-1878",
+  "kind": "gazetteer",
+  "title": "Colorado State Business Directory for 1878 (J. A. Blake, Denver), p. 29, 'Railway stations in Colorado': a list of distances, read on the page image; the year is from the machine text of the front matter",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/bub_gb_qww_AQAAMAAJ",
+  "date": "1878",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:gulf-road-timetable-1897",
+  "kind": "timetable",
+  "title": "'The Gulf Road (Union Pacific, Denver & Gulf R'y)': a timetable clipping with miles and elevations for the Clear Creek lines, in a Railway and Locomotive Historical Society scrapbook; the date 'August 1897' is the scrapbook compiler's caption. Read on the page image",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/MS_991_RLHS_Scrapbook_Series_1_Vol_8",
+  "date": "1897 (as captioned)",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:cc-cs-poors-manuals-1880-1903",
+  "kind": "published manuals",
+  "title": "Poor's Manual of Railroads, 1880, 1881, 1882, 1884, 1885, 1887, 1891, 1896, 1898, 1899 and 1903, and Moody's Steam Railroads 1917: entries for the Colorado Central, the Georgetown, Breckenridge and Leadville, the Denver, South Park and Pacific, the Denver and New Orleans, the Union Pacific, Denver and Gulf and the Colorado and Southern. Machine-read by a research helper on 28 December 2026, not checked on the page; quotations in research/colorado-central-and-southern/facts.json",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/poorsmanualofrai32newyuoft",
+  "date": "1880-1917",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:baskin-clear-creek-boulder-1880",
+  "kind": "book",
+  "title": "History of Clear Creek and Boulder Valleys, Colorado (O. L. Baskin and Co., Chicago, 1880): the opening of each piece of the Colorado Central, written within ten years of it. Machine-read, not checked on the page",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/historyofclearcr00olba",
+  "date": "1880",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:crofutt-overland-tours-1889",
+  "kind": "book",
+  "title": "Crofutt's Overland Tours (1889): Alpine Tunnel '1,773 feet in length'; the Georgetown Loop described without dimensions. Machine-read, not checked on the page",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/crofuttsoverland00crof",
+  "date": "1889",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:cc-cs-abandonment-records-1919-1935",
+  "kind": "official record",
+  "title": "Records of abandonments: Colorado v. United States, 271 U.S. 153 (1926), transcript of record quoting the Interstate Commerce Commission (Garos to Macune and Hancock to Quartz abandoned 1910; Buena Vista to Hancock, certificate of 1924); Colorado Public Utilities Commission reports of 1917 to 1930; Commercial and Financial Chronicle, 14 June 1930 (Platte Canyon abandonment refused, 2 June 1930); Traffic World, 16 November 1935 (Finance Docket 10912, Connors to Falcon). Machine-read, not checked on the page",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/micro_IA40386006_0464",
+  "date": "1919-1935",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:cc-cs-later-accounts",
+  "kind": "secondary accounts",
+  "title": "Later accounts used only as leads for closing years and for the Georgetown Loop bridge's height: present-day encyclopedia articles on the Colorado Central, the Colorado and Southern, the Denver, South Park and Pacific, the Denver and New Orleans, the Georgetown Loop, Alpine Tunnel and Boreas Pass (Wikipedia, revisions of 2025-26); J. C. Smiley, Semi-Centennial History of the State of Colorado (1913); Dow Helmers, Historic Alpine Tunnel (1963). Second-hand; machine-read",
+  "holder": "Wikipedia; Internet Archive",
+  "url": "https://archive.org/details/historic-alpine-tunnel",
+  "date": "1913-2026",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:cs-sanborn-sheets-1889-1907",
+  "kind": "map",
+  "title": "Sanborn fire insurance maps read for the Colorado and Southern: Colorado Springs August 1890, November 1895, October 1900 and the corrected 1907 volume; Leadville October 1889 and 1895 (a corrected copy); Buena Vista September 1890 (key map only). Read on the sheet images; copies in research/colorado-central-and-southern/pages/",
+  "holder": "Library of Congress, Geography and Map Division",
+  "url": "https://www.loc.gov/collections/sanborn-maps/",
+  "date": "1889-1907",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:crofutt-overland-tours-1889-pp74-77",
+  "kind": "book",
+  "title": "Crofutt's Overland Tours (1889), pp. 74, 75 and 77: the South Park line from Hill Top over Trout Creek Pass to Schwanders, Buena Vista and Nathrop. Read on the page images (copies in research/colorado-central-and-southern/pages/)",
+  "holder": "Internet Archive",
+  "url": "https://archive.org/details/crofuttsoverland00crof",
+  "date": "1889",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:ormes-ghost-tracking-1975",
+  "kind": "book",
+  "title": "Robert M. Ormes, Tracking Ghost Railroads in Colorado (1975), pp. 26 and 60, read on the page images. A later account: used as a lead, not as evidence",
+  "holder": "Internet Archive",
+  "date": "1975",
+  "accessed": "2026-12-28"
+ },
+ {
+  "id": "source:usgs-sheets-cs-meeting-the-atlas",
+  "kind": "map",
+  "title": "USGS topographic sheets read for the second stage: Colorado Springs 1:125,000 (1909 edition), Colorado Springs 1:24,000 (1948), Elsmere 1:24,000 (1950), Falcon NW 1:24,000 (1948), Corral Bluffs 1:24,000 (1949), Leadville 1:125,000 (1891), Mount Lincoln 1:62,500 (1938), Climax 1:48,000 (1934). The year is the edition in the file name, not the survey",
+  "holder": "US Geological Survey, Historical Topographic Map Collection; copies in research/maps/usgs/",
+  "date": "1891-1950",
+  "accessed": "2026-12-28"
  }
 ]

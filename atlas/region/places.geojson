@@ -8206,6 +8206,3485 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.009529,
+     39.712354
+    ]
+   },
+   "properties": {
+    "id": "place:sp-valverde",
+    "name": "Valverde (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 3 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 3
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 3 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.015813,
+     39.671067
+    ]
+   },
+   "properties": {
+    "id": "place:sp-overland",
+    "name": "Overland (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 6 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 6
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 6 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.012864,
+     39.643576
+    ]
+   },
+   "properties": {
+    "id": "place:sp-sheridan-jc",
+    "name": "Sheridan Jc. (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 8 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 8
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 8 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.070381,
+     39.529397
+    ]
+   },
+   "properties": {
+    "id": "place:sp-willard",
+    "name": "Willard (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 17 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 17
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 17 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.094,
+     39.492
+    ]
+   },
+   "properties": {
+    "id": "place:sp-platte-canon",
+    "name": "Platte Canon (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 20 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 20
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 20 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.172733,
+     39.408919
+    ]
+   },
+   "properties": {
+    "id": "place:sp-south-platte",
+    "name": "South Platte (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 29 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 29
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 29 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.203496,
+     39.428117
+    ]
+   },
+   "properties": {
+    "id": "place:sp-dome-rock",
+    "name": "Dome Rock (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 32 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 32
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 32 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.235376,
+     39.433723
+    ]
+   },
+   "properties": {
+    "id": "place:sp-dawsons",
+    "name": "Dawsons (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 35 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 35
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 35 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.290253,
+     39.395549
+    ]
+   },
+   "properties": {
+    "id": "place:sp-buffalo",
+    "name": "Buffalo (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 40 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 40
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 40 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.322616,
+     39.40808
+    ]
+   },
+   "properties": {
+    "id": "place:sp-pine-grove",
+    "name": "Pine Grove (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 42 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 42
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 42 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.374266,
+     39.405947
+    ]
+   },
+   "properties": {
+    "id": "place:sp-cliff",
+    "name": "Cliff (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 46 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 46
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 46 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.394941,
+     39.401163
+    ]
+   },
+   "properties": {
+    "id": "place:sp-crossons",
+    "name": "Crosson's (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 48 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 48
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 48 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.440966,
+     39.389326
+    ]
+   },
+   "properties": {
+    "id": "place:sp-estabrook",
+    "name": "Estabrook (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 52 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 52
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 52 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.485368,
+     39.407049
+    ]
+   },
+   "properties": {
+    "id": "place:sp-baileys",
+    "name": "Bailey's (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 55 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 55
+     }
+    ],
+    "valid_from": 1879,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 55 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.552722,
+     39.420547
+    ]
+   },
+   "properties": {
+    "id": "place:sp-altruria",
+    "name": "Altruria (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 59 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 59
+     }
+    ],
+    "valid_from": 1879,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 59 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.635623,
+     39.450114
+    ]
+   },
+   "properties": {
+    "id": "place:sp-weller",
+    "name": "Weller (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 64 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 64
+     }
+    ],
+    "valid_from": 1879,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 64 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.667977,
+     39.460297
+    ]
+   },
+   "properties": {
+    "id": "place:sp-grant",
+    "name": "Grant (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 66 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 66
+     }
+    ],
+    "valid_from": 1879,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 66 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.722899,
+     39.458217
+    ]
+   },
+   "properties": {
+    "id": "place:sp-webster",
+    "name": "Webster (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 69 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 69
+     }
+    ],
+    "valid_from": 1879,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 69 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.755101,
+     39.407011
+    ]
+   },
+   "properties": {
+    "id": "place:sp-kenosha",
+    "name": "Kenosha (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 76 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 76
+     }
+    ],
+    "valid_from": 1879,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 76 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.803669,
+     39.374832
+    ]
+   },
+   "properties": {
+    "id": "place:sp-jefferson",
+    "name": "Jefferson (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 81 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 81
+     }
+    ],
+    "valid_from": 1879,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 81 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.893,
+     39.316
+    ]
+   },
+   "properties": {
+    "id": "place:sp-como",
+    "name": "Como (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 88 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 88
+     }
+    ],
+    "valid_from": 1879,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 88 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.929548,
+     39.358988
+    ]
+   },
+   "properties": {
+    "id": "place:sp-half-way",
+    "name": "Half Way (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 94 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 94
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 94 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.968203,
+     39.409976
+    ]
+   },
+   "properties": {
+    "id": "place:sp-boreas",
+    "name": "Boreas (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 99 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 99
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 99 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.010776,
+     39.452321
+    ]
+   },
+   "properties": {
+    "id": "place:sp-bacon",
+    "name": "Bacon (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 104 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 104
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 104 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.045764,
+     39.493995
+    ]
+   },
+   "properties": {
+    "id": "place:sp-breckenridge",
+    "name": "Breckenridge (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 110 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 110
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 110 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.043695,
+     39.5342
+    ]
+   },
+   "properties": {
+    "id": "place:sp-braddocks",
+    "name": "Braddocks (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 113 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 113
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 113 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.057285,
+     39.571019
+    ]
+   },
+   "properties": {
+    "id": "place:sp-dickey",
+    "name": "Dickey (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 116 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 116
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 116 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.103454,
+     39.573139
+    ]
+   },
+   "properties": {
+    "id": "place:sp-frisco",
+    "name": "Frisco (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 120 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 120
+     }
+    ],
+    "valid_from": 1884,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 120 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.128928,
+     39.559948
+    ]
+   },
+   "properties": {
+    "id": "place:sp-curtin",
+    "name": "Curtin (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 122 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 122
+     }
+    ],
+    "valid_from": 1884,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 122 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.142354,
+     39.511123
+    ]
+   },
+   "properties": {
+    "id": "place:sp-wheeler",
+    "name": "Wheeler (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 126 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 126
+     }
+    ],
+    "valid_from": 1884,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 126 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.166626,
+     39.443289
+    ]
+   },
+   "properties": {
+    "id": "place:sp-kokomo",
+    "name": "Kokomo (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 132 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 132
+     }
+    ],
+    "valid_from": 1884,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 132 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.191629,
+     39.410891
+    ]
+   },
+   "properties": {
+    "id": "place:sp-robinson",
+    "name": "Robinson (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 135 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 135
+     }
+    ],
+    "valid_from": 1884,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 135 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.194288,
+     39.392201
+    ]
+   },
+   "properties": {
+    "id": "place:sp-climax",
+    "name": "Climax (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 137 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 137
+     }
+    ],
+    "valid_from": 1884,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 137 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.233721,
+     39.309134
+    ]
+   },
+   "properties": {
+    "id": "place:sp-birds-eye",
+    "name": "Birds Eye (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 145 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 145
+     }
+    ],
+    "valid_from": 1884,
+    "summary": "A station of the South Park line, 145 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.930441,
+     39.189922
+    ]
+   },
+   "properties": {
+    "id": "place:sp-hay-ranch",
+    "name": "Hay Ranch (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 98 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 98
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 98 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.89692,
+     39.123203
+    ]
+   },
+   "properties": {
+    "id": "place:sp-arthurs",
+    "name": "Arthurs (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 103 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 103
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1937,
+    "summary": "A station of the South Park line, 103 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.890566,
+     39.099433
+    ]
+   },
+   "properties": {
+    "id": "place:sp-garos",
+    "name": "Garos (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 105 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 105
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 105 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.956294,
+     38.981789
+    ]
+   },
+   "properties": {
+    "id": "place:sp-platte-river",
+    "name": "Platte River (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 114 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 114
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 114 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.986849,
+     38.860662
+    ]
+   },
+   "properties": {
+    "id": "place:sp-newett",
+    "name": "Newett (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 124 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 124
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 124 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.01147,
+     38.84085
+    ]
+   },
+   "properties": {
+    "id": "place:sp-mcgees",
+    "name": "McGees (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 127 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 127
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 127 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.091806,
+     38.806286
+    ]
+   },
+   "properties": {
+    "id": "place:sp-macune",
+    "name": "Macune (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 133 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 133
+     }
+    ],
+    "valid_from": 1881,
+    "valid_to": 1926,
+    "summary": "A station of the South Park line, 133 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.087256,
+     38.777682
+    ]
+   },
+   "properties": {
+    "id": "place:sp-schwanders",
+    "name": "Schwander's (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 135 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 135
+     }
+    ],
+    "valid_from": 1881,
+    "valid_to": 1926,
+    "summary": "A station of the South Park line, 135 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.083075,
+     38.74171
+    ]
+   },
+   "properties": {
+    "id": "place:sp-nathrop",
+    "name": "Nathrop (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 138 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 138
+     }
+    ],
+    "valid_from": 1881,
+    "valid_to": 1926,
+    "summary": "A station of the South Park line, 138 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.299076,
+     38.709393
+    ]
+   },
+   "properties": {
+    "id": "place:sp-fisher",
+    "name": "Fisher (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 151 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 151
+     }
+    ],
+    "valid_from": 1881,
+    "valid_to": 1926,
+    "summary": "A station of the South Park line, 151 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.348734,
+     38.692174
+    ]
+   },
+   "properties": {
+    "id": "place:sp-st-elmo",
+    "name": "St. Elmo (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 155 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 155
+     }
+    ],
+    "valid_from": 1881,
+    "valid_to": 1926,
+    "summary": "A station of the South Park line, 155 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.369698,
+     38.669124
+    ]
+   },
+   "properties": {
+    "id": "place:sp-romley",
+    "name": "Romley (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 157 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 157
+     }
+    ],
+    "valid_from": 1881,
+    "valid_to": 1926,
+    "summary": "A station of the South Park line, 157 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.37064,
+     38.642538
+    ]
+   },
+   "properties": {
+    "id": "place:sp-hancock",
+    "name": "Hancock (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 160 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 160
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 160 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.408065,
+     38.638492
+    ]
+   },
+   "properties": {
+    "id": "place:sp-alpine-tunnel",
+    "name": "Alpine Tunnel (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 163 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 163
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 163 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.439775,
+     38.618285
+    ]
+   },
+   "properties": {
+    "id": "place:sp-sherrod",
+    "name": "Sherrod (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 166 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 166
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 166 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.453571,
+     38.61134
+    ]
+   },
+   "properties": {
+    "id": "place:sp-woodstock",
+    "name": "Woodstock (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 167 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 167
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 167 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.476606,
+     38.61984
+    ]
+   },
+   "properties": {
+    "id": "place:sp-valley-spur",
+    "name": "Valley Spur (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 170 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 170
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1910,
+    "summary": "A station of the South Park line, 170 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.536862,
+     38.584636
+    ]
+   },
+   "properties": {
+    "id": "place:sp-pitkin",
+    "name": "Pitkin (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 176 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 176
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1936,
+    "summary": "A station of the South Park line, 176 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.636428,
+     38.557592
+    ]
+   },
+   "properties": {
+    "id": "place:sp-ohio-city",
+    "name": "Ohio City (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 183 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 183
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1936,
+    "summary": "A station of the South Park line, 183 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.754252,
+     38.509331
+    ]
+   },
+   "properties": {
+    "id": "place:sp-parlins",
+    "name": "Parlins (South Park line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 192 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 192
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1922,
+    "summary": "A station of the South Park line, 192 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.925,
+     38.545
+    ]
+   },
+   "properties": {
+    "id": "place:sp-gunnison",
+    "name": "Gunnison (South Park line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 203 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": 203
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1922,
+    "summary": "A station of the South Park line, 203 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.997978,
+     39.779907
+    ]
+   },
+   "properties": {
+    "id": "place:cc-argo",
+    "name": "Argo (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 2 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 2
+     }
+    ],
+    "valid_from": 1870,
+    "summary": "A station of the Colorado Central, Clear Creek line, 2 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.999288,
+     39.794376
+    ]
+   },
+   "properties": {
+    "id": "place:cc-argo-junction",
+    "name": "Argo Junction (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 3 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 3
+     }
+    ],
+    "valid_from": 1870,
+    "summary": "A station of the Colorado Central, Clear Creek line, 3 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.082257,
+     39.798371
+    ]
+   },
+   "properties": {
+    "id": "place:cc-arvada",
+    "name": "Arvada (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 8 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 8
+     }
+    ],
+    "valid_from": 1870,
+    "summary": "A station of the Colorado Central, Clear Creek line, 8 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.136825,
+     39.787015
+    ]
+   },
+   "properties": {
+    "id": "place:cc-mt-olivet",
+    "name": "Mt. Olivet (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 11 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 11
+     }
+    ],
+    "valid_from": 1870,
+    "summary": "A station of the Colorado Central, Clear Creek line, 11 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.2205,
+     39.7575
+    ]
+   },
+   "properties": {
+    "id": "place:cc-golden",
+    "name": "Golden (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 16 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 16
+     }
+    ],
+    "valid_from": 1872,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 16 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.259295,
+     39.739446
+    ]
+   },
+   "properties": {
+    "id": "place:cc-chimney-gulch",
+    "name": "Chimney Gulch (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 19 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 19
+     }
+    ],
+    "valid_from": 1872,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 19 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.304431,
+     39.747176
+    ]
+   },
+   "properties": {
+    "id": "place:cc-guy-gulch",
+    "name": "Guy Gulch (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 22 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 22
+     }
+    ],
+    "valid_from": 1872,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 22 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.324346,
+     39.740381
+    ]
+   },
+   "properties": {
+    "id": "place:cc-elk-creek",
+    "name": "Elk Creek (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 24 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 24
+     }
+    ],
+    "valid_from": 1872,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 24 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.370473,
+     39.735317
+    ]
+   },
+   "properties": {
+    "id": "place:cc-roscoe",
+    "name": "Roscoe (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 27 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 27
+     }
+    ],
+    "valid_from": 1872,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 27 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.38588,
+     39.735549
+    ]
+   },
+   "properties": {
+    "id": "place:cc-big-hill",
+    "name": "Big Hill (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 28 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 28
+     }
+    ],
+    "valid_from": 1872,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 28 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.398,
+     39.745
+    ]
+   },
+   "properties": {
+    "id": "place:cc-forks-creek",
+    "name": "Forks Creek (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 29 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 29
+     }
+    ],
+    "valid_from": 1877,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 29 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.431891,
+     39.742868
+    ]
+   },
+   "properties": {
+    "id": "place:cc-floyd-hill",
+    "name": "Floyd Hill (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 32 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 32
+     }
+    ],
+    "valid_from": 1877,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 32 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.513,
+     39.742
+    ]
+   },
+   "properties": {
+    "id": "place:cc-idaho-springs",
+    "name": "Idaho Springs (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 37 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 37
+     }
+    ],
+    "valid_from": 1877,
+    "valid_to": 1939,
+    "summary": "A station of the Colorado Central, Clear Creek line, 37 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.529465,
+     39.743621
+    ]
+   },
+   "properties": {
+    "id": "place:cc-fall-river",
+    "name": "Fall River (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 38 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 38
+     }
+    ],
+    "valid_from": 1877,
+    "valid_to": 1939,
+    "summary": "A station of the Colorado Central, Clear Creek line, 38 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.589097,
+     39.763538
+    ]
+   },
+   "properties": {
+    "id": "place:cc-dumont",
+    "name": "Dumont (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 42 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 42
+     }
+    ],
+    "valid_from": 1877,
+    "valid_to": 1939,
+    "summary": "A station of the Colorado Central, Clear Creek line, 42 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.622188,
+     39.765159
+    ]
+   },
+   "properties": {
+    "id": "place:cc-lawson",
+    "name": "Lawson (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 44 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 44
+     }
+    ],
+    "valid_from": 1877,
+    "valid_to": 1939,
+    "summary": "A station of the Colorado Central, Clear Creek line, 44 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.651767,
+     39.760962
+    ]
+   },
+   "properties": {
+    "id": "place:cc-empire",
+    "name": "Empire (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 46 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 46
+     }
+    ],
+    "valid_from": 1877,
+    "valid_to": 1939,
+    "summary": "A station of the Colorado Central, Clear Creek line, 46 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.691979,
+     39.727778
+    ]
+   },
+   "properties": {
+    "id": "place:cc-georgetown",
+    "name": "Georgetown (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 50 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 50
+     }
+    ],
+    "valid_from": 1877,
+    "valid_to": 1939,
+    "summary": "A station of the Colorado Central, Clear Creek line, 50 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.7252,
+     39.6945
+    ]
+   },
+   "properties": {
+    "id": "place:cc-silver-plume",
+    "name": "Silver Plume (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 54 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 54
+     }
+    ],
+    "valid_from": 1884,
+    "valid_to": 1898,
+    "summary": "A station of the Colorado Central, Clear Creek line, 54 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.424629,
+     39.763358
+    ]
+   },
+   "properties": {
+    "id": "place:cc-cottonwood",
+    "name": "Cottonwood (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 31 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 31
+     }
+    ],
+    "valid_from": 1872,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 31 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.45341,
+     39.77459
+    ]
+   },
+   "properties": {
+    "id": "place:cc-smith-hill",
+    "name": "Smith Hill (Colorado Central, Clear Creek line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 33 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 33
+     }
+    ],
+    "valid_from": 1872,
+    "valid_to": 1941,
+    "summary": "A station of the Colorado Central, Clear Creek line, 33 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.494,
+     39.798
+    ]
+   },
+   "properties": {
+    "id": "place:cc-black-hawk",
+    "name": "Black Hawk (Colorado Central, Clear Creek line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 36 miles from Denver in a Union Pacific, Denver and Gulf timetable captioned August 1897 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:gulf-road-timetable-1897"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": 36
+     }
+    ],
+    "valid_from": 1878,
+    "valid_to": 1931,
+    "summary": "A station of the Colorado Central, Clear Creek line, 36 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.783135,
+     39.527908
+    ]
+   },
+   "properties": {
+    "id": "place:dno-parkers",
+    "name": "Parkers (Denver and New Orleans line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 23 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": 23
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1936,
+    "summary": "A station of the Denver and New Orleans line, 23 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.599054,
+     39.369926
+    ]
+   },
+   "properties": {
+    "id": "place:dno-elizabeth",
+    "name": "Elizabeth (Denver and New Orleans line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 39 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": 39
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1936,
+    "summary": "A station of the Denver and New Orleans line, 39 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.536819,
+     39.220527
+    ]
+   },
+   "properties": {
+    "id": "place:dno-elbert",
+    "name": "Elbert (Denver and New Orleans line)",
+    "grade": "conjecture",
+    "error_ft": 5000,
+    "kind": "stop",
+    "basis": "Printed at 52 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best, and the line itself is conjecture here, so it may be a mile out. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": 52
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1936,
+    "summary": "A station of the Denver and New Orleans line, 52 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.556684,
+     39.063579
+    ]
+   },
+   "properties": {
+    "id": "place:dno-eastonville",
+    "name": "Eastonville (Denver and New Orleans line)",
+    "grade": "inferred",
+    "error_ft": 2600,
+    "kind": "stop",
+    "basis": "Printed at 64 miles from Denver in the Travelers Railway Guide of December 1910 (read on the page). Placed at that distance along the atlas's drawn line, in proportion between the two nearest places whose position is known; the table prints whole miles, so the place is good to about half a mile at best. Not looked for on any map, photograph or the ground.",
+    "sources": [
+     "source:travelers-railway-guide-1910"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": 64
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1936,
+    "summary": "A station of the Denver and New Orleans line, 64 miles from Denver by the timetable. Pinned by its mileage only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.689824,
+     38.846268
+    ]
+   },
+   "properties": {
+    "id": "place:dno-manitou-jc",
+    "name": "Manitou Jc. (Denver and New Orleans line)",
+    "grade": "inferred",
+    "error_ft": 100,
+    "kind": "junction",
+    "basis": "Inferred from the 1950 sheet, which draws three abandoned grades meeting as a wye: the main line bending from south-west to south-east; a north leg leaving it at the point given and curving south-west into the branch; and a south leg from the branch (about -104.69124, 38.84290) east to the main line near bench mark 6280 at the State Highway 94 corner (second 'end' given). The 1909 sheet shows the branch leaving the outside of the same bend but is too small to show legs. No source seen names the legs or says when each was laid; that it was a full wye in railway days is inferred from the shape of the dashed lines alone. Nothing survives north of Highway 94 on the lidar (highway and housing). The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:usgs-sheets-cs-meeting-the-atlas",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": 82
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1919,
+    "summary": "The junction of the Colorado Springs branch with the Denver and New Orleans main line east of the city: a wye, by the dashed grades on the 1950 map."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.7049,
+     39.70165
+    ]
+   },
+   "properties": {
+    "id": "place:cc-georgetown-loop-high-bridge",
+    "name": "High bridge of the Georgetown Loop (Devil's Gate)",
+    "grade": "inferred",
+    "error_ft": 100,
+    "kind": "bridge",
+    "basis": "The bridge on which the upper level of the Loop crossed over the lower above Georgetown. The pin is the middle of the present bridge as OpenStreetMap draws it (way 99649895, 'Devil's Gate High Bridge'), which a later account says was built in 1983-84 on the site of the first; that the two stand in the same place has not been tested. The line opened to Graymont in June 1884 (Poor's 1885, machine-read); no date for the bridge itself was found. Height 95 ft and dismantled 1939: from a later account only. Length: not found in any source read; the figure of about 300 ft often quoted is unsourced. Crofutt (1889) and a Union Pacific booklet (1899) describe it without dimensions.",
+    "sources": [
+     "source:osm-colorado-old-railways",
+     "source:cc-cs-poors-manuals-1880-1903",
+     "source:cc-cs-later-accounts"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-central-clear-creek",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1884,
+    "valid_to": 1939,
+    "summary": "The high bridge of the Georgetown Loop, opened with the line in 1884. Pinned on the present bridge, said to stand on the same site. Its dimensions have not been found in a source of the time."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.975296,
+     38.911259
+    ]
+   },
+   "properties": {
+    "id": "place:sp-bath-midland-overbridge",
+    "name": "Bath: Colorado Midland Bridge 134 over the South Park line",
+    "grade": "inferred",
+    "error_ft": 30,
+    "kind": "bridge",
+    "basis": "On the 1 m lidar the Colorado Midland's fill stops at 38.911287, -105.975381 and begins again at 38.911232, -105.975211, 52 ft apart, with the ground 16 ft below the Midland's grade line between them; the South Park's grade passes through the gap, about 15 ft lower than the Midland's (South Park about 9,483 ft, Midland about 9,500 ft, read from the lidar along each line). The Midland's right-of-way map of this place (Park County sheet 21, a library scan in the owner's Google Earth file, read on the image) letters 'Bridge No. 134' where it crosses the 'Denver South Park and Pacific Railroad', with a South Park station and wye just south. That the Midland went over and the South Park under is inferred from the two levels; a later account (Ormes, 1975, read on the page) says the same. What kind of bridge it was, and its span, are not known: 52 ft is the gap in the fill today. Nothing stands. The years are those the two lines were both open here by the atlas's present records (Midland from 1887; South Park to 1910 by a later account).",
+    "sources": [
+     "source:lidar-3dep",
+     "source:owner-supplied-google-earth",
+     "source:ormes-ghost-tracking-1975"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1887,
+    "valid_to": 1910,
+    "summary": "Where the Colorado Midland crossed over the South Park narrow gauge at Bath, on Trout Creek Pass: the Midland's Bridge No. 134 by its own right-of-way map. A 52 ft gap in the Midland's fill, with the South Park's grade passing through 15 ft lower."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.992868,
+     38.878097
+    ]
+   },
+   "properties": {
+    "id": "place:sp-trout-creek-crossing-newett",
+    "name": "Trout Creek crossing above Newett (South Park line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "bridge",
+    "basis": "On the 1 m lidar the grade stops at 38.878196, -105.992924 and begins again at 38.877998, -105.992812, 79 ft apart, with the ground up to 8 ft below the grade line between them; Trout Creek runs through the gap. The ends are where the ground comes back to the grade line, each good to about 20 ft. Looked at on a lidar picture: the bench is plain on both sides and nothing stands in the opening. That a bridge or trestle stood here is inferred from the gap alone; a fill with a culvert since washed out would leave the same mark. No map, list or photograph of a bridge here has been found. Years are the outline's for the line.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1910,
+    "summary": "A gap in the South Park's creek-side embankment where Trout Creek passes through it: a bridge site, the bridge's kind unknown."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.053276,
+     38.825092
+    ]
+   },
+   "properties": {
+    "id": "place:sp-trout-creek-gulch-crossing-1",
+    "name": "Side gulch crossing, lower Trout Creek, upper (South Park line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "bridge",
+    "basis": "On the 1 m lidar the grade stops at 38.825003, -106.052950 and begins again at 38.825125, -106.053619, 197 ft apart, with the ground up to 14 ft below the grade line between them; a side gulch from the north runs through it. The ends are where the ground comes back to the grade line, each good to about 20 ft. Looked at on a lidar picture: the bench is plain on both sides and nothing stands in the opening. That a bridge or trestle stood here is inferred from the gap alone; a fill with a culvert since washed out would leave the same mark. No map, list or photograph of a bridge here has been found. Years are the outline's for the line.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1910,
+    "summary": "A gap in the South Park's bench where a side gulch comes down to Trout Creek: a bridge or trestle site, or a washed-out fill."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.063395,
+     38.820104
+    ]
+   },
+   "properties": {
+    "id": "place:sp-trout-creek-gulch-crossing-2",
+    "name": "Side gulch crossing, lower Trout Creek, middle (South Park line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "bridge",
+    "basis": "On the 1 m lidar the grade stops at 38.820185, -106.063271 and begins again at 38.820023, -106.063518, 92 ft apart, with the ground up to 12 ft below the grade line between them; a side gulch from the north runs through it. The ends are where the ground comes back to the grade line, each good to about 20 ft. Looked at on a lidar picture: the bench is plain on both sides and nothing stands in the opening. That a bridge or trestle stood here is inferred from the gap alone; a fill with a culvert since washed out would leave the same mark. No map, list or photograph of a bridge here has been found. Years are the outline's for the line.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1910,
+    "summary": "A gap in the South Park's bench where a side gulch comes down to Trout Creek: a bridge or trestle site, or a washed-out fill."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.077345,
+     38.812583
+    ]
+   },
+   "properties": {
+    "id": "place:sp-trout-creek-gulch-crossing-3",
+    "name": "Side gulch crossing, lower Trout Creek, lower (South Park line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "bridge",
+    "basis": "On the 1 m lidar the grade stops at 38.812779, -106.077182 and begins again at 38.812384, -106.077504, 171 ft apart, with the ground up to 16 ft below the grade line between them; a side gulch from the north runs through it, and a modern road joins the grade at its west end. The ends are where the ground comes back to the grade line, each good to about 20 ft. Looked at on a lidar picture: the bench is plain on both sides and nothing stands in the opening. That a bridge or trestle stood here is inferred from the gap alone; a fill with a culvert since washed out would leave the same mark. No map, list or photograph of a bridge here has been found. Years are the outline's for the line.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1880,
+    "valid_to": 1910,
+    "summary": "A gap in the South Park's bench where a side gulch comes down to Trout Creek: a bridge or trestle site, or a washed-out fill."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.085929,
+     38.761682
+    ]
+   },
+   "properties": {
+    "id": "place:sp-arkansas-river-bridge-nathrop",
+    "name": "Arkansas River crossing north of Nathrop (South Park line)",
+    "grade": "inferred",
+    "error_ft": 100,
+    "kind": "bridge",
+    "basis": "OpenStreetMap's trace of the abandoned line meets the Arkansas here, and on the 1 m lidar a cut or notch lies in each bank in line with it (north bank about 38.76215, -106.08597; south bank about 38.76122, -106.08589), 341 ft apart from bank top to bank top, the water about 48 ft below a line between the bank tops; the cuts show the rails were lower than that. The Denver and Rio Grande's own crossing of the river is about 250 ft downstream, at an angle. Nothing stands. That these cuts are the South Park's is inferred. A guide of 1889 (Crofutt, read on the page) has the train cross the Arkansas before reaching Schwanders and then cross the Rio Grande's track three miles on; how that fits this crossing is not settled, so the place could be wrong. Years are the outline's for the line.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways",
+     "source:crofutt-overland-tours-1889-pp74-77"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1881,
+    "valid_to": 1926,
+    "summary": "Where the South Park line is inferred to have bridged the Arkansas on its way to Nathrop: cuts in both banks in line with the old grade, beside the Rio Grande's bridge. Nothing stands; the identification is not settled."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.081284,
+     38.750416
+    ]
+   },
+   "properties": {
+    "id": "place:sp-nathrop-rio-grande-crossing",
+    "name": "Crossing of the Denver and Rio Grande at Nathrop (South Park line)",
+    "grade": "inferred",
+    "error_ft": 60,
+    "kind": "other",
+    "basis": "On the 1 m lidar a faint straight grade comes down from the north-west and meets the Rio Grande's embankment (still in place) at 38.75042, -106.08128, and OpenStreetMap's trace of the South Park line crosses there. Crofutt's guide of 1889 (read on the page) says the South Park crossed the track of the Denver and Rio Grande between Schwanders and Nathrop. Whether on the level or by a bridge is not said and cannot be told from the lidar: the two grades are at about the same height, which points to a crossing on the level (inferred). Years are the outline's for the line.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways",
+     "source:crofutt-overland-tours-1889-pp74-77"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1881,
+    "valid_to": 1926,
+    "summary": "Where the South Park narrow gauge crossed the Denver and Rio Grande just north of Nathrop, probably on the level."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.209602,
+     39.327185
+    ]
+   },
+   "properties": {
+    "id": "place:sp-leadville-fill-39-3272",
+    "name": "Fill over unnamed gulch (Leadville line)",
+    "grade": "measured",
+    "error_ft": 20,
+    "kind": "other",
+    "basis": "MEASURED on the 1 m lidar: the track crosses on an unbroken embankment, 230 ft long between the points where it stands 3 ft or more above the ground on both sides, top 26 ft above the ground on its upper side (lowest ground within 100 ft) and 109 ft above the lowest ground within 400 ft on its lower side; rail level about 10848 ft. No opening in the embankment: the bare-earth model shows no gap, so no bridge stands here today (a bridge deck would have been taken out of the model and left a gap); the water passes in a culvert (OpenStreetMap way 1356798951 (stream in a culvert)). CONJECTURE: a fill this high on a line built in 1884 may have replaced a timber trestle; nothing held says so, and no map held marks a bridge here. That a trestle stood here before the fill is conjecture only: no map held marks a bridge and no record or photograph was read.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1884,
+    "summary": "A high fill on the Colorado and Southern's line into Leadville, 230 ft long and 26 ft deep, standing today under the tourist railway's track. Whether a timber trestle stood here first is not known."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.214171,
+     39.318639
+    ]
+   },
+   "properties": {
+    "id": "place:sp-leadville-fill-39-3186",
+    "name": "Fill over unnamed gulch (Leadville line)",
+    "grade": "measured",
+    "error_ft": 20,
+    "kind": "other",
+    "basis": "MEASURED on the 1 m lidar: the track crosses on an unbroken embankment, 203 ft long between the points where it stands 3 ft or more above the ground on both sides, top 33 ft above the ground on its upper side (lowest ground within 100 ft) and 212 ft above the lowest ground within 400 ft on its lower side; rail level about 10784 ft. No opening in the embankment: the bare-earth model shows no gap, so no bridge stands here today (a bridge deck would have been taken out of the model and left a gap); the water passes in a culvert (OpenStreetMap way 1356798955 (stream in a culvert)). CONJECTURE: a fill this high on a line built in 1884 may have replaced a timber trestle; nothing held says so, and no map held marks a bridge here. That a trestle stood here before the fill is conjecture only: no map held marks a bridge and no record or photograph was read.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1884,
+    "summary": "A high fill on the Colorado and Southern's line into Leadville, 203 ft long and 33 ft deep, standing today under the tourist railway's track. Whether a timber trestle stood here first is not known."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.215818,
+     39.302886
+    ]
+   },
+   "properties": {
+    "id": "place:sp-leadville-fill-39-3029",
+    "name": "Fill over Birdseye Gulch, at the loop (Leadville line)",
+    "grade": "measured",
+    "error_ft": 20,
+    "kind": "other",
+    "basis": "MEASURED on the 1 m lidar: the track crosses on an unbroken embankment, 367 ft long between the points where it stands 3 ft or more above the ground on both sides, top 32 ft above the ground on its upper side (lowest ground within 100 ft) and 80 ft above the lowest ground within 400 ft on its lower side; rail level about 10671 ft. No opening in the embankment: the bare-earth model shows no gap, so no bridge stands here today (a bridge deck would have been taken out of the model and left a gap); the water passes in a culvert (OpenStreetMap way 1356798957 (stream in a culvert)). CONJECTURE: a fill this high on a line built in 1884 may have replaced a timber trestle; nothing held says so, and no map held marks a bridge here. That a trestle stood here before the fill is conjecture only: no map held marks a bridge and no record or photograph was read.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1884,
+    "summary": "A high fill on the Colorado and Southern's line into Leadville, 367 ft long and 32 ft deep, standing today under the tourist railway's track. Whether a timber trestle stood here first is not known."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.225682,
+     39.302828
+    ]
+   },
+   "properties": {
+    "id": "place:sp-leadville-fill-39-3028",
+    "name": "Fill over unnamed gulch half a mile west of Birdseye Gulch (Leadville line)",
+    "grade": "measured",
+    "error_ft": 20,
+    "kind": "other",
+    "basis": "MEASURED on the 1 m lidar: the track crosses on an unbroken embankment, 282 ft long between the points where it stands 3 ft or more above the ground on both sides, top 52 ft above the ground on its upper side (lowest ground within 100 ft) and 136 ft above the lowest ground within 400 ft on its lower side; rail level about 10615 ft. No opening in the embankment: the bare-earth model shows no gap, so no bridge stands here today (a bridge deck would have been taken out of the model and left a gap); the water passes in a culvert (OpenStreetMap way 1356798959 (stream in a culvert)). CONJECTURE: a fill this high on a line built in 1884 may have replaced a timber trestle; nothing held says so, and no map held marks a bridge here. That a trestle stood here before the fill is conjecture only: no map held marks a bridge and no record or photograph was read.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1884,
+    "summary": "A high fill on the Colorado and Southern's line into Leadville, 282 ft long and 52 ft deep, standing today under the tourist railway's track. Whether a timber trestle stood here first is not known."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.28293,
+     39.264036
+    ]
+   },
+   "properties": {
+    "id": "place:sp-leadville-fill-39-2640",
+    "name": "Fill over Evans Gulch, north channel (Leadville line)",
+    "grade": "measured",
+    "error_ft": 20,
+    "kind": "other",
+    "basis": "MEASURED on the 1 m lidar: the track crosses on an unbroken embankment, 407 ft long between the points where it stands 3 ft or more above the ground on both sides, top 19 ft above the ground on its upper side (lowest ground within 100 ft) and 48 ft above the lowest ground within 400 ft on its lower side; rail level about 10275 ft. No opening in the embankment: the bare-earth model shows no gap, so no bridge stands here today (a bridge deck would have been taken out of the model and left a gap); the water passes in a culvert (OpenStreetMap ways 1100855731 (30 ft of track tagged layer 1) and 1587973209 (stream in a culvert)). Whether a small bridge or trestle stood here before the fill is not known. That a trestle stood here before the fill is conjecture only: no map held marks a bridge and no record or photograph was read.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1884,
+    "summary": "A high fill on the Colorado and Southern's line into Leadville, 407 ft long and 19 ft deep, standing today under the tourist railway's track. Whether a timber trestle stood here first is not known."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.285936,
+     39.243349
+    ]
+   },
+   "properties": {
+    "id": "place:sp-leadville-midland-connection",
+    "name": "Junction with the Colorado Midland's connection, Leadville (South Park line)",
+    "grade": "inferred",
+    "error_ft": 150,
+    "kind": "junction",
+    "basis": "READ ON THE PAGE of Colorado Midland right-of-way sheet 'A': the black line lettered 'Colo. & Southern R.R. Connection' meets the red line lettered 'Colo. & Southern R.R.' at the south-east corner of the town plat, by Adams Street and Toledo Avenue. A junction, not a crossing: the two companies' lines did not cross each other anywhere on the sheets. Placed by the Google Earth file's registration of the sheet; lidar ground there today about 10214 ft, against 10087 ft at the Midland end of the connection, so the connection climbed about 127 ft (inferred from today's ground). The year 1899 stands for 'after December 1898', the date the sheet's title implies; when the connection was laid and lifted was not found.",
+    "sources": [
+     "source:owner-supplied-google-earth",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1899,
+    "summary": "Where the Colorado Midland's 'Colorado & Southern R.R. Connection' met the Colorado and Southern south-east of Leadville, by the Midland's right-of-way map. The only link between the two railways here; they did not cross."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.28745,
+     39.25102
+    ]
+   },
+   "properties": {
+    "id": "place:sp-leadville-depot",
+    "name": "Leadville depot (South Park line)",
+    "grade": "inferred",
+    "error_ft": 30,
+    "kind": "stop",
+    "basis": "The building OpenStreetMap maps as a railway station (way 229339212), on the east side of the track between East 7th and East 8th Streets, 130 ft north of the buffer stop; the track bed beside it shows on the lidar. INFERRED that this is the Colorado and Southern's depot: that it is the depot of the 1890s is general knowledge, not checked here against a Sanborn sheet or a photograph (another helper is on the Sanborn sheets). Position is the mapped building's, traced by an unknown mapper from air photographs. The fire insurance map of October 1889 (sheet 6, read on the image) draws the 'D.S.P. and P.R.R. Pass. Depot' in the block between East 7th and East 8th, which is this block; the 1895 sheet draws it in brick. That today's building is that one was not checked.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:osm-colorado-old-railways",
+     "source:cs-sanborn-sheets-1889-1907"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-south-park",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1884,
+    "summary": "The Colorado and Southern's passenger depot at Leadville, between East 7th and East 8th Streets; the station of today's tourist railway stands on the site."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.70688,
+     38.83396
+    ]
+   },
+   "properties": {
+    "id": "place:dno-east-fork-sand-creek-crossing",
+    "name": "East Fork Sand Creek crossing (Colorado Springs branch)",
+    "grade": "inferred",
+    "error_ft": 150,
+    "kind": "bridge",
+    "basis": "Position inferred: where the traced branch crosses the East Fork of Sand Creek, which the 1950 sheet draws as a sandy wash. Kind of structure (pile trestle or bridge) is conjecture: no drawing, photograph or bridge list was found. Depth and length are of today's ground along the traced line, measured on the 1 m lidar; they are not the size of the railway's opening, which no source seen gives. The trace here may be 100 ft off, so the ends are no better than that. Nothing of it seen on the lidar; the creek is channelled here beside US 24 and the airfield. The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:usgs-sheets-cs-meeting-the-atlas",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1919,
+    "summary": "Where the Colorado Springs branch crossed the East Fork of Sand Creek. A bridge or trestle of unknown kind; nothing stands and the ground is altered."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.73721,
+     38.82885
+    ]
+   },
+   "properties": {
+    "id": "place:dno-sand-creek-crossing",
+    "name": "Sand Creek crossing (Colorado Springs branch)",
+    "grade": "inferred",
+    "error_ft": 150,
+    "kind": "bridge",
+    "basis": "Position inferred: where the traced branch dips south to cross Sand Creek, as both the 1909 and 1950 sheets draw it. Kind of structure is conjecture (a pile trestle would be usual for a sandy wash of this width; no source seen). Depth and length are of today's ground along the traced line, measured on the 1 m lidar; they are not the size of the railway's opening, which no source seen gives. The trace here may be 100 ft off, so the ends are no better than that. The creek bed has been reworked and nothing of the crossing was seen on the lidar. The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:usgs-sheets-cs-meeting-the-atlas",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1919,
+    "summary": "Where the Colorado Springs branch crossed Sand Creek. A bridge or trestle of unknown kind; nothing stands and the ground is altered."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.75997,
+     38.83002
+    ]
+   },
+   "properties": {
+    "id": "place:dno-horseshoe-draw-crossing",
+    "name": "Draw at the head of the horseshoe (Colorado Springs branch)",
+    "grade": "inferred",
+    "error_ft": 150,
+    "kind": "bridge",
+    "basis": "Position inferred: the 1948 sheet's dashed grade runs up one side of a draw and back down the other (the 'wiggle' of the small maps) and has a gap exactly where it crosses the draw at the head of the loop. A gap in an abandoned grade at a watercourse suggests a removed trestle or a washed-out fill; which, is conjecture. Depth and length are of today's ground along the traced line, measured on the 1 m lidar; they are not the size of the railway's opening, which no source seen gives. The trace here may be 100 ft off, so the ends are no better than that. The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:usgs-sheets-cs-meeting-the-atlas",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1919,
+    "summary": "Where the Colorado Springs branch crossed a draw at the head of its horseshoe curve; the 1948 map leaves a gap in the old grade here. Kind of structure unknown."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.8167,
+     38.82558
+    ]
+   },
+   "properties": {
+    "id": "place:dno-shooks-run-crossing",
+    "name": "Shooks Run crossing at Moreno Avenue (Colorado Springs branch)",
+    "grade": "inferred",
+    "error_ft": 100,
+    "kind": "bridge",
+    "basis": "Position inferred: the track lay in Moreno Avenue and Shooks Run crosses the line of Moreno here (Sanborn key maps of 1886 and 1907 corrected; the creek is on today's lidar). On today's ground along the line of Moreno the creek bed is at 5,929 ft, the west bank at 5,968 ft (39 ft higher) within 150 ft, and the east side climbs slowly, reaching 5,968 ft only 700 ft east. So a bridge or trestle with a long approach fill on the east stood here, but its length, height and kind are not known: no source seen draws it, and the creek has since been channelled, so the 39 ft is today's figure and an upper bound. 'Ends' given are only the banks of today's channel. Moreno Avenue no longer crosses the creek. The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:cs-sanborn-sheets-1889-1907",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1919,
+    "summary": "Where the branch, in Moreno Avenue, crossed Shooks Run on its way into Colorado Springs. A bridge of unknown kind."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.8173,
+     38.82556
+    ]
+   },
+   "properties": {
+    "id": "place:dno-santa-fe-crossing-moreno",
+    "name": "Santa Fe crossing at Moreno Avenue (Colorado Springs branch)",
+    "grade": "inferred",
+    "error_ft": 150,
+    "kind": "other",
+    "basis": "A level crossing of the Atchison, Topeka and Santa Fe main line (built 1887, after the branch), on the west bank of Shooks Run between Wahsatch Avenue and Corona Street. Read on the Sanborn key map of 1907 (corrected copy): the Moreno track crosses the Santa Fe's tracks at grade just east of Wahsatch. Position scaled from that diagram onto today's streets. The second helper found that the Colorado and Southern later used the Santa Fe's station. The Santa Fe line here is itself gone. The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:cs-sanborn-sheets-1889-1907"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1887,
+    "valid_to": 1919,
+    "summary": "Where the branch crossed the Santa Fe main line on the level in Moreno Avenue, by a fire insurance key map."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.82755,
+     38.83092
+    ]
+   },
+   "properties": {
+    "id": "place:dno-colorado-springs-depot-1886",
+    "name": "Colorado Springs depot of 1886, Sahwatch Street (Denver and New Orleans line)",
+    "grade": "inferred",
+    "error_ft": 40,
+    "kind": "stop",
+    "basis": "Read on the page: Sanborn sheet 5 of October 1886 draws a frame building lettered 'Depot' with a 'Platform' on the west side of 'Sawatch' street just south of Cucharras, beside a track in the street lettered 'Denver, Texas & Gulf R.R.'; the index lists 'D. T. & G. R. R. Depot'. Position inferred by scaling the sheet's street and lot lines onto today's street centre lines. The second helper reads the same building as 'R.R. Sta.' on the 1890 sheet (block 272, lot 1). The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:cs-sanborn-sheets-1889-1907"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1919,
+    "summary": "The branch's first known depot in Colorado Springs: a frame building on the west side of Sahwatch Street south of Cucharras, on the fire insurance map of October 1886."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.82727,
+     38.8323
+    ]
+   },
+   "properties": {
+    "id": "place:dno-colorado-springs-end-of-track",
+    "name": "End of track and passenger station of 1895, Sahwatch Street (Denver and New Orleans line)",
+    "grade": "inferred",
+    "error_ft": 80,
+    "kind": "stop",
+    "basis": "Read on the page by the second helper: Sanborn November 1895 draws a 'Pass. Station' standing in Sahwatch Street just south of Huerfano Street, where the track ended; by October 1900 no depot is drawn and three tracks are lettered 'C. & S. R.R.'. Huerfano Street is today's Colorado Avenue. The 1886 key map (read by me) also ends the track about here. The track never reached the Denver and Rio Grande, which lay two blocks further west. OpenStreetMap carries an abandoned-railway way in Sahwatch Street from 38.83122 to 38.83224. The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:cs-sanborn-sheets-1889-1907"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1919,
+    "summary": "Where the branch ended in Colorado Springs: in Sahwatch Street just south of today's Colorado Avenue, with a passenger station standing in the street in 1895."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.68121,
+     38.85452
+    ]
+   },
+   "properties": {
+    "id": "place:dno-main-line-wash-north-of-manitou-junction",
+    "name": "Wash crossing north of Manitou Junction (Denver and New Orleans line)",
+    "grade": "inferred",
+    "error_ft": 150,
+    "kind": "bridge",
+    "basis": "Position inferred: where the traced main line (from the 1950 sheet) crosses the sandy wash the sheet draws coming down from the north, just north-west of US 24. Kind of structure is conjecture. Depth and length are of today's ground along the traced line, measured on the 1 m lidar; they are not the size of the railway's opening, which no source seen gives. The trace here may be 100 ft off, so the ends are no better than that. Now under the highway's edge and housing. The years shown are the outline's for the branch (1882 to 1919, the closing year a guess); no closing date was found.",
+    "sources": [
+     "source:usgs-sheets-cs-meeting-the-atlas",
+     "source:lidar-3dep"
+    ],
+    "status": "draft",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "on_lines": [
+     {
+      "line": "line:colorado-and-southern-denver-pueblo",
+      "milepost": null
+     }
+    ],
+    "valid_from": 1882,
+    "valid_to": 1919,
+    "summary": "Where the Denver and New Orleans main line crossed a sandy wash north of Manitou Junction. Kind of structure unknown."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.834561,
      38.828284
     ]
