@@ -1,0 +1,554 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.038855,
+      38.971894
+     ],
+     [
+      -105.038803,
+      38.971772
+     ],
+     [
+      -105.038711,
+      38.971602
+     ],
+     [
+      -105.0386,
+      38.971443
+     ],
+     [
+      -105.038472,
+      38.971294
+     ],
+     [
+      -105.038334,
+      38.971153
+     ],
+     [
+      -105.038184,
+      38.971019
+     ],
+     [
+      -105.038027,
+      38.970888
+     ],
+     [
+      -105.037864,
+      38.970757
+     ],
+     [
+      -105.037697,
+      38.970626
+     ],
+     [
+      -105.037529,
+      38.970495
+     ],
+     [
+      -105.037361,
+      38.970366
+     ],
+     [
+      -105.037194,
+      38.970238
+     ],
+     [
+      -105.037025,
+      38.970114
+     ],
+     [
+      -105.036854,
+      38.969991
+     ],
+     [
+      -105.036678,
+      38.969871
+     ],
+     [
+      -105.036501,
+      38.969752
+     ],
+     [
+      -105.036323,
+      38.969634
+     ],
+     [
+      -105.036147,
+      38.969518
+     ],
+     [
+      -105.035976,
+      38.969401
+     ],
+     [
+      -105.035808,
+      38.969284
+     ],
+     [
+      -105.03564,
+      38.969165
+     ],
+     [
+      -105.035473,
+      38.969042
+     ],
+     [
+      -105.035308,
+      38.968913
+     ],
+     [
+      -105.035147,
+      38.96878
+     ],
+     [
+      -105.034996,
+      38.968637
+     ],
+     [
+      -105.034853,
+      38.968487
+     ],
+     [
+      -105.034722,
+      38.968331
+     ],
+     [
+      -105.0346,
+      38.968173
+     ],
+     [
+      -105.034473,
+      38.968024
+     ],
+     [
+      -105.034352,
+      38.967876
+     ],
+     [
+      -105.034238,
+      38.967727
+     ],
+     [
+      -105.03413,
+      38.967576
+     ],
+     [
+      -105.034036,
+      38.967415
+     ],
+     [
+      -105.033944,
+      38.967251
+     ],
+     [
+      -105.033849,
+      38.967089
+     ],
+     [
+      -105.033752,
+      38.966929
+     ],
+     [
+      -105.033651,
+      38.966771
+     ],
+     [
+      -105.033544,
+      38.966614
+     ],
+     [
+      -105.033429,
+      38.966459
+     ],
+     [
+      -105.033308,
+      38.966305
+     ],
+     [
+      -105.033181,
+      38.966152
+     ],
+     [
+      -105.033055,
+      38.966002
+     ],
+     [
+      -105.032932,
+      38.965852
+     ],
+     [
+      -105.032813,
+      38.965704
+     ],
+     [
+      -105.032696,
+      38.965555
+     ],
+     [
+      -105.03258,
+      38.965406
+     ],
+     [
+      -105.032464,
+      38.965256
+     ],
+     [
+      -105.032349,
+      38.965106
+     ],
+     [
+      -105.032233,
+      38.964956
+     ],
+     [
+      -105.032115,
+      38.964806
+     ],
+     [
+      -105.031995,
+      38.964657
+     ],
+     [
+      -105.031873,
+      38.964508
+     ],
+     [
+      -105.031747,
+      38.964357
+     ],
+     [
+      -105.03162,
+      38.964203
+     ],
+     [
+      -105.031492,
+      38.964047
+     ],
+     [
+      -105.031364,
+      38.963887
+     ],
+     [
+      -105.031236,
+      38.963729
+     ],
+     [
+      -105.031108,
+      38.963573
+     ],
+     [
+      -105.030981,
+      38.963421
+     ],
+     [
+      -105.030852,
+      38.963272
+     ],
+     [
+      -105.030721,
+      38.963126
+     ],
+     [
+      -105.030587,
+      38.96298
+     ],
+     [
+      -105.030453,
+      38.96283
+     ],
+     [
+      -105.030321,
+      38.962677
+     ],
+     [
+      -105.030194,
+      38.96252
+     ],
+     [
+      -105.030151,
+      38.962463
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:bison:railway-grade-1954",
+    "name": "The railway's grade through Bison, as the 1954 map draws it (now under the highway)",
+    "valid_from": 1887,
+    "valid_to": 1949,
+    "grade": "inferred",
+    "error_ft": 100,
+    "basis": "EVIDENCE: the 1954 USGS Woodland Park sheet draws a single line of long dashes between the highway and the creek road, lettered 'OLD RAILROAD GRADE' just south of Crystola and unbroken from there through Bison, past bench mark 8168, to the edge of Woodland Park. Shown here from mile 17.2 to mile 18.0 as the atlas's route now follows it (moved onto it on 28 Dec 2026). Traced by eye from the first-printing scan laid on the lidar grid; at both ends of the moved stretch the trace and the older route, where they are one line, agree within 1 to 9 m. INFERRED, 100 ft (judgement): nothing of the grade survives to measure. On the 1 m lidar its course here is under the west side of the four-lane highway and, north of the stop, under the levelled ground of a large store; the present surface is the highway's making. The 1894 and 1901 USGS sheets agree with it: they draw the railway straight beside the main road, with a branch road leaving west along the creek. The line lies about 290 ft east of where the atlas's route ran before.",
+    "sources": [
+     "source:usgs-woodland-park-1954",
+     "source:usgs-pikes-peak-1894",
+     "source:usgs-pikes-peak-1901",
+     "source:lidar-3dep"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "place": "place:bison",
+    "kind": "earthwork",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.039745,
+      38.970075
+     ],
+     [
+      -105.039593,
+      38.969884
+     ],
+     [
+      -105.039285,
+      38.969702
+     ],
+     [
+      -105.038966,
+      38.96955
+     ],
+     [
+      -105.038674,
+      38.969396
+     ],
+     [
+      -105.038392,
+      38.969248
+     ],
+     [
+      -105.038117,
+      38.969082
+     ],
+     [
+      -105.037829,
+      38.968932
+     ],
+     [
+      -105.037555,
+      38.968766
+     ],
+     [
+      -105.037245,
+      38.968639
+     ],
+     [
+      -105.036963,
+      38.968483
+     ],
+     [
+      -105.036681,
+      38.968326
+     ],
+     [
+      -105.036412,
+      38.968155
+     ],
+     [
+      -105.03613,
+      38.967998
+     ],
+     [
+      -105.035848,
+      38.967842
+     ],
+     [
+      -105.035569,
+      38.967679
+     ],
+     [
+      -105.035303,
+      38.967506
+     ],
+     [
+      -105.035038,
+      38.967332
+     ],
+     [
+      -105.034772,
+      38.967156
+     ],
+     [
+      -105.034539,
+      38.966953
+     ],
+     [
+      -105.034327,
+      38.96674
+     ],
+     [
+      -105.034151,
+      38.966504
+     ],
+     [
+      -105.033971,
+      38.966273
+     ],
+     [
+      -105.03385,
+      38.966119
+     ],
+     [
+      -105.033668,
+      38.965889
+     ],
+     [
+      -105.03349,
+      38.965657
+     ],
+     [
+      -105.03331,
+      38.965426
+     ],
+     [
+      -105.03313,
+      38.965195
+     ],
+     [
+      -105.03295,
+      38.964964
+     ],
+     [
+      -105.032769,
+      38.964734
+     ],
+     [
+      -105.032589,
+      38.964503
+     ],
+     [
+      -105.032409,
+      38.964272
+     ],
+     [
+      -105.032229,
+      38.964041
+     ],
+     [
+      -105.032191,
+      38.963993
+     ]
+    ]
+   },
+   "properties": {
+    "id": "structure:bison:creek-road",
+    "name": "Road along the creek, which the atlas's route followed until 28 Dec 2026 (a road, not the railway)",
+    "valid_from": 1894,
+    "valid_to": 2026,
+    "grade": "measured",
+    "error_ft": 15,
+    "basis": "MEASURED: on the 1 m lidar a graded way with side ditches runs along the east bank of the creek from about mile 17.3 to mile 17.9 (miles as the timetable counts them from Colorado Springs), where the present road turns west across a stream. The atlas's route followed it until 28 Dec 2026. Heights taken every 0.01 mile along it (miles as that older route counted them): it climbs at 4.5 to 4.9 per cent from mile 17.40 to 17.45, at 3 to 4.4 per cent from 17.51 to 17.56, then lies level within about 1 ft for about 530 ft, from mile 17.565 to 17.665, round the printed mileage of Bison, and climbs again at 2.2 to 3.6 per cent to 17.87. The 1954 sheet draws a road (two solid lines) on it. INFERRED: this is the old wagon and motor road, not the railway. The pitches of 4.5 per cent and more are steeper than the 4 per cent usually given as the Colorado Midland's limit in Ute Pass (a secondary figure), the grade is uneven as roads are, the 1894 and 1901 sheets draw a road here and the railway further east, and the 1954 sheet draws this as a road and letters a separate line to the east 'OLD RAILROAD GRADE' (record railway-grade-1954). The route file had graded this mile 'measured' because it is smooth on the lidar; a road is smooth too. The level 530 ft is a fact of the present road and says nothing of the railway.",
+    "sources": [
+     "source:lidar-3dep",
+     "source:usgs-woodland-park-1954",
+     "source:usgs-pikes-peak-1894",
+     "source:usgs-pikes-peak-1901"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "place": "place:bison",
+    "kind": "earthwork",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.033247,
+     38.966244
+    ]
+   },
+   "properties": {
+    "id": "structure:bison:road-fork-1894",
+    "name": "Fork of the wagon roads (1894 and 1901 maps): perhaps the 'junction' of the Junction House (conjecture)",
+    "valid_from": 1894,
+    "valid_to": 1901,
+    "grade": "measured",
+    "error_ft": 700,
+    "basis": "MEASURED: the USGS Pikes Peak sheets of 1894 and 1901 (1:125,000) draw the main road up the valley beside the railway and a second road leaving it to the west-north-west along the creek. The fork is drawn about 500 ft from the printed mileage of Bison. Sheets at this scale are out by 500 to 700 ft elsewhere in the atlas, so the fork and the mileage point agree as nearly as the maps can say. No building or name is drawn at it. CONJECTURE: that this fork is the junction which the 'Junction House' of the 1887 working timetable (reported by a secondary list, at the same 17.6 miles) was named for. A web search summary names a roadhouse called the Junction House opened in Ute Pass in 1873 by a George Sharrock; the page it came from refused automated requests and was not read, so that is unverified and its place is unknown.",
+    "sources": [
+     "source:usgs-pikes-peak-1894",
+     "source:usgs-pikes-peak-1901",
+     "source:branchline-sl166-colorado-stations"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "place": "place:bison",
+    "kind": "other",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.034598,
+     38.966965
+    ]
+   },
+   "properties": {
+    "id": "structure:bison:buildings-1954",
+    "name": "Four buildings at a cross road between the creek road and the highway (1954 map)",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "grade": "measured",
+    "error_ft": 80,
+    "basis": "The 1954 Woodland Park sheet marks four building symbols (one solid, three open) round a short cross road that joins the creek road to the highway, about 240 ft from the printed mileage of Bison, and crossing the old railroad grade. Their date and use are not known. They are entered because they are the buildings nearest the stop on any map held; that any of them was a railway building, or stood on the site of the Junction House, is a conjecture with nothing to support it. The ground there today is built over.",
+    "sources": [
+     "source:usgs-woodland-park-1954"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "place": "place:bison",
+    "kind": "building",
+    "placeholder": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.039033,
+     38.97228
+    ]
+   },
+   "properties": {
+    "id": "structure:bison:bench-mark-8168",
+    "name": "Bench mark 8168 on the old railroad grade (1954 map)",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "grade": "measured",
+    "error_ft": 80,
+    "basis": "The 1954 sheet prints 'BM 8168' with a cross on the old railroad grade, about 0.43 mile north-west of the printed mileage of Bison. The lidar ground at the cross today is 8156 ft; the ground has been levelled for building since, so the two need not agree.",
+    "sources": [
+     "source:usgs-woodland-park-1954",
+     "source:lidar-3dep"
+    ],
+    "status": "reviewed",
+    "contributor": "project",
+    "updated": "2026-12-28",
+    "place": "place:bison",
+    "kind": "other",
+    "placeholder": false
+   }
+  }
+ ]
+}

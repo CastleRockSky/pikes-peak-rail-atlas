@@ -1,0 +1,56 @@
+{
+ "id": "place:bison",
+ "name": "Bison",
+ "grade": "inferred",
+ "error_ft": 1300,
+ "basis": "The point is where the printed mileage falls: 17.6 miles from Colorado Springs in the Midland Terminal's public timetable of 7 September 1920 (2.7 miles beyond Green Mountain Falls, 2.4 short of Woodland), measured along the atlas's checked route from Divide, stretched by 1.1 per cent to fit Divide and Colorado Springs. Along the track it is good to about a quarter of a mile (0.1 mile of timetable rounding and 0.1 to 0.2 mile of route uncertainty: judgement, as for the other timetable pins). Across the track it is good to about 100 ft: the route here was moved on 28 Dec 2026 onto the line the 1954 USGS map letters 'OLD RAILROAD GRADE', now under the west side of the highway (inferred from the map; nothing survives on the ground). Before that the route, and this point, lay on a creek-side road about 290 ft to the west. No map held prints the name Bison, and nothing on the ground says where anything stood. Elevation is today's ground at the point, which is the highway's, not the railway's.",
+ "sources": [
+  "source:official-guide-timetables",
+  "source:lidar-3dep",
+  "source:usgs-topo",
+  "source:usgs-woodland-park-1954",
+  "source:usgs-pikes-peak-1894",
+  "source:usgs-pikes-peak-1901",
+  "source:branchline-sl166-colorado-stations",
+  "source:dpl-op-12687-catalogue"
+ ],
+ "status": "reviewed",
+ "contributor": "project",
+ "updated": "2026-12-28",
+ "kind": "stop",
+ "on_lines": [
+  {
+   "line": "line:colorado-midland",
+   "milepost": null
+  },
+  {
+   "line": "line:midland-terminal",
+   "milepost": 17.6
+  }
+ ],
+ "summary": "Bison was a minor stopping place on the Colorado Midland's line up Ute Pass, in the years when the Midland Terminal ran it, between Green Mountain Falls and Woodland Park, a little over half a mile above Crystola. The Midland Terminal's public timetable of 7 September 1920 prints it 17.6 miles from Colorado Springs, with no altitude and no telegraph sign; it is in no other timetable the project holds (Colorado Midland tables of 1888 to 1909, Midland Terminal tables of 1929 to 1948). Otto Perry photographed a Midland Terminal passenger train 'at Bison' in 1918, by the Denver Public Library's caption; no building is in the picture. A compiled station list (secondary) reports Bison in the Official Guide of 1923, and a 'Junction House' at the same mileage in a working timetable of 1887, the year the line opened; it marks the match as a question. The USGS maps of 1894 and 1901 draw a fork of the wagon roads at about this place, which would suit that name. No siding, tank, section house, bridge or trestle is shown here on any map held, and none can be seen on the lidar: the railway's grade, which the USGS map of 1954 still drew and named, is now under a four-lane highway and a large store. No stop called Buffalo is printed on either Midland in anything found; the atlas's owner confirms that Bison is the stop he meant by that name (his statement, 28 December 2026). Why it was called Bison is not known.",
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -105.034062,
+   38.967459
+  ]
+ },
+ "open_questions": [
+  "Settled 28 Dec 2026, on the owner's word: the 'Buffalo stop' he asked about is Bison ('yes, Bison is the one'). Still not known: whether any map, timetable or book ever printed Buffalo for it. None held or found does (the only Buffalo found is Buffalo Creek on the Colorado and Southern's South Park line).",
+  "The route here now rests on one map. From Crystola to the edge of Woodland Park (miles 16.5 to 18.7) it follows the 1954 USGS sheet's 'old railroad grade', inferred to 100 ft, because the highway and a store have buried the grade. A railway valuation map or right-of-way plan of the Ute Pass line, or an air photograph from before the highway was widened, would test it and could make it measured. None is held; none was found at sources that take plain requests (the USGS air-photograph catalogue needs a sign-in and was not used).",
+  "What Bison was: a flag stop, a spur, a siding. The 1920 table gives it no sign. A Midland Terminal employee timetable or a valuation map (about 1917 to 1920) would say. None is held for the Ute Pass line.",
+  "Whether Bison is the Junction House of 1887, and what the Junction House was. The match rests on one secondary list, which itself puts a question mark on it. A web search summary names a roadhouse of that name opened in Ute Pass in 1873 by a George Sharrock; the page behind it (mypresentpast.com) refused automated requests and was not read. The Ute Pass Historical Society would be the place to ask.",
+  "Why it was called Bison, and when the name came into use. First seen 1918 (photograph caption), last seen 1923 (secondary). Nothing found.",
+  "No bridge, trestle or tank is recorded here, but the search was of maps and present ground only. The 1954 sheet draws a stream crossing the old railroad grade about half a mile north of the stop, a little beyond bench mark 8168, with no bridge symbol; whatever carried the track over it (a culvert or a short bridge) cannot be seen now: the ground there has been levelled.",
+  "Otto Perry's photograph (Denver Public Library OP-12687) is catalogued but no copy is held, and it has not been placed. It is the only picture known that names Bison.",
+  "Searches that found nothing (28 Dec 2026): web searches for a Buffalo or Bison station on the Midland (several wordings); the Library of Congress newspaper search for 'Junction House' with 'Ute Pass' or 'Sharrock', and for Bison with 'Midland Terminal' and 'Woodland Park' (no results in Colorado titles); Wikipedia's Crystola article (a post office of 1911 to 1913 only); a railway-station photograph page (donsdepot) with no Bison. Not searched: the Denver and Pikes Peak library collections and Colorado Historic Newspapers, which refuse automated requests (the library collections were searched by hand for Bison on 29 Nov 2026 and gave only Perry's picture)."
+ ],
+ "local": {
+  "tier": 2
+ },
+ "elevation_ft": 8119,
+ "valid_from": 1918,
+ "valid_to": 1920,
+ "notes": "Started on 28 Dec 2026 from the timetable pin, on the owner's question about 'the Buffalo stop on the Midland'. The 1 m lidar box is 3,000 m square. The owner confirmed on 28 Dec 2026 that Bison is the stop he meant by 'Buffalo', and asked for the route to be settled; the route was moved that day (once_route_cm_bison.py) and the point moved with it, about 290 ft east. All six USGS scans of the 1954 sheet were read; the cut shown is still from scan 401789."
+}

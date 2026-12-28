@@ -6,7 +6,7 @@
   "valid_to": 1921,
   "grade": "measured",
   "error_ft": 40,
-  "basis": "East of Divide the line is one continuous route of 26.77 miles to Colorado Springs, from a tracing supplied by the atlas's owner and tested against the 1 m lidar mile by mile: 83 per cent of it lies on smooth ground under 4.5 per cent, and each mile carries its own grade and error (see atlas/tools/once_route_cm_east.py). The Midland Terminal's timetables give 26.9 miles for the same run. Through the tunnel district above Manitou, 17 to 20 miles from Divide, the test reads poorly because of the tunnels themselves; seven tunnel points marked on a supplied map all lie within about 120 ft of the route there. West of Divide the line is one continuous route of 13.47 miles through Florissant to the edge of the region, from the line 'Divide to Leadville' in a Google Earth file supplied by the owner, tested against the 1 m lidar mile by mile: 92 per cent on smooth ground under 4.5 per cent (see atlas/tools/once_route_cm_west.py). About a mile and a half near its west end has no lidar held and is untested. Beyond the atlas's first region the line runs on west through Leadville and Glenwood Springs to New Castle, with the Aspen, Spring Gulch and Leadville branches, the Aspen Short Line and the Busk-Ivanhoe tunnel: 239.0 miles of traced lines from a Google Earth file supplied by the owner, whose maker is not recorded (share on a smooth lidar grade: not yet tested). Marked inferred, about 150 ft, and untested. Added up from Colorado Springs the main line comes to about 232 miles, against 233.91 in Poor's Manual of 1892 and 233.5 in the timetable of October 1888.",
+  "basis": "East of Divide the line is one continuous route of 26.71 miles to Colorado Springs, from a tracing supplied by the atlas's owner and tested against the 1 m lidar mile by mile: 83 per cent of it lies on smooth ground under 4.5 per cent, and each mile carries its own grade and error (see atlas/tools/once_route_cm_east.py). The Midland Terminal's timetables give 26.9 miles for the same run. Through the tunnel district above Manitou, 17 to 20 miles from Divide, the test reads poorly because of the tunnels themselves; seven tunnel points marked on a supplied map all lie within about 120 ft of the route there. West of Divide the line is one continuous route of 13.47 miles through Florissant to the edge of the region, from the line 'Divide to Leadville' in a Google Earth file supplied by the owner, tested against the 1 m lidar mile by mile: 92 per cent on smooth ground under 4.5 per cent (see atlas/tools/once_route_cm_west.py). About a mile and a half near its west end has no lidar held and is untested. Beyond the atlas's first region the line runs on west through Leadville and Glenwood Springs to New Castle, with the Aspen, Spring Gulch and Leadville branches, the Aspen Short Line and the Busk-Ivanhoe tunnel: 239.0 miles of traced lines from a Google Earth file supplied by the owner, whose maker is not recorded (share on a smooth lidar grade: not yet tested). Marked inferred, about 150 ft, and untested. Added up from Colorado Springs the main line comes to about 232 miles, against 233.91 in Poor's Manual of 1892 and 233.5 in the timetable of October 1888.",
   "sources": [
    "source:osm-railways",
    "source:wikipedia-colorado-midland",
@@ -15,7 +15,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "notes": "From Poor's manuals: chartered 23 November 1883; construction begun April 1886 and 100 miles completed by 1 July 1887, which covers the line up Ute Pass; road opened throughout 15 October 1888; receivers appointed 1 February 1894; sold under foreclosure 8 September 1897 and succeeded by the Colorado Midland Railway, chartered 11 October 1897. The end is still from secondary sources, which disagree: operations stopped in August 1918, the line was abandoned in 1921 and the company dissolved in 1922. East of Divide the track passed to the Midland Terminal: its timetable of 7 September 1920 already runs from Colorado Springs. Those segments are dated to 1949.",
   "railway": "Colorado Midland Railway",
   "gauge": "standard",
@@ -7554,214 +7554,6 @@
      "type": "LineString",
      "coordinates": [
       [
-       -105.034031,
-       38.96635
-      ],
-      [
-       -105.03385,
-       38.966119
-      ],
-      [
-       -105.033668,
-       38.965889
-      ],
-      [
-       -105.03349,
-       38.965657
-      ],
-      [
-       -105.03331,
-       38.965426
-      ],
-      [
-       -105.03313,
-       38.965195
-      ],
-      [
-       -105.03295,
-       38.964964
-      ],
-      [
-       -105.032769,
-       38.964734
-      ],
-      [
-       -105.032589,
-       38.964503
-      ],
-      [
-       -105.032409,
-       38.964272
-      ],
-      [
-       -105.032229,
-       38.964041
-      ],
-      [
-       -105.032049,
-       38.96381
-      ],
-      [
-       -105.031869,
-       38.963579
-      ],
-      [
-       -105.031688,
-       38.963348
-      ],
-      [
-       -105.031508,
-       38.963118
-      ],
-      [
-       -105.031328,
-       38.962887
-      ],
-      [
-       -105.031148,
-       38.962656
-      ],
-      [
-       -105.03098,
-       38.96242
-      ],
-      [
-       -105.030818,
-       38.96218
-      ],
-      [
-       -105.030657,
-       38.961941
-      ],
-      [
-       -105.030496,
-       38.961702
-      ],
-      [
-       -105.030335,
-       38.961463
-      ],
-      [
-       -105.030172,
-       38.961224
-      ],
-      [
-       -105.030002,
-       38.960988
-      ],
-      [
-       -105.029833,
-       38.960753
-      ],
-      [
-       -105.029663,
-       38.960517
-      ],
-      [
-       -105.029494,
-       38.960281
-      ],
-      [
-       -105.029367,
-       38.960032
-      ],
-      [
-       -105.029268,
-       38.959772
-      ],
-      [
-       -105.02917,
-       38.959513
-      ],
-      [
-       -105.029072,
-       38.959254
-      ],
-      [
-       -105.028974,
-       38.958995
-      ],
-      [
-       -105.028878,
-       38.958735
-      ],
-      [
-       -105.028782,
-       38.958475
-      ],
-      [
-       -105.028686,
-       38.958215
-      ],
-      [
-       -105.02859,
-       38.957956
-      ],
-      [
-       -105.028494,
-       38.957696
-      ],
-      [
-       -105.028398,
-       38.957436
-      ],
-      [
-       -105.028302,
-       38.957176
-      ],
-      [
-       -105.028206,
-       38.956917
-      ],
-      [
-       -105.02811,
-       38.956657
-      ],
-      [
-       -105.028014,
-       38.956397
-      ],
-      [
-       -105.027911,
-       38.956139
-      ],
-      [
-       -105.027804,
-       38.955882
-      ],
-      [
-       -105.027697,
-       38.955625
-      ],
-      [
-       -105.027589,
-       38.955368
-      ],
-      [
-       -105.027468,
-       38.955115
-      ],
-      [
-       -105.027334,
-       38.954866
-      ],
-      [
-       -105.027201,
-       38.954616
-      ],
-      [
-       -105.027067,
-       38.954367
-      ],
-      [
-       -105.026933,
-       38.954117
-      ],
-      [
-       -105.0268,
-       38.953868
-      ],
-      [
        -105.026671,
        38.953617
       ],
@@ -7779,7 +7571,13 @@
     "valid_to": 1949,
     "grade": "measured",
     "error_ft": 20,
-    "basis": "Mile 9 to 10 from the Divide end of the supplied tracing. On the 1 m lidar 100% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 0.8 ft). Taken as the railway grade.",
+    "basis": "About 10.17 to 10.2 miles from Divide as first measured (the end of the mile-9 segment, split on 28 Dec 2026; unchanged). Mile 9 to 10 from the Divide end of the supplied tracing. On the 1 m lidar 100% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 0.8 ft). Taken as the railway grade.",
+    "bison_fix": "after-S",
+    "original_basis": "Mile 9 to 10 from the Divide end of the supplied tracing. On the 1 m lidar 100% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 0.8 ft). Taken as the railway grade.",
+    "original_grade": [
+     "measured",
+     20
+    ],
     "from_route": "routes/colorado-midland-divide-to-colorado-springs.json"
    },
    {
@@ -7787,232 +7585,705 @@
      "type": "LineString",
      "coordinates": [
       [
-       -105.043218,
-       38.978242
+       -105.044216,
+       38.980671
       ],
       [
-       -105.043261,
-       38.977971
+       -105.044023,
+       38.980504
       ],
       [
-       -105.043262,
-       38.9777
+       -105.043837,
+       38.980396
       ],
       [
-       -105.04329,
-       38.97743
+       -105.043653,
+       38.980288
+      ],
+      [
+       -105.04347,
+       38.980178
       ],
       [
        -105.043292,
-       38.977149
+       38.980065
       ],
       [
-       -105.043283,
-       38.976878
+       -105.043118,
+       38.979948
       ],
       [
-       -105.043272,
-       38.976608
+       -105.042952,
+       38.979827
       ],
       [
-       -105.04323,
-       38.9763
+       -105.042793,
+       38.979702
       ],
       [
-       -105.043123,
-       38.976035
+       -105.04264,
+       38.979573
       ],
       [
-       -105.042956,
-       38.975795
+       -105.042496,
+       38.979441
       ],
       [
-       -105.042759,
-       38.975547
+       -105.042359,
+       38.979305
       ],
       [
-       -105.042591,
-       38.975311
+       -105.042233,
+       38.979163
       ],
       [
-       -105.042403,
-       38.975083
+       -105.04212,
+       38.979013
       ],
       [
-       -105.042254,
-       38.974838
+       -105.042017,
+       38.978856
       ],
       [
-       -105.042046,
-       38.974607
+       -105.041926,
+       38.97869
       ],
       [
-       -105.041807,
-       38.974407
+       -105.041842,
+       38.978518
       ],
       [
-       -105.04155,
-       38.974218
+       -105.041762,
+       38.978342
       ],
       [
-       -105.041274,
-       38.97404
+       -105.041685,
+       38.978162
       ],
       [
-       -105.041003,
-       38.973826
+       -105.041608,
+       38.977982
       ],
       [
-       -105.040761,
-       38.973613
+       -105.041531,
+       38.977801
       ],
       [
-       -105.040625,
-       38.973364
+       -105.041451,
+       38.977624
       ],
       [
-       -105.040532,
-       38.973097
+       -105.041368,
+       38.977452
       ],
       [
-       -105.040402,
+       -105.041281,
+       38.977284
+      ],
+      [
+       -105.041188,
+       38.97712
+      ],
+      [
+       -105.04109,
+       38.976959
+      ],
+      [
+       -105.040982,
+       38.976801
+      ],
+      [
+       -105.040864,
+       38.976647
+      ],
+      [
+       -105.040737,
+       38.976498
+      ],
+      [
+       -105.040599,
+       38.976356
+      ],
+      [
+       -105.040456,
+       38.976219
+      ],
+      [
+       -105.040308,
+       38.976084
+      ],
+      [
+       -105.040154,
+       38.97595
+      ],
+      [
+       -105.040004,
+       38.975811
+      ],
+      [
+       -105.03987,
+       38.975665
+      ],
+      [
+       -105.039754,
+       38.975512
+      ],
+      [
+       -105.039666,
+       38.975351
+      ],
+      [
+       -105.039602,
+       38.975181
+      ],
+      [
+       -105.039548,
+       38.975007
+      ],
+      [
+       -105.039505,
+       38.974828
+      ],
+      [
+       -105.039468,
+       38.974648
+      ],
+      [
+       -105.039432,
+       38.974468
+      ],
+      [
+       -105.039397,
+       38.974288
+      ],
+      [
+       -105.039361,
+       38.974107
+      ],
+      [
+       -105.039321,
+       38.973927
+      ],
+      [
+       -105.03928,
+       38.973747
+      ],
+      [
+       -105.039238,
+       38.973567
+      ],
+      [
+       -105.039197,
+       38.973387
+      ],
+      [
+       -105.039158,
+       38.973206
+      ],
+      [
+       -105.039121,
+       38.973026
+      ],
+      [
+       -105.039085,
        38.972846
       ],
       [
-       -105.040294,
-       38.972589
+       -105.039051,
+       38.972666
       ],
       [
-       -105.040184,
-       38.972296
+       -105.039018,
+       38.972485
       ],
       [
-       -105.040165,
-       38.972024
+       -105.038979,
+       38.972305
       ],
       [
-       -105.040101,
-       38.971758
+       -105.038935,
+       38.972125
       ],
       [
-       -105.040038,
-       38.971496
+       -105.038878,
+       38.971946
       ],
       [
-       -105.040021,
-       38.971238
+       -105.038803,
+       38.971772
       ],
       [
-       -105.040044,
-       38.97094
+       -105.038711,
+       38.971602
       ],
       [
-       -105.040046,
-       38.970649
+       -105.0386,
+       38.971443
       ],
       [
-       -105.039948,
-       38.970367
+       -105.038472,
+       38.971294
       ],
       [
-       -105.039776,
+       -105.038334,
+       38.971153
+      ],
+      [
+       -105.038184,
+       38.971019
+      ],
+      [
+       -105.038027,
+       38.970888
+      ],
+      [
+       -105.037864,
+       38.970757
+      ],
+      [
+       -105.037697,
+       38.970626
+      ],
+      [
+       -105.037529,
+       38.970495
+      ],
+      [
+       -105.037361,
+       38.970366
+      ],
+      [
+       -105.037194,
+       38.970238
+      ],
+      [
+       -105.037025,
        38.970114
       ],
       [
-       -105.039593,
-       38.969884
+       -105.036854,
+       38.969991
       ],
       [
-       -105.039285,
-       38.969702
+       -105.036678,
+       38.969871
       ],
       [
-       -105.038966,
-       38.96955
+       -105.036501,
+       38.969752
       ],
       [
-       -105.038674,
-       38.969396
+       -105.036323,
+       38.969634
       ],
       [
-       -105.038392,
-       38.969248
+       -105.036147,
+       38.969518
       ],
       [
-       -105.038117,
-       38.969082
+       -105.035976,
+       38.969401
       ],
       [
-       -105.037829,
-       38.968932
+       -105.035808,
+       38.969284
       ],
       [
-       -105.037555,
-       38.968766
+       -105.03564,
+       38.969165
       ],
       [
-       -105.037245,
-       38.968639
+       -105.035473,
+       38.969042
       ],
       [
-       -105.036963,
-       38.968483
+       -105.035308,
+       38.968913
       ],
       [
-       -105.036681,
-       38.968326
+       -105.035147,
+       38.96878
       ],
       [
-       -105.036412,
-       38.968155
+       -105.034996,
+       38.968637
       ],
       [
-       -105.03613,
-       38.967998
+       -105.034853,
+       38.968487
       ],
       [
-       -105.035848,
-       38.967842
+       -105.034722,
+       38.968331
       ],
       [
-       -105.035569,
-       38.967679
+       -105.0346,
+       38.968173
       ],
       [
-       -105.035303,
-       38.967506
+       -105.034473,
+       38.968024
       ],
       [
-       -105.035038,
-       38.967332
+       -105.034352,
+       38.967876
       ],
       [
-       -105.034772,
-       38.967156
+       -105.034238,
+       38.967727
       ],
       [
-       -105.034539,
-       38.966953
+       -105.03413,
+       38.967576
       ],
       [
-       -105.034327,
-       38.96674
+       -105.034036,
+       38.967415
       ],
       [
-       -105.034151,
-       38.966504
+       -105.033944,
+       38.967251
       ],
       [
-       -105.033971,
-       38.966273
+       -105.033849,
+       38.967089
+      ],
+      [
+       -105.033752,
+       38.966929
+      ],
+      [
+       -105.033651,
+       38.966771
+      ],
+      [
+       -105.033544,
+       38.966614
+      ],
+      [
+       -105.033429,
+       38.966459
+      ],
+      [
+       -105.033308,
+       38.966305
+      ],
+      [
+       -105.033181,
+       38.966152
+      ],
+      [
+       -105.033055,
+       38.966002
+      ],
+      [
+       -105.032932,
+       38.965852
+      ],
+      [
+       -105.032813,
+       38.965704
+      ],
+      [
+       -105.032696,
+       38.965555
+      ],
+      [
+       -105.03258,
+       38.965406
+      ],
+      [
+       -105.032464,
+       38.965256
+      ],
+      [
+       -105.032349,
+       38.965106
+      ],
+      [
+       -105.032233,
+       38.964956
+      ],
+      [
+       -105.032115,
+       38.964806
+      ],
+      [
+       -105.031995,
+       38.964657
+      ],
+      [
+       -105.031873,
+       38.964508
+      ],
+      [
+       -105.031747,
+       38.964357
+      ],
+      [
+       -105.03162,
+       38.964203
+      ],
+      [
+       -105.031492,
+       38.964047
+      ],
+      [
+       -105.031364,
+       38.963887
+      ],
+      [
+       -105.031236,
+       38.963729
+      ],
+      [
+       -105.031108,
+       38.963573
+      ],
+      [
+       -105.030981,
+       38.963421
+      ],
+      [
+       -105.030852,
+       38.963272
+      ],
+      [
+       -105.030721,
+       38.963126
+      ],
+      [
+       -105.030587,
+       38.96298
+      ],
+      [
+       -105.030453,
+       38.96283
+      ],
+      [
+       -105.030321,
+       38.962677
+      ],
+      [
+       -105.030194,
+       38.96252
+      ],
+      [
+       -105.030072,
+       38.962359
+      ],
+      [
+       -105.029957,
+       38.962197
+      ],
+      [
+       -105.029853,
+       38.962034
+      ],
+      [
+       -105.029758,
+       38.961871
+      ],
+      [
+       -105.029673,
+       38.961706
+      ],
+      [
+       -105.029598,
+       38.961541
+      ],
+      [
+       -105.029527,
+       38.961374
+      ],
+      [
+       -105.02946,
+       38.961206
+      ],
+      [
+       -105.029395,
+       38.961038
+      ],
+      [
+       -105.029331,
+       38.96087
+      ],
+      [
+       -105.029266,
+       38.960701
+      ],
+      [
+       -105.029203,
+       38.960532
+      ],
+      [
+       -105.029143,
+       38.96036
+      ],
+      [
+       -105.029087,
+       38.960185
+      ],
+      [
+       -105.029034,
+       38.960007
+      ],
+      [
+       -105.02898,
+       38.959827
+      ],
+      [
+       -105.028922,
+       38.959647
+      ],
+      [
+       -105.02886,
+       38.959467
+      ],
+      [
+       -105.028797,
+       38.959287
+      ],
+      [
+       -105.028735,
+       38.959107
+      ],
+      [
+       -105.028676,
+       38.958927
+      ],
+      [
+       -105.028618,
+       38.958749
+      ],
+      [
+       -105.028558,
+       38.958575
+      ],
+      [
+       -105.028497,
+       38.958404
+      ],
+      [
+       -105.028434,
+       38.958236
+      ],
+      [
+       -105.028371,
+       38.958069
+      ],
+      [
+       -105.028308,
+       38.957902
+      ],
+      [
+       -105.028246,
+       38.957734
+      ],
+      [
+       -105.028184,
+       38.957566
+      ],
+      [
+       -105.02812,
+       38.957398
+      ],
+      [
+       -105.028055,
+       38.95723
+      ],
+      [
+       -105.02799,
+       38.957063
+      ],
+      [
+       -105.027926,
+       38.956894
+      ],
+      [
+       -105.027863,
+       38.956725
+      ],
+      [
+       -105.027801,
+       38.956555
+      ],
+      [
+       -105.02774,
+       38.956384
+      ],
+      [
+       -105.027677,
+       38.956212
+      ],
+      [
+       -105.02761,
+       38.956038
+      ],
+      [
+       -105.02754,
+       38.955861
+      ],
+      [
+       -105.027467,
+       38.955683
+      ],
+      [
+       -105.027395,
+       38.955502
+      ],
+      [
+       -105.027324,
+       38.955322
+      ],
+      [
+       -105.027254,
+       38.955142
+      ],
+      [
+       -105.027185,
+       38.954962
+      ],
+      [
+       -105.027116,
+       38.954781
+      ],
+      [
+       -105.027047,
+       38.954601
+      ],
+      [
+       -105.026978,
+       38.954424
+      ],
+      [
+       -105.026909,
+       38.954249
+      ],
+      [
+       -105.026841,
+       38.954077
+      ],
+      [
+       -105.026773,
+       38.953907
+      ],
+      [
+       -105.026704,
+       38.953736
+      ],
+      [
+       -105.026671,
+       38.953617
       ]
      ]
     },
     "valid_from": 1887,
     "valid_to": 1949,
-    "grade": "measured",
-    "error_ft": 20,
-    "basis": "Mile 8 to 9 from the Divide end of the supplied tracing, slid onto the bench. On the 1 m lidar 90% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 0.4 ft). Taken as the railway grade.",
+    "grade": "inferred",
+    "error_ft": 100,
+    "basis": "About 7.97 to 10.17 miles from Divide as the route was first measured: from the south edge of Woodland Park past Bison to Crystola (about 18.7 to 16.5 miles from Colorado Springs by the timetables). Moved on 28 Dec 2026 by once_route_cm_bison.py. The line is the single line of long dashes on the USGS Woodland Park 1:24,000 sheet of 1954 (first printing, scan 401790), which the sheet letters 'OLD RAILROAD GRADE' just south of Crystola and draws unbroken through this stretch; traced by eye from the scan laid on the lidar grid. At both ends, where the old route and the dashed line are the same line, they agree within 1 to 9 m. INFERRED, 100 ft (a judgement: the map's own accuracy, the tracing and the scan's fit): no railway earthwork survives here to measure. The course is now under the west side of the four-lane highway and, for about a quarter of a mile north of Bison, under the levelled ground of a large store. The present surface along it reads 74% smooth under 4.5 per cent (128 of 173 points), from 7952 to 8268 ft; that is the highway's and the store's making and says nothing of the railway's profile. The line it replaced followed a road along the creek (from Crystola to about mile 17.9) and the creek bottom beyond, up to about 700 ft west of this one, with pitches of 4.5 to 4.9 per cent; it had been graded 'measured, 20 ft' because it was smooth.",
+    "bison_fix": "N-to-S",
     "from_route": "routes/colorado-midland-divide-to-colorado-springs.json"
    },
    {
@@ -8198,46 +8469,6 @@
       [
        -105.044216,
        38.980671
-      ],
-      [
-       -105.044023,
-       38.980446
-      ],
-      [
-       -105.043834,
-       38.98022
-      ],
-      [
-       -105.043681,
-       38.979977
-      ],
-      [
-       -105.043528,
-       38.979735
-      ],
-      [
-       -105.043402,
-       38.979484
-      ],
-      [
-       -105.043309,
-       38.979224
-      ],
-      [
-       -105.043234,
-       38.978961
-      ],
-      [
-       -105.043205,
-       38.978691
-      ],
-      [
-       -105.043182,
-       38.978421
-      ],
-      [
-       -105.043265,
-       38.978151
       ]
      ]
     },
@@ -8245,7 +8476,13 @@
     "valid_to": 1949,
     "grade": "measured",
     "error_ft": 20,
-    "basis": "Mile 7 to 8 from the Divide end of the supplied tracing. On the 1 m lidar 92% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 1.2 ft). Taken as the railway grade.",
+    "basis": "Mile 7 to about 7.97 from Divide (split from the mile-7 segment on 28 Dec 2026; unchanged). Mile 7 to 8 from the Divide end of the supplied tracing. On the 1 m lidar 92% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 1.2 ft). Taken as the railway grade.",
+    "bison_fix": "before-N",
+    "original_basis": "Mile 7 to 8 from the Divide end of the supplied tracing. On the 1 m lidar 92% of this mile lies on smooth ground under 4.5 per cent (roughness about the grade typically 1.2 ft). Taken as the railway grade.",
+    "original_grade": [
+     "measured",
+     20
+    ],
     "from_route": "routes/colorado-midland-divide-to-colorado-springs.json"
    },
    {
@@ -28179,7 +28416,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "notes": "From Poor's 1902: chartered 13 April 1897 as the Cripple Creek District Railway, present name adopted 17 November 1897; the electric line from Cripple Creek to Victor opened 1 January 1898, the line via Anaconda 9 September 1900, 'the other lines in 1901'; main line Colorado Springs to Cripple Creek 45.82 miles; standard gauge. From Moody's 1917: leased to the Florence and Cripple Creek from the Colorado and Southern on 1 November 1911. Still from secondary sources: the opening day of 8 April 1901, and the end, about 1920, with the rails lifted by 1922 and the grade sold for a toll road, later Gold Camp Road.",
   "railway": "Colorado Springs and Cripple Creek District Railway",
   "gauge": "standard",
@@ -44783,7 +45020,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "notes": "Incorporated 9 August 1892 under Colorado laws; 29.4 miles from Divide to Cripple Creek with a branch to Victor; controlled by the Cripple Creek Central from 1904 (Moody's 1917). The timetable of 14 July 1895 runs Divide, Gillett, Grassy, Independence, Victor, with a stage from Grassy to Cripple Creek; by the table of 26 September 1909 Cripple Creek is a station at 30 miles. From 1920 the tables run from Colorado Springs; from January 1945 they are marked freight service only; the last read is March 1948. Still from secondary sources: rails to Midland in December 1893 and Gillett on 4 July 1894, into Cripple Creek in December 1895, last run February 1949. The drawn line is dated from 1894.",
   "railway": "Midland Terminal Railway",
   "gauge": "standard",
@@ -54099,7 +54336,7 @@
   ],
   "status": "reviewed",
   "contributor": "project",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "notes": "Narrow gauge (3 ft). Poor's 1895 gives incorporation on 11 May 1893; Poor's 1899 says chartered 10 May 1893 and road opened 1 September 1894; Florence to Cripple Creek 40.3 miles. Moody's 1917: dissolved 1 May 1915, its assets conveyed to the Golden Circle Railroad, renamed the Cripple Creek and Colorado Springs. Secondary sources give other days (first train into Cripple Creek 1 July 1894; dissolved 27 April 1915) and the flood of 21 July 1912 that wrecked the canyon line; the drawn tunnels are dated to 1912 on that account.",
   "railway": "Florence and Cripple Creek Railroad",
   "gauge": "narrow",

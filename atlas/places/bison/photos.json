@@ -1,0 +1,30 @@
+[
+ {
+  "id": "photo:bison:dpl-op-12687",
+  "name": "Midland Terminal train No. 6, engine 56, 'at Bison' (Otto Perry, 1918)",
+  "valid_from": 1918,
+  "grade": "inferred",
+  "basis": "Catalogue record of the holding library, as read by an earlier session on 29 Nov 2026 (research/stations/st1d-station-photographs-2.md). That it shows Bison rests on the catalogue's caption alone.",
+  "sources": [
+   "source:dpl-op-12687-catalogue"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-28",
+  "notes": "As described by the earlier session: a five-car passenger train on the line, a dirt road in front of it, a forested hill at left and a peak at right; a small post or sign near the coaches; no building. No copy is held and it has not been placed on the ground. If the dirt road in front is the creek road, the train stands east of it, as the 1954 map's old railroad grade lies; that reading of the picture is a conjecture until it is fitted to the skyline.",
+  "place": "place:bison",
+  "holder": "Denver Public Library, Western History Collection",
+  "call_number": "OP-12687",
+  "url": "https://digital.denverlibrary.org/nodes/view/1089574",
+  "photographer": "Otto Perry",
+  "date": "1918",
+  "rights": "link-only",
+  "rights_note": "No copy is held, so nothing is shown. A Denver Public Library copy may be shown with a credit line by the permission the owner reported on 23 November 2026, but this one was made in 1918 by a photographer who died in 1970 and has not been looked at for this place; showing it is the owner's decision once a copy is fetched and looked at.",
+  "credit": "Denver Public Library, Western History Collection, OP-12687",
+  "shows": [],
+  "topics": [
+   "train"
+  ],
+  "kind": "photograph"
+ }
+]

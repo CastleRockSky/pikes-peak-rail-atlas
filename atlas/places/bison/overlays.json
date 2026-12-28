@@ -1,0 +1,163 @@
+[
+ {
+  "id": "overlay:bison:usgs-1901-125000",
+  "name": "USGS Pikes Peak, 1:125,000, 1901",
+  "valid_from": 1901,
+  "valid_to": 1901,
+  "grade": "measured",
+  "error_ft": 400,
+  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_402408_1901_125000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place. Checked at Bison: draws the railway straight beside the main road and a road forking west along the creek, as the 1954 sheet's old railroad grade and creek road lie. No station or name. Not tested against the ground here.",
+  "sources": [
+   "source:usgs-topo"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-28",
+  "place": "place:bison",
+  "kind": "usgs-topo",
+  "date": "1901",
+  "image": "img/places/bison/usgs-1901-125000.jpg",
+  "bounds": [
+   [
+    38.953963,
+    -105.052564
+   ],
+   [
+    38.980957,
+    -105.017902
+   ]
+  ],
+  "fit": {
+   "method": "reprojection",
+   "note": "as published; the year is the edition in the file name, not the survey"
+  }
+ },
+ {
+  "id": "overlay:bison:usgs-1894-125000",
+  "name": "USGS Pikes Peak, 1:125,000, 1894",
+  "valid_from": 1894,
+  "valid_to": 1894,
+  "grade": "measured",
+  "error_ft": 400,
+  "basis": "Reprojected from the USGS GeoTIFF (Pikes_Peak_467143_1894_125000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place. Checked at Bison: as the 1901 sheet. The road fork is drawn within about 700 ft of the mileage point. No station or name.",
+  "sources": [
+   "source:usgs-topo"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-28",
+  "place": "place:bison",
+  "kind": "usgs-topo",
+  "date": "1894",
+  "image": "img/places/bison/usgs-1894-125000.jpg",
+  "bounds": [
+   [
+    38.953963,
+    -105.052564
+   ],
+   [
+    38.980957,
+    -105.017902
+   ]
+  ],
+  "fit": {
+   "method": "reprojection",
+   "note": "as published; the year is the edition in the file name, not the survey"
+  }
+ },
+ {
+  "id": "overlay:bison:usgs-1954-24000",
+  "name": "USGS Woodland Park, 1:24,000, 1954",
+  "valid_from": 1954,
+  "valid_to": 1954,
+  "grade": "measured",
+  "error_ft": 40,
+  "basis": "Reprojected from the USGS GeoTIFF (Woodland_Park_401789_1954_24000.tif). One NAD27 shift for the whole district. Not checked against the ground at this place. Checked at Bison: the red highway falls on the west side of the present four-lane road within about 20 m (by eye, one place). No railway is drawn; neither Bison nor Crystola is lettered. A line of long dashes between the creek road and the highway is the railway's grade: the sheet letters it 'OLD RAILROAD GRADE' south of Crystola, and the atlas's route follows it (since 28 Dec 2026). This cut is from a later printing (scan 401789), where the highway's purple revision hides part of the dashed line.",
+  "sources": [
+   "source:usgs-topo"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-28",
+  "place": "place:bison",
+  "kind": "usgs-topo",
+  "date": "1954",
+  "image": "img/places/bison/usgs-1954-24000.jpg",
+  "bounds": [
+   [
+    38.953963,
+    -105.052564
+   ],
+   [
+    38.980957,
+    -105.017902
+   ]
+  ],
+  "fit": {
+   "method": "reprojection",
+   "note": "as published; the year is the edition in the file name, not the survey"
+  }
+ },
+ {
+  "id": "overlay:bison:hillshade",
+  "name": "Shaded ground (1 m lidar)",
+  "grade": "measured",
+  "error_ft": 5,
+  "basis": "Cut from the USGS 1 m lidar elevation tiles USGS_1M_13_x49y432_CO_ArapahoRooseveltPikeNF_D23.tif, USGS_1M_13_x49y432_CO_CONMGaps_D24.tif.",
+  "sources": [
+   "source:lidar-3dep"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-28",
+  "place": "place:bison",
+  "kind": "lidar-relief",
+  "date": "2026",
+  "image": "hillshade.png",
+  "bounds": [
+   [
+    38.953945,
+    -105.052554
+   ],
+   [
+    38.980969,
+    -105.017912
+   ]
+  ],
+  "fit": {
+   "method": "georeferenced at source",
+   "note": "UTM picture laid on its corner coordinates"
+  }
+ },
+ {
+  "id": "overlay:bison:relief",
+  "name": "Local relief (1 m lidar): banks, grades and foundations",
+  "grade": "measured",
+  "error_ft": 5,
+  "basis": "Cut from the USGS 1 m lidar elevation tiles USGS_1M_13_x49y432_CO_ArapahoRooseveltPikeNF_D23.tif, USGS_1M_13_x49y432_CO_CONMGaps_D24.tif.",
+  "sources": [
+   "source:lidar-3dep"
+  ],
+  "status": "reviewed",
+  "contributor": "project",
+  "updated": "2026-12-28",
+  "place": "place:bison",
+  "kind": "lidar-relief",
+  "date": "2026",
+  "image": "relief.png",
+  "bounds": [
+   [
+    38.953945,
+    -105.052554
+   ],
+   [
+    38.980969,
+    -105.017912
+   ]
+  ],
+  "fit": {
+   "method": "georeferenced at source",
+   "note": "UTM picture laid on its corner coordinates"
+  }
+ }
+]

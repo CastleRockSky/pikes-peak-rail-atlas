@@ -1,0 +1,30 @@
+[
+ {
+  "id": "source:usgs-woodland-park-1954",
+  "kind": "map",
+  "title": "USGS Woodland Park, Colo., 7.5-minute quadrangle, 1:24,000, 1954 (scan 401789; carries later revision in purple)",
+  "holder": "U.S. Geological Survey, Historical Topographic Map Collection",
+  "date": "1954",
+  "accessed": "2026-12-28",
+  "quote": "OLD RAILROAD GRADE [Atlas note, not the source's words: Six scans of this sheet are in the USGS Historical Topographic Map Collection: 401789 and 234962 (later printings with revision in purple) and 401790 to 401793. The words quoted are lettered along a single line of long dashes just south of Crystola, about 1.2 miles below Bison; the first printings draw that line unbroken from there past Crystola and Bison, by bench mark 8168, to the edge of Woodland Park. Neither Bison nor Crystola is lettered. West of the dashed line the sheet draws a road (two solid lines) along the creek. Scan 234962 draws the highway's added carriageway, in purple, on the dashed line. Scan 401792 carries red crayon ticks along the dashed line and the words 'MIDLAND TERMINAL', in an unknown hand of unknown date. Fit to the lidar: the dashed line and the atlas's route agree within 1 to 9 m where they are the same line, south of Crystola and north of about mile 18.7.]"
+ },
+ {
+  "id": "source:branchline-sl166-colorado-stations",
+  "kind": "compiled station list",
+  "title": "Colorado Railroads (1): passenger stations and stops, list SL 166",
+  "date": "2022-07-02",
+  "holder": "branchline.uk",
+  "url": "https://www.branchline.uk/jfpdf/coloradorrs1.pdf",
+  "accessed": "2026-12-28",
+  "quote": "16.8 Crystola a / 17.6 Bison b ) same / 17.6 Junction House w ) site? [Atlas note, not the source's words: SECONDARY. The compiler is not named in the file. Its key gives a: 1908 company public timetable, b: Official Guide of 1923, w: working timetable of 1887. So it reports Bison in the Guide of 1923 and a 'Junction House' at the same mileage in the working timetable of 1887, and itself marks the match with a question. None of those three timetables is held by the project. The same list has no Buffalo on the Colorado Midland or the Midland Terminal; its only Buffalo is on the Colorado and Southern's South Park line.]"
+ },
+ {
+  "id": "source:dpl-op-12687-catalogue",
+  "kind": "library catalogue record",
+  "title": "Otto Perry, 'MT train, engine number 56, engine type 2-8-0', 1918 (OP-12687)",
+  "holder": "Denver Public Library, Western History Collection",
+  "url": "https://digital.denverlibrary.org/nodes/view/1089574",
+  "accessed": "2026-11-29",
+  "quote": "Train #6, passenger train, at Bison; on the C.M. [Atlas note, not the source's words: The catalogue's words, as copied by an earlier session of this project (research/stations/st1d-station-photographs-2.md); the catalogue also says 'near Woodland Park'. Not read again on 28 Dec 2026: the library's site refuses automated requests.]"
+ }
+]
