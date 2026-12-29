@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pikes Peak Rail Atlas</title>
-<meta name="description" content="The railways and gold-camp towns of the Pikes Peak region, about 1887 to 1949, on a map by year. Every stretch of line and every place says how it is known, to how many feet, and from what source.">
+<meta name="description" content="The railways and gold-camp towns of the Pikes Peak region, and the lines that met them across central Colorado, about 1870 to 1949, on a map by year. Every stretch of line and every place says how it is known, to how many feet, and from what source.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
   html, body { margin: 0; height: 100%; font: 14px/1.45 Georgia, 'Times New Roman', serif; color: #2b2620; background: #f4f1e8; }
@@ -48,7 +48,7 @@
  <div id="home">
   <div id="warn">This page must be opened from the local server (http://localhost:8765/region.html), not as a file.</div>
   <h1>Pikes Peak Rail Atlas</h1>
-  <p>The railways into the Cripple Creek gold district and the places along them, as they stood in any year from 1887 to 1949.</p>
+  <p>The railways of the Pikes Peak region and the Cripple Creek gold district, the lines that met them across central Colorado, and the places along them, as they stood in any year from 1870 to 1949.</p>
   <p class="note">Every stretch of line and every place says how it is known: measured, inferred or conjecture, to how many feet, and from what source.</p>
   <ol class="start">
     <li>Pick a year, or one of the marked years.</li>
@@ -61,7 +61,7 @@
   <div id="yearrow"><span id="yearlabel">1900</span>
     <button class="btn" id="prev" aria-label="One year earlier">‹</button><button class="btn" id="next" aria-label="One year later">›</button>
     <button class="btn" id="allyears" aria-pressed="false" title="Every line and place, whatever the year">All years</button></div>
-  <input id="year" type="range" min="1885" max="1950" value="1900" step="1">
+  <input id="year" type="range" min="1870" max="1950" value="1900" step="1">
   <div id="events"></div>
   <p class="note" id="yearnote"></p>
   <p class="note"><a href="#" id="zoomall">The whole atlas</a> · <a href="#" id="zoomhome">The Pikes Peak region</a></p>
